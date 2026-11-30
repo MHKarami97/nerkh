@@ -1,7 +1,7 @@
 {
   "source": "https://stdt.ir/product-category/dried-fruits/",
-  "generatedAt": "2026-11-30T05:57:06.740Z",
-  "sourceUpdatedAt": "۰۸ آذر ۱۴۰۵",
+  "generatedAt": "2026-11-30T18:29:25.011Z",
+  "sourceUpdatedAt": "۰۹ آذر ۱۴۰۵",
   "category": "میوه خشک",
   "currency": "تومان",
   "items": [
@@ -10,7 +10,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۸/۰۹/۱۴۰۵",
+      "date": "۰۹/۰۹/۱۴۰۵",
       "price": 2080000
     },
     {
@@ -18,7 +18,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۸/۰۹/۱۴۰۵",
+      "date": "۰۹/۰۹/۱۴۰۵",
       "price": 680000
     },
     {
@@ -26,7 +26,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۸/۰۹/۱۴۰۵",
+      "date": "۰۹/۰۹/۱۴۰۵",
       "price": 2839840
     },
     {
@@ -34,7 +34,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۸/۰۹/۱۴۰۵",
+      "date": "۰۹/۰۹/۱۴۰۵",
       "price": 461250
     },
     {
@@ -42,7 +42,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۸/۰۹/۱۴۰۵",
+      "date": "۰۹/۰۹/۱۴۰۵",
       "price": 420000
     },
     {
@@ -50,8 +50,8 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۸/۰۹/۱۴۰۵",
-      "price": 202500
+      "date": "۰۹/۰۹/۱۴۰۵",
+      "price": 243750
     }
   ]
 }
