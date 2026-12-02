@@ -1,7 +1,7 @@
 {
   "source": "https://stdt.ir/product-category/meat-veal/",
-  "generatedAt": "2026-12-01T14:06:54.615Z",
-  "sourceUpdatedAt": "۱۰ آذر ۱۴۰۵",
+  "generatedAt": "2026-12-02T14:52:00.281Z",
+  "sourceUpdatedAt": "۱۱ آذر ۱۴۰۵",
   "category": "پروتئین - گوساله",
   "currency": "تومان",
   "items": [
@@ -10,15 +10,15 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۰/۰۹/۱۴۰۵",
-      "price": 2350000
+      "date": "۱۱/۰۹/۱۴۰۵",
+      "price": 2450000
     },
     {
       "title": "زبان گوساله",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۰/۰۹/۱۴۰۵",
+      "date": "۱۱/۰۹/۱۴۰۵",
       "price": 1850000
     },
     {
@@ -26,32 +26,32 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۰/۰۹/۱۴۰۵",
-      "price": 1850000
+      "date": "۱۱/۰۹/۱۴۰۵",
+      "price": 1800000
     },
     {
       "title": "فیله گوساله تازه",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۰/۰۹/۱۴۰۵",
-      "price": 3350000
+      "date": "۱۱/۰۹/۱۴۰۵",
+      "price": 3550000
     },
     {
       "title": "قلوه گاه گوساله بیخَص",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۰/۰۹/۱۴۰۵",
-      "price": 1780000
+      "date": "۱۱/۰۹/۱۴۰۵",
+      "price": 1650000
     },
     {
       "title": "گردن گوساله",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۰/۰۹/۱۴۰۵",
-      "price": 1850000
+      "date": "۱۱/۰۹/۱۴۰۵",
+      "price": 1800000
     }
   ]
 }
