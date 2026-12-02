@@ -77,6 +77,10 @@ jobs:
         continue-on-error: true
         run: node scripts/fetch-sanjagh.mjs --group=${{ steps.group.outputs.value }}
 
+      - name: Sync daily max service prices to data branch
+        if: ${{ !cancelled() }}
+        run: node scripts/sync-data-branch.mjs --sources=sanjagh
+
       - name: Commit snapshots if changed
         if: ${{ !cancelled() }}
         run: |

@@ -20,7 +20,6 @@
 import { fetchFromProviderChain } from "./providers/index.js";
 import { withFallbackDirection } from "./normalizer.js";
 import { getAllAssets, putAssets, getMeta, setMeta } from "./db.js";
-import { priceHistoryRecorder } from "./history.js";
 
 export const REFRESH_INTERVAL_MS = 60 * 1000; // 1 minute
 const LAST_FETCH_KEY = "lastFetchAt";
@@ -93,9 +92,6 @@ export class MarketService {
       );
 
       await putAssets(reconciled);
-      priceHistoryRecorder
-        .record(reconciled)
-        .catch((err) => console.error("nerkh price history failed", err));
       await setMeta(LAST_FETCH_KEY, Date.now());
 
       this.store.hydrate(reconciled, {

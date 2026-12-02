@@ -2,11 +2,11 @@ import { openDB } from 'idb';
 import { DEFAULT_FAVORITE_SYMBOLS } from './pinnedSymbols.js';
 
 const DB_NAME = 'nerkh-db';
-const DB_VERSION = 3;
+const DB_VERSION = 4;
 const STORE_ASSETS = 'assets';
 const STORE_META = 'meta';
-const STORE_PRICE_HISTORY = 'priceHistory';
 const LEGACY_STORE_HISTORY = 'historyDays';
+const LEGACY_STORE_PRICE_HISTORY = 'priceHistory';
 
 let dbPromise = null;
 
@@ -23,8 +23,8 @@ function getDb() {
         if (db.objectStoreNames.contains(LEGACY_STORE_HISTORY)) {
           db.deleteObjectStore(LEGACY_STORE_HISTORY);
         }
-        if (!db.objectStoreNames.contains(STORE_PRICE_HISTORY)) {
-          db.createObjectStore(STORE_PRICE_HISTORY, { keyPath: ['symbol', 'date'] });
+        if (db.objectStoreNames.contains(LEGACY_STORE_PRICE_HISTORY)) {
+          db.deleteObjectStore(LEGACY_STORE_PRICE_HISTORY);
         }
       },
     });
@@ -62,16 +62,4 @@ export async function getFavorites() {
 
 export async function setFavorites(list) {
   return setMeta('favorites', list);
-}
-
-export async function putPriceHistory(entries) {
-  const db = await getDb();
-  const tx = db.transaction(STORE_PRICE_HISTORY, 'readwrite');
-  await Promise.all([...entries.map((entry) => tx.store.put(entry)), tx.done]);
-}
-
-export async function getPriceHistoryRange(symbol, fromDate, toDate) {
-  const db = await getDb();
-  const range = IDBKeyRange.bound([symbol, fromDate], [symbol, toDate]);
-  return db.getAll(STORE_PRICE_HISTORY, range);
 }

@@ -5,7 +5,6 @@ import { getProteinCategory } from "./foodProteinService.js";
 import { SERVICE_SOURCES } from "./serviceSources.js";
 import { getServiceSnapshot } from "./serviceSnapshotService.js";
 import { normalizeServicePayload } from "./serviceNormalizer.js";
-import { priceHistoryRecorder } from "./history.js";
 import {
   normalizeProducePayload,
   normalizeBeansPayload,
@@ -89,9 +88,6 @@ export class FoodMarketService {
     const assets = results.flat();
     if (assets.length) {
       this.store.hydrateFood(assets);
-      priceHistoryRecorder
-        .record(assets)
-        .catch((err) => console.error("nerkh food history failed", err));
     }
   }
 

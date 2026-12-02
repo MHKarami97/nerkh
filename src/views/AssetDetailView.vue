@@ -54,10 +54,17 @@ function formatUpdatedAt(value) {
 
 async function loadHistory() {
   const currentRequest = ++requestId;
-  const rows = await getSymbolHistory(symbol.value, preferences.range);
-  if (currentRequest !== requestId) return;
-  history.value = rows;
-  isLoading.value = false;
+  isLoading.value = true;
+  try {
+    const rows = await getSymbolHistory(symbol.value, preferences.range);
+    if (currentRequest !== requestId) return;
+    history.value = rows;
+  } catch {
+    if (currentRequest !== requestId) return;
+    history.value = [];
+  } finally {
+    if (currentRequest === requestId) isLoading.value = false;
+  }
 }
 
 function goBack() {
@@ -101,7 +108,6 @@ function exportCsv() {
 }
 
 watch([symbol, () => preferences.range], loadHistory, { immediate: true });
-watch(() => asset.value?.price, loadHistory);
 onBeforeUnmount(() => clearTimeout(feedbackTimer));
 </script>
 
@@ -195,8 +201,7 @@ onBeforeUnmount(() => clearTimeout(feedbackTimer));
           دانلود CSV
         </button>
         <p class="detail__note">
-          تاریخچه فقط روی همین دستگاه ذخیره می‌شود: هر بار که قیمت‌ها دریافت شوند، آخرین قیمت همان روز ثبت می‌شود.
-          روزهایی که برنامه باز نشده در نمودار وجود ندارد.
+          نمودار بر اساس بیشترین قیمت ثبت‌شده‌ی هر روز در سرور نمایش داده می‌شود.
         </p>
       </div>
     </template>
