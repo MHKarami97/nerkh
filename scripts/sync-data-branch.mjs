@@ -16,6 +16,10 @@ import { updateDailyChanges } from './update-daily-changes.mjs'
 const MAX_PUSH_ATTEMPTS = 3
 const BOT_NAME = 'github-actions[bot]'
 const BOT_EMAIL = '41898282+github-actions[bot]@users.noreply.github.com'
+// `FETCH_HEAD` is a per-worktree file, so it cannot be read from the temporary
+// worktree after fetching in the main clone. Always fetch into a shared
+// remote-tracking ref instead.
+const REMOTE_DATA_REF = 'refs/remotes/origin/data'
 
 function git(args, cwd) {
   return execFileSync('git', args, { cwd, encoding: 'utf-8', stdio: ['ignore', 'pipe', 'pipe'] }).trim()
@@ -39,12 +43,13 @@ export async function syncDataBranch({ repoRoot, sources = 'all' }) {
   const worktreeDir = mkdtempSync(join(tmpdir(), 'nerkh-data-'))
   const changesDir = join(worktreeDir, 'changes')
 
+  const fetchRemoteData = (cwd) => git(['fetch', '--depth=1', 'origin', `+data:${REMOTE_DATA_REF}`], cwd)
+
   try {
     const hasRemoteData = remoteBranchExists(repoRoot, 'data')
     if (hasRemoteData) {
-      git(['fetch', '--depth=1', 'origin', 'data'], repoRoot)
-      git(['worktree', 'add', '--detach', worktreeDir, 'FETCH_HEAD'], repoRoot)
-      git(['checkout', '-B', 'data', 'FETCH_HEAD'], worktreeDir)
+      fetchRemoteData(repoRoot)
+      git(['worktree', 'add', '-B', 'data', worktreeDir, REMOTE_DATA_REF], repoRoot)
     } else {
       git(['worktree', 'add', '--orphan', '-b', 'data', worktreeDir], repoRoot)
     }
@@ -72,13 +77,14 @@ export async function syncDataBranch({ repoRoot, sources = 'all' }) {
       } catch (err) {
         if (attempt === MAX_PUSH_ATTEMPTS) throw err
         console.warn(`[sync-data-branch] push conflict on attempt ${attempt}, rebasing against origin/data...`)
-        git(['fetch', '--depth=1', 'origin', 'data'], worktreeDir)
-        git(['reset', '--hard', 'FETCH_HEAD'], worktreeDir)
+        fetchRemoteData(worktreeDir)
+        git(['reset', '--hard', REMOTE_DATA_REF], worktreeDir)
       }
     }
   } finally {
     tryGit(['worktree', 'remove', '--force', worktreeDir], repoRoot)
     rmSync(worktreeDir, { recursive: true, force: true })
+    tryGit(['worktree', 'prune'], repoRoot)
   }
 }
 
