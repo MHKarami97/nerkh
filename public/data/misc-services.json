@@ -2,7 +2,7 @@
   "source": "sanjagh",
   "groupId": "misc",
   "currency": "تومان",
-  "generatedAt": "2026-11-27T17:34:31.505Z",
+  "generatedAt": "2026-12-04T16:10:58.526Z",
   "types": [
     {
       "id": "legal",
@@ -10,8 +10,8 @@
       "slug": "مشاوره-حقوقی",
       "order": 0,
       "status": "fresh",
-      "checkedAt": "2026-11-27T17:34:31.505Z",
-      "sourceUpdatedAt": "6 آذر 1405"
+      "checkedAt": "2026-12-04T16:10:58.526Z",
+      "sourceUpdatedAt": "13 آذر 1405"
     },
     {
       "id": "subtitle",
@@ -19,8 +19,8 @@
       "slug": "زیرنویس-فیلم",
       "order": 1,
       "status": "fresh",
-      "checkedAt": "2026-11-27T17:34:31.505Z",
-      "sourceUpdatedAt": "6 آذر 1405"
+      "checkedAt": "2026-12-04T16:10:58.526Z",
+      "sourceUpdatedAt": "13 آذر 1405"
     },
     {
       "id": "child-photo",
@@ -28,8 +28,8 @@
       "slug": "عکاسی-کودک",
       "order": 2,
       "status": "fresh",
-      "checkedAt": "2026-11-27T17:34:31.505Z",
-      "sourceUpdatedAt": "6 آذر 1405"
+      "checkedAt": "2026-12-04T16:10:58.526Z",
+      "sourceUpdatedAt": "13 آذر 1405"
     },
     {
       "id": "bicycle",
@@ -37,8 +37,8 @@
       "slug": "سرویس-و-تعمیر-دوچرخه",
       "order": 3,
       "status": "fresh",
-      "checkedAt": "2026-11-27T17:34:31.505Z",
-      "sourceUpdatedAt": "6 آذر 1405"
+      "checkedAt": "2026-12-04T16:10:58.526Z",
+      "sourceUpdatedAt": "13 آذر 1405"
     }
   ],
   "items": [
@@ -48,11 +48,11 @@
       "type": "مشاوره حقوقی",
       "title": "مشاوره هر ۳۰ دقیقه",
       "unit": "کل کار",
-      "minPrice": 500000,
-      "maxPrice": 2000000,
-      "averagePrice": 1250000,
-      "changePercent": 66.67,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "minPrice": 1000000,
+      "maxPrice": 3000000,
+      "averagePrice": 2000000,
+      "changePercent": 60,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "جلسه-مشاوره-آنلاین-خصوصی",
@@ -60,11 +60,11 @@
       "type": "مشاوره حقوقی",
       "title": "جلسه مشاوره آنلاین خصوصی",
       "unit": "ساعتی",
-      "minPrice": 685000,
-      "maxPrice": 1000000,
-      "averagePrice": 842500,
-      "changePercent": -0.88,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "minPrice": 935000,
+      "maxPrice": 1250000,
+      "averagePrice": 1092500,
+      "changePercent": 29.67,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "جلسه-مشاوره-حضوری-خصوصی",
@@ -73,10 +73,10 @@
       "title": "جلسه مشاوره حضوری خصوصی",
       "unit": "ساعتی",
       "minPrice": 2000000,
-      "maxPrice": 3000000,
-      "averagePrice": 2500000,
-      "changePercent": 11.11,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "maxPrice": 3500000,
+      "averagePrice": 2750000,
+      "changePercent": 10,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "ترجمه-عمومی-زیرنویس-آماده",
@@ -205,10 +205,10 @@
       "title": "عکاسی کودک در محل مشتری",
       "unit": "ساعتی",
       "minPrice": 2000000,
-      "maxPrice": 3400000,
-      "averagePrice": 2700000,
-      "changePercent": 4.85,
-      "updatedAt": "2026-11-20T16:17:20.405Z"
+      "maxPrice": 3500000,
+      "averagePrice": 2750000,
+      "changePercent": 1.85,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "عکاسی-کودک-در-آتلیه",
@@ -240,11 +240,11 @@
       "type": "عکاسی کودک",
       "title": "ایاب و ذهاب درون‌شهری",
       "unit": "هر سرویس",
-      "minPrice": 200000,
+      "minPrice": 210000,
       "maxPrice": 500000,
-      "averagePrice": 350000,
-      "changePercent": 7.69,
-      "updatedAt": "2026-11-13T15:33:06.588Z"
+      "averagePrice": 355000,
+      "changePercent": 1.43,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "ایاب-و-ذهاب-برون‌شهری",
@@ -264,11 +264,11 @@
       "type": "تعمیر دوچرخه",
       "title": "بازدید و کارشناسی اولیه",
       "unit": "جلسه‌ای",
-      "minPrice": 113000,
-      "maxPrice": 375000,
-      "averagePrice": 244000,
-      "changePercent": 8.44,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "minPrice": 100000,
+      "maxPrice": 300000,
+      "averagePrice": 200000,
+      "changePercent": -18.03,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "پنچرگیری",
@@ -276,11 +276,11 @@
       "type": "تعمیر دوچرخه",
       "title": "پنچرگیری",
       "unit": "هر حلقه",
-      "minPrice": 275000,
+      "minPrice": 250000,
       "maxPrice": 450000,
-      "averagePrice": 362500,
-      "changePercent": 3.57,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "averagePrice": 350000,
+      "changePercent": -3.45,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "تعویض-لاستیک-و-تیوب",
@@ -288,11 +288,11 @@
       "type": "تعمیر دوچرخه",
       "title": "تعویض لاستیک و تیوب",
       "unit": "هر حلقه",
-      "minPrice": 275000,
+      "minPrice": 250000,
       "maxPrice": 500000,
-      "averagePrice": 387500,
-      "changePercent": -3.12,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "averagePrice": 375000,
+      "changePercent": -3.23,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "تنظیم-دنده",
@@ -301,10 +301,10 @@
       "title": "تنظیم دنده",
       "unit": "هر سرویس",
       "minPrice": 150000,
-      "maxPrice": 375000,
-      "averagePrice": 262500,
-      "changePercent": 5,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "maxPrice": 350000,
+      "averagePrice": 250000,
+      "changePercent": -4.76,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "تنظیم-ترمز",
@@ -312,11 +312,11 @@
       "type": "تعمیر دوچرخه",
       "title": "تنظیم ترمز",
       "unit": "هر سرویس",
-      "minPrice": 150000,
-      "maxPrice": 250000,
-      "averagePrice": 200000,
-      "changePercent": -2.44,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "minPrice": 135000,
+      "maxPrice": 275000,
+      "averagePrice": 205000,
+      "changePercent": 2.5,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "سرویس-کامل-دنده-(تنظیم،-تعویض-سیم،-روکش-و-روانکاری)",
@@ -324,11 +324,11 @@
       "type": "تعمیر دوچرخه",
       "title": "سرویس کامل دنده (تنظیم، تعویض سیم، روکش و روانکاری)",
       "unit": "هر دستگاه",
-      "minPrice": 500000,
-      "maxPrice": 900000,
+      "minPrice": 450000,
+      "maxPrice": 950000,
       "averagePrice": 700000,
-      "changePercent": 3.7,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "changePercent": 0,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "سرویس-کامل-هر-ترمز",
@@ -337,10 +337,10 @@
       "title": "سرویس کامل هر ترمز",
       "unit": "هر سرویس",
       "minPrice": 200000,
-      "maxPrice": 475000,
-      "averagePrice": 337500,
-      "changePercent": -15.62,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "maxPrice": 450000,
+      "averagePrice": 325000,
+      "changePercent": -3.7,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "تعویض-سیم-دنده-یا-ترمز",
@@ -348,11 +348,11 @@
       "type": "تعمیر دوچرخه",
       "title": "تعویض سیم دنده یا ترمز",
       "unit": "هر قطعه",
-      "minPrice": 175000,
-      "maxPrice": 275000,
-      "averagePrice": 225000,
-      "changePercent": 0,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "minPrice": 150000,
+      "maxPrice": 250000,
+      "averagePrice": 200000,
+      "changePercent": -11.11,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "تعویض-لنت-یا-لقمه-ترمز",
@@ -360,11 +360,11 @@
       "type": "تعمیر دوچرخه",
       "title": "تعویض لنت یا لقمه ترمز",
       "unit": "هر قطعه",
-      "minPrice": 150000,
-      "maxPrice": 225000,
-      "averagePrice": 187500,
-      "changePercent": 24.58,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "minPrice": 100000,
+      "maxPrice": 250000,
+      "averagePrice": 175000,
+      "changePercent": -6.67,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "تعویض-دسته-ترمز",
@@ -372,11 +372,11 @@
       "type": "تعمیر دوچرخه",
       "title": "تعویض دسته ترمز",
       "unit": "هر قطعه",
-      "minPrice": 275000,
-      "maxPrice": 350000,
-      "averagePrice": 312500,
-      "changePercent": -7.41,
-      "updatedAt": "2026-11-27T17:34:31.505Z"
+      "minPrice": 250000,
+      "maxPrice": 400000,
+      "averagePrice": 325000,
+      "changePercent": 4,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     },
     {
       "id": "تعویض-زنجیر",
@@ -389,6 +389,42 @@
       "averagePrice": 325000,
       "changePercent": 13.04,
       "updatedAt": "2026-11-27T17:34:31.505Z"
+    },
+    {
+      "id": "سرویس-پنجه-رکاب",
+      "typeId": "bicycle",
+      "type": "تعمیر دوچرخه",
+      "title": "سرویس پنجه رکاب",
+      "unit": "هر سرویس",
+      "minPrice": 250000,
+      "maxPrice": 375000,
+      "averagePrice": 312500,
+      "changePercent": 0,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
+    },
+    {
+      "id": "سرویس-کامل-دوچرخه",
+      "typeId": "bicycle",
+      "type": "تعمیر دوچرخه",
+      "title": "سرویس کامل دوچرخه",
+      "unit": "هر دستگاه",
+      "minPrice": 1100000,
+      "maxPrice": 1750000,
+      "averagePrice": 1425000,
+      "changePercent": 0,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
+    },
+    {
+      "id": "مونتاژ-دوچرخه",
+      "typeId": "bicycle",
+      "type": "تعمیر دوچرخه",
+      "title": "مونتاژ دوچرخه",
+      "unit": "هر دستگاه",
+      "minPrice": 1500000,
+      "maxPrice": 2500000,
+      "averagePrice": 2000000,
+      "changePercent": 0,
+      "updatedAt": "2026-12-04T16:10:58.526Z"
     }
   ]
 }
