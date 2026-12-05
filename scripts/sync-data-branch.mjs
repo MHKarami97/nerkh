@@ -1,10 +1,13 @@
 #!/usr/bin/env node
 /**
- * Syncs daily max prices into the `data` branch (`changes/YYYY-MM-DD.json` and `changes/index.json`).
+ * Syncs daily price changes into the `data` branch
+ * (`changes/<YYYY>/<MM>/<source>.json`, plus `changes/index.json` and
+ * `changes/sources.json`). Only prices that differ from the previous stored
+ * day are written, so the files stay small.
  *
  * Uses an isolated temporary git worktree so the `main` working tree is never touched.
  * Safe under concurrent workflow jobs: if `git push` loses a race against another job,
- * it fetches `origin/data`, resets the worktree, re-merges max prices, and retries.
+ * it fetches `origin/data`, resets the worktree, re-merges prices, and retries.
  */
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, rmSync } from 'node:fs'
@@ -66,7 +69,7 @@ export async function syncDataBranch({ repoRoot, sources = 'all' }) {
         return
       }
 
-      git(['commit', '-m', `chore(data): update daily max prices (${result.dateKey}) [skip ci]`], worktreeDir)
+      git(['commit', '-m', `chore(data): update daily price changes (${result.dateKey}) [skip ci]`], worktreeDir)
 
       try {
         git(['push', 'origin', 'data'], worktreeDir)

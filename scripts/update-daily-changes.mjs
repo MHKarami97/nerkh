@@ -1,15 +1,27 @@
 #!/usr/bin/env node
 /**
- * Updates daily maximum price snapshots in `<outDir>/<YYYY-MM-DD>.json`
- * and maintains `<outDir>/index.json`.
+ * Records daily price changes under a year/month/source layout:
  *
- * For each item, only updates the stored daily price if the new price is
- * strictly greater than the previously recorded price for that day.
+ *   <outDir>/<YYYY>/<MM>/<source>.json
+ *   {
+ *     "source": "tgju",
+ *     "month": "2026-12",
+ *     "days": {
+ *       "2026-12-02": { "geram18": 50000000, "price_dollar_rl": 1000000 },
+ *       "2026-12-03": { "geram18": 51000000 }
+ *     }
+ *   }
+ *
+ * A day only stores the symbols whose price differs from the last stored value
+ * (the previous day's effective price). Unchanged prices are omitted, so the
+ * files stay small. `<outDir>/index.json` lists every observed date and
+ * `<outDir>/sources.json` lists the sources that currently have files.
  */
-import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { CATEGORY } from '../src/services/categories.js'
+import { toChangeSourceId } from '../src/services/changeSources.js'
 import {
   normalizeBeansPayload,
   normalizeDriedFruitsPayload,
@@ -21,7 +33,9 @@ import { SERVICE_SOURCES } from '../src/services/serviceSources.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const DEFAULT_DATA_DIR = join(__dirname, '..', 'public', 'data')
-const DATE_FILE_RE = /^(\d{4}-\d{2}-\d{2})\.json$/
+const LEGACY_DATE_FILE_RE = /^\d{4}-\d{2}-\d{2}$/
+const YEAR_DIR_RE = /^\d{4}$/
+const MONTH_DIR_RE = /^\d{2}$/
 
 const PROTEIN_SOURCES = [
   { fileName: 'protein-sheep.json', category: CATEGORY.FOOD_SHEEP, prefix: 'sheep' },
@@ -40,12 +54,222 @@ export function toTehranDateKey(date = new Date()) {
   }).format(date)
 }
 
+function isValidPrice(price) {
+  return typeof price === 'number' && Number.isFinite(price) && price > 0
+}
+
 async function readJsonOrNull(filePath) {
   try {
     return JSON.parse(await readFile(filePath, 'utf-8'))
   } catch {
     return null
   }
+}
+
+function monthKeyOf(dateKey) {
+  return dateKey.slice(0, 7)
+}
+
+function monthFilePath(outDir, dateKey, sourceId) {
+  const [year, month] = dateKey.split('-')
+  return join(outDir, year, month, `${sourceId}.json`)
+}
+
+function compareDateKeys(a, b) {
+  return a < b ? -1 : a > b ? 1 : 0
+}
+
+function sortObjectKeys(record) {
+  const sorted = {}
+  for (const key of Object.keys(record).sort()) {
+    sorted[key] = record[key]
+  }
+  return sorted
+}
+
+function sortDays(days) {
+  const sorted = {}
+  for (const key of Object.keys(days).sort(compareDateKeys)) {
+    sorted[key] = sortObjectKeys(days[key])
+  }
+  return sorted
+}
+
+/** All YYYY-MM folders that currently exist under outDir, ascending. */
+async function listMonthKeys(outDir) {
+  const months = []
+  try {
+    for (const yearEntry of await readdir(outDir, { withFileTypes: true })) {
+      if (!yearEntry.isDirectory() || !YEAR_DIR_RE.test(yearEntry.name)) continue
+      const yearDir = join(outDir, yearEntry.name)
+      for (const monthEntry of await readdir(yearDir, { withFileTypes: true })) {
+        if (!monthEntry.isDirectory() || !MONTH_DIR_RE.test(monthEntry.name)) continue
+        months.push(`${yearEntry.name}-${monthEntry.name}`)
+      }
+    }
+  } catch {
+    return []
+  }
+  return months.sort()
+}
+
+/**
+ * Last stored price per symbol before `dateKey`, walking current-month days
+ * first and then previous months backwards. Symbols never recorded before are
+ * simply absent from the returned map.
+ */
+async function loadPreviousValues(outDir, sourceId, dateKey, symbols) {
+  const prev = {}
+  const currentMonth = monthKeyOf(dateKey)
+
+  const current = await readJsonOrNull(monthFilePath(outDir, dateKey, sourceId))
+  const currentDays = current?.days && typeof current.days === 'object' ? current.days : {}
+  for (const dayKey of Object.keys(currentDays).filter((key) => key < dateKey).sort(compareDateKeys)) {
+    const delta = currentDays[dayKey]
+    if (!delta || typeof delta !== 'object') continue
+    for (const symbol of symbols) {
+      if (typeof delta[symbol] === 'number') prev[symbol] = delta[symbol]
+    }
+  }
+
+  let remaining = new Set(symbols.filter((symbol) => prev[symbol] === undefined))
+  if (remaining.size === 0) return prev
+
+  const previousMonths = (await listMonthKeys(outDir)).filter((month) => month < currentMonth).reverse()
+  for (const month of previousMonths) {
+    const filePath = join(outDir, month.slice(0, 4), month.slice(5, 7), `${sourceId}.json`)
+    const payload = await readJsonOrNull(filePath)
+    const days = payload?.days && typeof payload.days === 'object' ? payload.days : {}
+
+    for (const dayKey of Object.keys(days).sort(compareDateKeys).reverse()) {
+      const delta = days[dayKey]
+      if (!delta || typeof delta !== 'object') continue
+      for (const symbol of [...remaining]) {
+        if (typeof delta[symbol] === 'number') {
+          prev[symbol] = delta[symbol]
+          remaining.delete(symbol)
+        }
+      }
+      if (remaining.size === 0) break
+    }
+    if (remaining.size === 0) break
+  }
+
+  return prev
+}
+
+/**
+ * Upserts one source's delta for a single day. Prices equal to the previous
+ * stored value are removed from the day instead of written.
+ */
+export async function recordSourceDay({ outDir, dateKey, sourceId, prices }) {
+  const month = monthKeyOf(dateKey)
+  const filePath = monthFilePath(outDir, dateKey, sourceId)
+  const existing = await readJsonOrNull(filePath)
+
+  const days = existing?.days && typeof existing.days === 'object' ? { ...existing.days } : {}
+  const today = days[dateKey] && typeof days[dateKey] === 'object' ? { ...days[dateKey] } : {}
+
+  const symbols = Object.keys(prices).filter((symbol) => isValidPrice(prices[symbol]))
+  const prev = await loadPreviousValues(outDir, sourceId, dateKey, symbols)
+
+  let changedSymbolCount = 0
+  for (const symbol of symbols) {
+    const price = prices[symbol]
+    if (prev[symbol] !== undefined && prev[symbol] === price) {
+      if (symbol in today) {
+        delete today[symbol]
+        changedSymbolCount += 1
+      }
+      continue
+    }
+    if (today[symbol] !== price) {
+      today[symbol] = price
+      changedSymbolCount += 1
+    }
+  }
+
+  // Symbols absent from this refresh (e.g. one sanjagh group at a time) keep
+  // whatever today's file already recorded.
+  if (Object.keys(today).length > 0) days[dateKey] = sortObjectKeys(today)
+  else delete days[dateKey]
+
+  const nextPayload = { source: sourceId, month, days: sortDays(days) }
+  const nextJson = JSON.stringify(nextPayload)
+  const previousJson = existing
+    ? JSON.stringify({
+        source: existing.source ?? sourceId,
+        month: existing.month ?? month,
+        days: sortDays(existing.days && typeof existing.days === 'object' ? existing.days : {}),
+      })
+    : null
+
+  if (nextJson === previousJson) {
+    return { changed: false, changedSymbolCount }
+  }
+
+  if (Object.keys(days).length === 0) {
+    await rm(filePath, { force: true })
+    return { changed: true, changedSymbolCount }
+  }
+
+  await mkdir(dirname(filePath), { recursive: true })
+  await writeFile(filePath, nextJson, 'utf-8')
+  return { changed: true, changedSymbolCount }
+}
+
+/** Rebuilds index.json (all dates) and sources.json (all source files). */
+export async function refreshIndexes({ outDir, extraDates = [] } = {}) {
+  const months = await listMonthKeys(outDir)
+  const dates = new Set(extraDates)
+  const sources = new Set()
+
+  const existingIndex = await readJsonOrNull(join(outDir, 'index.json'))
+  if (Array.isArray(existingIndex)) {
+    for (const dateKey of existingIndex) {
+      if (typeof dateKey === 'string') dates.add(dateKey)
+    }
+  }
+
+  for (const month of months) {
+    const dir = join(outDir, month.slice(0, 4), month.slice(5, 7))
+    const files = await readdir(dir, { withFileTypes: true })
+    for (const file of files) {
+      if (!file.isFile() || !file.name.endsWith('.json')) continue
+      const fileNameSource = file.name.slice(0, -'.json'.length)
+      const payload = await readJsonOrNull(join(dir, file.name))
+      if (!payload?.days || typeof payload.days !== 'object') continue
+      sources.add(payload.source ?? fileNameSource)
+      for (const dateKey of Object.keys(payload.days)) dates.add(dateKey)
+    }
+  }
+
+  const sortedDates = [...dates].sort(compareDateKeys)
+  const sortedSources = [...sources].sort()
+
+  const indexPath = join(outDir, 'index.json')
+  const existingDates = await readJsonOrNull(indexPath)
+  const indexChanged =
+    !Array.isArray(existingDates) ||
+    existingDates.length !== sortedDates.length ||
+    existingDates.some((dateKey, index) => dateKey !== sortedDates[index])
+
+  if (indexChanged) {
+    await writeFile(indexPath, JSON.stringify(sortedDates), 'utf-8')
+  }
+
+  const sourcesPath = join(outDir, 'sources.json')
+  const existingSources = await readJsonOrNull(sourcesPath)
+  const sourcesChanged =
+    !Array.isArray(existingSources) ||
+    existingSources.length !== sortedSources.length ||
+    existingSources.some((sourceId, index) => sourceId !== sortedSources[index])
+
+  if (sourcesChanged) {
+    await writeFile(sourcesPath, JSON.stringify(sortedSources), 'utf-8')
+  }
+
+  return { dates: sortedDates, sources: sortedSources, indexChanged, sourcesChanged }
 }
 
 async function loadAssetsForGroup(dataDir, group) {
@@ -84,14 +308,6 @@ async function loadAssetsForGroup(dataDir, group) {
   return assets
 }
 
-function sortObjectKeys(record) {
-  const sorted = {}
-  for (const key of Object.keys(record).sort()) {
-    sorted[key] = record[key]
-  }
-  return sorted
-}
-
 export async function updateDailyChanges({
   outDir,
   dataDir = DEFAULT_DATA_DIR,
@@ -112,50 +328,37 @@ export async function updateDailyChanges({
     assets.push(...(await loadAssetsForGroup(dataDir, group)))
   }
 
+  const pricesBySource = new Map()
+  for (const asset of assets) {
+    if (!asset?.symbol || !isValidPrice(asset.price)) continue
+    const sourceId = toChangeSourceId(asset.source, asset.symbol)
+    if (!pricesBySource.has(sourceId)) pricesBySource.set(sourceId, {})
+    pricesBySource.get(sourceId)[asset.symbol] = asset.price
+  }
+
   await mkdir(outDir, { recursive: true })
 
-  const dayPath = join(outDir, `${dateKey}.json`)
-  const existingDay = await readJsonOrNull(dayPath)
-  const prices = { ...(existingDay?.prices && typeof existingDay.prices === 'object' ? existingDay.prices : {}) }
-
   let updatedCount = 0
-  for (const asset of assets) {
-    if (!asset?.symbol || typeof asset.price !== 'number' || !Number.isFinite(asset.price) || asset.price <= 0) {
-      continue
-    }
-    const prev = prices[asset.symbol]
-    if (prev === undefined || asset.price > prev) {
-      prices[asset.symbol] = asset.price
-      updatedCount += 1
-    }
+  let filesWritten = 0
+  for (const [sourceId, prices] of [...pricesBySource.entries()].sort(([a], [b]) => (a < b ? -1 : 1))) {
+    const result = await recordSourceDay({ outDir, dateKey, sourceId, prices })
+    updatedCount += result.changedSymbolCount
+    if (result.changed) filesWritten += 1
   }
 
-  let dayWritten = false
-  if (updatedCount > 0 || !existingDay) {
-    const payload = { date: dateKey, prices: sortObjectKeys(prices) }
-    await writeFile(dayPath, JSON.stringify(payload), 'utf-8')
-    dayWritten = true
+  const indexes = await refreshIndexes({ outDir, extraDates: [dateKey] })
+
+  return {
+    dateKey,
+    updatedCount,
+    dayWritten: filesWritten > 0,
+    indexChanged: indexes.indexChanged || indexes.sourcesChanged,
+    totalAssets: assets.length,
+    sourceIds: [...pricesBySource.keys()].sort(),
   }
-
-  const entries = await readdir(outDir)
-  const dates = entries
-    .map((name) => DATE_FILE_RE.exec(name)?.[1])
-    .filter(Boolean)
-    .sort()
-
-  const indexPath = join(outDir, 'index.json')
-  const existingIndex = await readJsonOrNull(indexPath)
-  const indexChanged =
-    !Array.isArray(existingIndex) ||
-    existingIndex.length !== dates.length ||
-    existingIndex.some((d, i) => d !== dates[i])
-
-  if (indexChanged) {
-    await writeFile(indexPath, JSON.stringify(dates), 'utf-8')
-  }
-
-  return { dateKey, updatedCount, dayWritten, indexChanged, totalAssets: assets.length }
 }
+
+export { LEGACY_DATE_FILE_RE }
 
 function parseArg(prefix, fallback) {
   const match = process.argv.find((arg) => arg.startsWith(prefix))
@@ -171,7 +374,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   updateDailyChanges({ outDir, dataDir, sources, dateKey })
     .then((result) => {
       console.log(
-        `[update-daily-changes] date=${result.dateKey} sources=${sources} scanned=${result.totalAssets} updated=${result.updatedCount} dayWritten=${result.dayWritten} indexChanged=${result.indexChanged}`,
+        `[update-daily-changes] date=${result.dateKey} sources=${sources} scanned=${result.totalAssets} updated=${result.updatedCount} filesWritten=${result.dayWritten} indexChanged=${result.indexChanged} wrote=[${result.sourceIds.join(', ')}]`,
       )
     })
     .catch((err) => {

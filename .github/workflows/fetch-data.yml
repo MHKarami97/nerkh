@@ -26,7 +26,7 @@ jobs:
           node-version: 20
       - name: Fetch market data
         run: node scripts/fetch-market-data.mjs
-      - name: Sync daily max prices to data branch
+      - name: Sync daily price changes to data branch
         run: node scripts/sync-data-branch.mjs --sources=market
       - name: Commit updated market snapshot if changed
         run: |
@@ -60,7 +60,7 @@ jobs:
         id: produce
         continue-on-error: true
         run: node scripts/fetch-produce-data.mjs
-      - name: Sync daily max produce prices to data branch
+      - name: Sync daily produce price changes to data branch
         if: steps.produce.outcome == 'success'
         run: node scripts/sync-data-branch.mjs --sources=produce
       - name: Commit updated produce snapshot if changed

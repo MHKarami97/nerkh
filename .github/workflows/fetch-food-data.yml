@@ -56,7 +56,7 @@ jobs:
             echo
           done
 
-      - name: Sync daily max food prices to data branch
+      - name: Sync daily food price changes to data branch
         run: node scripts/sync-data-branch.mjs --sources=food
 
       - name: Commit updated snapshots
