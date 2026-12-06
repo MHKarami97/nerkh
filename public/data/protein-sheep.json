@@ -1,7 +1,7 @@
 {
   "source": "https://stdt.ir/product-category/meat-sheep/",
-  "generatedAt": "2026-12-06T05:37:46.303Z",
-  "sourceUpdatedAt": "۱۴ آذر ۱۴۰۵",
+  "generatedAt": "2026-12-06T15:09:42.306Z",
+  "sourceUpdatedAt": "۱۵ آذر ۱۴۰۵",
   "category": "پروتئین - گوسفند",
   "currency": "تومان",
   "items": [
@@ -10,7 +10,7 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۴/۰۹/۱۴۰۵",
+      "date": "۱۵/۰۹/۱۴۰۵",
       "price": 1900000
     },
     {
@@ -18,31 +18,31 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۴/۰۹/۱۴۰۵",
-      "price": 4200000
+      "date": "۱۵/۰۹/۱۴۰۵",
+      "price": 4500000
     },
     {
       "title": "ران گوسفندی",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۴/۰۹/۱۴۰۵",
-      "price": 2150000
+      "date": "۱۵/۰۹/۱۴۰۵",
+      "price": 2350000
     },
     {
       "title": "سردست گوسفندی",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۴/۰۹/۱۴۰۵",
-      "price": 1800000
+      "date": "۱۵/۰۹/۱۴۰۵",
+      "price": 1900000
     },
     {
       "title": "فیله گوسفندی",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۴/۰۹/۱۴۰۵",
+      "date": "۱۵/۰۹/۱۴۰۵",
       "price": 4200000
     },
     {
@@ -50,8 +50,8 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۱۴/۰۹/۱۴۰۵",
-      "price": 1650000
+      "date": "۱۵/۰۹/۱۴۰۵",
+      "price": 1700000
     }
   ]
 }
