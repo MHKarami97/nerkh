@@ -1,18 +1,18 @@
 {
   "source": "https://avalkeshavarz.ir/prices",
-  "generatedAt": "2026-12-07T11:23:01.256Z",
-  "sourceUpdatedAt": "۱۴۰۵/۰۹/۰۹",
-  "validUntil": "۱۴۰۵/۰۹/۱۵",
-  "isExpired": true,
+  "generatedAt": "2026-12-08T00:42:33.357Z",
+  "sourceUpdatedAt": "۱۴۰۵/۰۹/۱۶",
+  "validUntil": "۱۴۰۵/۰۹/۲۲",
+  "isExpired": false,
   "currency": "تومان",
   "items": [
     {
       "id": "گوجه-فرنگی-بوته-رس",
       "title": "گوجه فرنگی بوته رس",
       "minPrice": 130000,
-      "maxPrice": 160000,
-      "averagePrice": 154000,
-      "changePercent": 33.33
+      "maxPrice": 155000,
+      "averagePrice": 150000,
+      "changePercent": 3.13
     },
     {
       "id": "گوجه-فرنگی-گلخانه",
@@ -20,15 +20,15 @@
       "minPrice": 150000,
       "maxPrice": 200000,
       "averagePrice": 186000,
-      "changePercent": 11.11
+      "changePercent": 0
     },
     {
       "id": "سیب-زمینی",
       "title": "سیب زمینی",
-      "minPrice": 60000,
-      "maxPrice": 70000,
-      "averagePrice": 65000,
-      "changePercent": 0
+      "minPrice": 50000,
+      "maxPrice": 65000,
+      "averagePrice": 57000,
+      "changePercent": 7.14
     },
     {
       "id": "پیاز-زرد",
@@ -39,76 +39,68 @@
       "changePercent": 0
     },
     {
-      "id": "پیاز-شیری",
-      "title": "پیاز شیری",
-      "minPrice": 100000,
-      "maxPrice": 120000,
-      "averagePrice": 113000,
-      "changePercent": 0
-    },
-    {
       "id": "پیاز-قرمز",
       "title": "پیاز قرمز",
-      "minPrice": 100000,
+      "minPrice": 110000,
       "maxPrice": 120000,
-      "averagePrice": 112000,
+      "averagePrice": 116000,
       "changePercent": 0
     },
     {
       "id": "خیار-مینی-اصفهان",
       "title": "خیار مینی اصفهان",
-      "minPrice": 60000,
-      "maxPrice": 75000,
-      "averagePrice": 71000,
-      "changePercent": 0
+      "minPrice": 90000,
+      "maxPrice": 115000,
+      "averagePrice": 110000,
+      "changePercent": 53.33
     },
     {
       "id": "خیار-رسمی",
       "title": "خیار رسمی",
-      "minPrice": 50000,
-      "maxPrice": 70000,
-      "averagePrice": 59000,
-      "changePercent": 17.65
+      "minPrice": 40000,
+      "maxPrice": 50000,
+      "averagePrice": 44000,
+      "changePercent": 28.57
     },
     {
       "id": "گریپ-فروت-تو-سرخ",
       "title": "گریپ فروت تو سرخ",
-      "minPrice": 60000,
-      "maxPrice": 80000,
-      "averagePrice": 70000,
-      "changePercent": 0
+      "minPrice": 40000,
+      "maxPrice": 65000,
+      "averagePrice": 50000,
+      "changePercent": 18.75
     },
     {
       "id": "خیار-گلخانه-ای",
       "title": "خیار گلخانه ای",
-      "minPrice": 50000,
-      "maxPrice": 90000,
-      "averagePrice": 78000,
-      "changePercent": 25
+      "minPrice": 80000,
+      "maxPrice": 110000,
+      "averagePrice": 102000,
+      "changePercent": 22.22
     },
     {
       "id": "بادمجان-دلمه-ای",
       "title": "بادمجان دلمه ای",
-      "minPrice": 40000,
-      "maxPrice": 65000,
+      "minPrice": 50000,
+      "maxPrice": 60000,
       "averagePrice": 56000,
-      "changePercent": 0
+      "changePercent": 7.69
     },
     {
       "id": "بادمجان-قلمی",
       "title": "بادمجان قلمی",
       "minPrice": 40000,
-      "maxPrice": 75000,
-      "averagePrice": 59000,
-      "changePercent": 0
+      "maxPrice": 70000,
+      "averagePrice": 57000,
+      "changePercent": 6.67
     },
     {
       "id": "فلفل-دلمه-سبز-گلخانه",
       "title": "فلفل دلمه سبز گلخانه",
-      "minPrice": 50000,
-      "maxPrice": 130000,
-      "averagePrice": 92000,
-      "changePercent": 0
+      "minPrice": 90000,
+      "maxPrice": 120000,
+      "averagePrice": 103000,
+      "changePercent": 7.69
     },
     {
       "id": "فلفل-دلمه-رنگی",
@@ -122,81 +114,81 @@
       "id": "فلفل-تند-ریز-گلخانه",
       "title": "فلفل تند ریز گلخانه",
       "minPrice": 80000,
-      "maxPrice": 110000,
-      "averagePrice": 96000,
-      "changePercent": 0
+      "maxPrice": 120000,
+      "averagePrice": 102000,
+      "changePercent": 9.09
     },
     {
       "id": "فلفل-کاپی",
       "title": "فلفل کاپی",
       "minPrice": 100000,
-      "maxPrice": 220000,
-      "averagePrice": 165000,
-      "changePercent": 4.35
+      "maxPrice": 180000,
+      "averagePrice": 142000,
+      "changePercent": 18.18
     },
     {
       "id": "هندوانه",
       "title": "هندوانه",
       "minPrice": 15000,
-      "maxPrice": 45000,
-      "averagePrice": 37000,
-      "changePercent": 12.5
+      "maxPrice": 50000,
+      "averagePrice": 39000,
+      "changePercent": 11.11
     },
     {
       "id": "موز-اکوادور",
       "title": "موز اکوادور",
-      "minPrice": 460000,
-      "maxPrice": 470000,
-      "averagePrice": 466000,
-      "changePercent": 4.44
+      "minPrice": 420000,
+      "maxPrice": 440000,
+      "averagePrice": 431000,
+      "changePercent": 6.38
     },
     {
       "id": "سیب-قرمز",
       "title": "سیب قرمز",
       "minPrice": 60000,
       "maxPrice": 120000,
-      "averagePrice": 89000,
-      "changePercent": 9.09
+      "averagePrice": 90000,
+      "changePercent": 0
     },
     {
       "id": "سیب-سفید",
       "title": "سیب سفید",
       "minPrice": 60000,
       "maxPrice": 120000,
-      "averagePrice": 89000,
+      "averagePrice": 90000,
       "changePercent": 0
     },
     {
       "id": "خربزه",
       "title": "خربزه",
       "minPrice": 15000,
-      "maxPrice": 35000,
-      "averagePrice": 25000,
-      "changePercent": 16.67
+      "maxPrice": 45000,
+      "averagePrice": 32000,
+      "changePercent": 28.57
     },
     {
       "id": "پرتقال-تامسون",
       "title": "پرتقال تامسون",
       "minPrice": 50000,
-      "maxPrice": 90000,
-      "averagePrice": 66000,
-      "changePercent": 0
+      "maxPrice": 100000,
+      "averagePrice": 73000,
+      "changePercent": 11.11
     },
     {
       "id": "نارنگی",
       "title": "نارنگی",
       "minPrice": 60000,
       "maxPrice": 110000,
-      "averagePrice": 88000,
+      "averagePrice": 89000,
       "changePercent": 0
     },
     {
       "id": "بادمجان-گلخانه-ای",
       "title": "بادمجان گلخانه ای",
       "minPrice": 90000,
-      "maxPrice": 110000,
-      "averagePrice": 101000,
-      "changePercent": 8.33
+      "maxPrice": 100000,
+      "averagePrice": 95000,
+      "changePercent": 9.09
     },
     {
       "id": "سیر-تازه",
@@ -217,17 +209,17 @@
     {
       "id": "بلال",
       "title": "بلال",
-      "minPrice": 50000,
-      "maxPrice": 75000,
-      "averagePrice": 64000,
-      "changePercent": 15.38
+      "minPrice": 90000,
+      "maxPrice": 110000,
+      "averagePrice": 104000,
+      "changePercent": 46.67
     },
     {
       "id": "کرفس",
       "title": "کرفس",
-      "minPrice": 25000,
+      "minPrice": 30000,
       "maxPrice": 40000,
-      "averagePrice": 32000,
+      "averagePrice": 35000,
       "changePercent": 0
     },
     {
@@ -235,16 +227,8 @@
       "title": "انگور بی دانه قرمز ارومیه",
       "minPrice": 150000,
       "maxPrice": 320000,
-      "averagePrice": 248000,
-      "changePercent": 28
-    },
-    {
-      "id": "انگور-مهری",
-      "title": "انگور مهری",
-      "minPrice": 60000,
-      "maxPrice": 90000,
-      "averagePrice": 73000,
-      "changePercent": 18.18
+      "averagePrice": 255000,
+      "changePercent": 0
     },
     {
       "id": "انگور-بی-دانه-سفید",
@@ -258,65 +242,65 @@
       "id": "انگور-بی-دانه-سفید-ارومیه",
       "title": "انگور بی دانه سفید ارومیه",
       "minPrice": 100000,
-      "maxPrice": 200000,
-      "averagePrice": 157000,
-      "changePercent": 11.11
+      "maxPrice": 190000,
+      "averagePrice": 151000,
+      "changePercent": 5
     },
     {
       "id": "انار",
       "title": "انار",
       "minPrice": 60000,
-      "maxPrice": 150000,
-      "averagePrice": 106000,
-      "changePercent": 0
-    },
-    {
-      "id": "پسته-تازه",
-      "title": "پسته تازه",
-      "minPrice": 1300000,
-      "maxPrice": 1600000,
-      "averagePrice": 1465000,
-      "changePercent": 0
+      "maxPrice": 180000,
+      "averagePrice": 123000,
+      "changePercent": 20
     },
     {
       "id": "کیوی",
       "title": "کیوی",
-      "minPrice": 90000,
-      "maxPrice": 180000,
-      "averagePrice": 136000,
-      "changePercent": 0
+      "minPrice": 100000,
+      "maxPrice": 200000,
+      "averagePrice": 157000,
+      "changePercent": 11.11
     },
     {
       "id": "کاهو-پیچ-سالادی",
       "title": "کاهو پیچ سالادی",
-      "minPrice": 20000,
-      "maxPrice": 30000,
-      "averagePrice": 25000,
-      "changePercent": 20
+      "minPrice": 30000,
+      "maxPrice": 40000,
+      "averagePrice": 36000,
+      "changePercent": 33.33
     },
     {
       "id": "کاهو-رسمی",
       "title": "کاهو رسمی",
-      "minPrice": 20000,
-      "maxPrice": 30000,
-      "averagePrice": 26000,
-      "changePercent": 20
+      "minPrice": 30000,
+      "maxPrice": 40000,
+      "averagePrice": 36000,
+      "changePercent": 33.33
     },
     {
       "id": "کلم-بروکلی",
       "title": "کلم بروکلی",
-      "minPrice": 80000,
-      "maxPrice": 100000,
-      "averagePrice": 88000,
+      "minPrice": 70000,
+      "maxPrice": 85000,
+      "averagePrice": 77000,
+      "changePercent": 15
+    },
+    {
+      "id": "کلم-قمری",
+      "title": "کلم قمری",
+      "minPrice": 40000,
+      "maxPrice": 50000,
+      "averagePrice": 45000,
       "changePercent": 0
     },
     {
       "id": "کلم-سفید",
       "title": "کلم سفید",
-      "minPrice": 10000,
-      "maxPrice": 20000,
-      "averagePrice": 15000,
-      "changePercent": 0
+      "minPrice": 15000,
+      "maxPrice": 25000,
+      "averagePrice": 21000,
+      "changePercent": 25
     },
     {
       "id": "به",
@@ -331,79 +315,63 @@
       "title": "کلم قرمز",
       "minPrice": 15000,
       "maxPrice": 25000,
-      "averagePrice": 19000,
-      "changePercent": 25
+      "averagePrice": 20000,
+      "changePercent": 0
     },
     {
       "id": "گل-کلم",
       "title": "گل کلم",
       "minPrice": 40000,
-      "maxPrice": 60000,
-      "averagePrice": 51000,
-      "changePercent": 9.09
+      "maxPrice": 70000,
+      "averagePrice": 59000,
+      "changePercent": 16.67
     },
     {
       "id": "هویج",
       "title": "هویج",
-      "minPrice": 30000,
-      "maxPrice": 45000,
-      "averagePrice": 38000,
-      "changePercent": 0
+      "minPrice": 60000,
+      "maxPrice": 70000,
+      "averagePrice": 67000,
+      "changePercent": 55.56
     },
     {
       "id": "لیمو-شیرین",
       "title": "لیمو شیرین",
-      "minPrice": 60000,
-      "maxPrice": 100000,
-      "averagePrice": 76000,
-      "changePercent": 23.08
+      "minPrice": 80000,
+      "maxPrice": 120000,
+      "averagePrice": 99000,
+      "changePercent": 20
     },
     {
       "id": "لوبیا-سبز",
       "title": "لوبیا سبز",
-      "minPrice": 70000,
-      "maxPrice": 100000,
-      "averagePrice": 88000,
-      "changePercent": 17.65
-    },
-    {
-      "id": "خرمالو-شمال",
-      "title": "خرمالو شمال",
-      "minPrice": 55000,
-      "maxPrice": 75000,
-      "averagePrice": 65000,
-      "changePercent": 0
+      "minPrice": 80000,
+      "maxPrice": 120000,
+      "averagePrice": 108000,
+      "changePercent": 20
     },
     {
       "id": "گلابی-بیروتی",
       "title": "گلابی بیروتی",
       "minPrice": 220000,
       "maxPrice": 320000,
-      "averagePrice": 273000,
+      "averagePrice": 274000,
       "changePercent": 0
     },
     {
       "id": "کدو-مسمایی",
       "title": "کدو مسمایی",
       "minPrice": 50000,
-      "maxPrice": 100000,
-      "averagePrice": 81000,
-      "changePercent": 0
-    },
-    {
-      "id": "گلابی-دوشیز-و-درگزی",
-      "title": "گلابی دوشیز و درگزی",
-      "minPrice": 110000,
-      "maxPrice": 180000,
-      "averagePrice": 145000,
-      "changePercent": 0
+      "maxPrice": 110000,
+      "averagePrice": 92000,
+      "changePercent": 10
     },
     {
       "id": "کدو-حلوایی",
       "title": "کدو حلوایی",
-      "minPrice": 25000,
+      "minPrice": 30000,
       "maxPrice": 40000,
-      "averagePrice": 33000,
+      "averagePrice": 35000,
       "changePercent": 0
     },
     {
@@ -415,12 +383,20 @@
       "changePercent": 0
     },
     {
+      "id": "پیاز-شیری-جیرفتی",
+      "title": "پیاز شیری جیرفتی",
+      "minPrice": 120000,
+      "maxPrice": 130000,
+      "averagePrice": 125000,
+      "changePercent": 0
+    },
+    {
       "id": "موز-ایرانی",
       "title": "موز ایرانی",
       "minPrice": 150000,
-      "maxPrice": 160000,
-      "averagePrice": 156000,
-      "changePercent": 11.11
+      "maxPrice": 170000,
+      "averagePrice": 161000,
+      "changePercent": 6.25
     },
     {
       "id": "لوبیا-چیتی-با-غلاف",
@@ -435,7 +411,7 @@
       "title": "آووکادو دانه ای",
       "minPrice": 100000,
       "maxPrice": 150000,
-      "averagePrice": 122000,
+      "averagePrice": 125000,
       "changePercent": 0
     },
     {
@@ -443,32 +419,32 @@
       "title": "سیر خشک",
       "minPrice": 150000,
       "maxPrice": 200000,
-      "averagePrice": 181000,
+      "averagePrice": 177000,
       "changePercent": 0
     },
     {
       "id": "گوجه-زیتونی",
       "title": "گوجه زیتونی",
       "minPrice": 300000,
-      "maxPrice": 450000,
-      "averagePrice": 401000,
-      "changePercent": 0
+      "maxPrice": 500000,
+      "averagePrice": 422000,
+      "changePercent": 11.11
     },
     {
       "id": "لیمو-ترش-سنگی",
       "title": "لیمو ترش سنگی",
-      "minPrice": 70000,
-      "maxPrice": 200000,
-      "averagePrice": 136000,
-      "changePercent": 0
+      "minPrice": 120000,
+      "maxPrice": 180000,
+      "averagePrice": 149000,
+      "changePercent": 10
     },
     {
       "id": "پیاز-زرد-زنجان",
       "title": "پیاز زرد زنجان",
-      "minPrice": 100000,
-      "maxPrice": 110000,
-      "averagePrice": 107000,
-      "changePercent": 0
+      "minPrice": 110000,
+      "maxPrice": 120000,
+      "averagePrice": 117000,
+      "changePercent": 9.09
     },
     {
       "id": "سیب-زمینی-ترشی",
@@ -482,97 +458,113 @@
       "id": "بادمجان-لامپی",
       "title": "بادمجان لامپی",
       "minPrice": 90000,
-      "maxPrice": 110000,
-      "averagePrice": 99000,
-      "changePercent": 8.33
+      "maxPrice": 100000,
+      "averagePrice": 94000,
+      "changePercent": 9.09
     },
     {
       "id": "ترب-سفید",
       "title": "ترب سفید",
       "minPrice": 30000,
-      "maxPrice": 50000,
-      "averagePrice": 43000,
-      "changePercent": 11.11
+      "maxPrice": 40000,
+      "averagePrice": 36000,
+      "changePercent": 20
     },
     {
       "id": "ترب-سیاه",
       "title": "ترب سیاه",
       "minPrice": 30000,
-      "maxPrice": 50000,
-      "averagePrice": 39000,
-      "changePercent": 11.11
-    },
-    {
-      "id": "زرشک-تازه",
-      "title": "زرشک تازه",
-      "minPrice": 170000,
-      "maxPrice": 220000,
-      "averagePrice": 193000,
-      "changePercent": 12
+      "maxPrice": 40000,
+      "averagePrice": 34000,
+      "changePercent": 20
     },
     {
       "id": "انگور-کلاهداری-بجنوردی",
       "title": "انگور کلاهداری بجنوردی",
       "minPrice": 60000,
-      "maxPrice": 75000,
-      "averagePrice": 67000,
-      "changePercent": 0
+      "maxPrice": 70000,
+      "averagePrice": 65000,
+      "changePercent": 6.67
     },
     {
       "id": "پرتقال-ناول-جنوب",
       "title": "پرتقال ناول جنوب",
       "minPrice": 140000,
       "maxPrice": 200000,
-      "averagePrice": 174000,
+      "averagePrice": 173000,
       "changePercent": 0
     },
     {
       "id": "شلغم",
       "title": "شلغم",
-      "minPrice": 30000,
-      "maxPrice": 50000,
-      "averagePrice": 40000,
-      "changePercent": 0
+      "minPrice": 50000,
+      "maxPrice": 60000,
+      "averagePrice": 56000,
+      "changePercent": 20
     },
     {
       "id": "لبو",
       "title": "لبو",
       "minPrice": 30000,
       "maxPrice": 45000,
-      "averagePrice": 38000,
+      "averagePrice": 39000,
       "changePercent": 0
     },
     {
       "id": "خرمالو-دور-شهری",
       "title": "خرمالو دور شهری",
       "minPrice": 80000,
-      "maxPrice": 130000,
-      "averagePrice": 97000,
-      "changePercent": 8.33
+      "maxPrice": 150000,
+      "averagePrice": 113000,
+      "changePercent": 15.38
     },
     {
       "id": "ازگیل",
       "title": "ازگیل",
-      "minPrice": 80000,
-      "maxPrice": 130000,
-      "averagePrice": 105000,
-      "changePercent": 0
+      "minPrice": 100000,
+      "maxPrice": 150000,
+      "averagePrice": 131000,
+      "changePercent": 15.38
     },
     {
       "id": "سیب-فرانسوی",
       "title": "سیب فرانسوی",
+      "minPrice": 100000,
+      "maxPrice": 190000,
+      "averagePrice": 164000,
+      "changePercent": 26.67
+    },
+    {
+      "id": "گلابی-اسپادانا",
+      "title": "گلابی اسپادانا",
+      "minPrice": 150000,
+      "maxPrice": 200000,
+      "averagePrice": 167000,
+      "changePercent": 9.09
+    },
+    {
+      "id": "پیاز-شیری-انباری",
+      "title": "پیاز شیری انباری",
+      "minPrice": 110000,
+      "maxPrice": 120000,
+      "averagePrice": 115000,
+      "changePercent": 0
+    },
+    {
+      "id": "گلابی-درگزی",
+      "title": "گلابی درگزی",
       "minPrice": 100000,
       "maxPrice": 150000,
       "averagePrice": 125000,
       "changePercent": 0
     },
     {
-      "id": "گلابی-اسپادانا",
-      "title": "گلابی اسپادانا",
-      "minPrice": 150000,
-      "maxPrice": 220000,
-      "averagePrice": 172000,
-      "changePercent": 12
+      "id": "گلابی-دوشیز",
+      "title": "گلابی دوشیز",
+      "minPrice": 110000,
+      "maxPrice": 180000,
+      "averagePrice": 145000,
+      "changePercent": 0
     }
   ]
 }
