@@ -2,7 +2,7 @@
   "source": "sanjagh",
   "groupId": "building",
   "currency": "تومان",
-  "generatedAt": "2026-12-04T13:50:06.720Z",
+  "generatedAt": "2026-12-11T19:58:24.732Z",
   "types": [
     {
       "id": "building-painting",
@@ -10,8 +10,8 @@
       "slug": "نقاشی-ساختمان",
       "order": 0,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "flooring",
@@ -19,8 +19,8 @@
       "slug": "نصب-کفپوش",
       "order": 1,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "kitchen-cabinet",
@@ -28,8 +28,8 @@
       "slug": "طراحی-و-ساخت-کابینت-آشپزخانه",
       "order": 2,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "carpentry",
@@ -37,8 +37,8 @@
       "slug": "نجاری",
       "order": 3,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "double-glazed",
@@ -46,8 +46,8 @@
       "slug": "نصب-شیشه-دوجداره",
       "order": 4,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "steel-shutter",
@@ -55,8 +55,8 @@
       "slug": "ساخت-کرکره-آهنی-مغازه",
       "order": 5,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "prefab",
@@ -64,8 +64,8 @@
       "slug": "ساخت-نصب-و-تعمیر-سوله-و-کانکس",
       "order": 6,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "common-area-sensor",
@@ -73,8 +73,8 @@
       "slug": "نصب-و-تعمیر-سنسور-و-تایمر-مشاعات",
       "order": 7,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "electric-fence",
@@ -91,8 +91,8 @@
       "slug": "رنگ-آمیزی-استخر",
       "order": 9,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "pool-service",
@@ -100,8 +100,8 @@
       "slug": "سرویس-و-نگهداری-استخر",
       "order": 10,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:50:06.720Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T19:58:24.732Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     }
   ],
   "items": [
@@ -111,11 +111,11 @@
       "type": "نقاشی ساختمان",
       "title": "رنگ روغن ساختمان با مصالح",
       "unit": "هر متر مربع",
-      "minPrice": 340000,
+      "minPrice": 350000,
       "maxPrice": 400000,
-      "averagePrice": 370000,
-      "changePercent": 5.71,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 375000,
+      "changePercent": 1.35,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-روغن-ساختمان-بدون-مصالح",
@@ -124,10 +124,10 @@
       "title": "رنگ روغن ساختمان بدون مصالح",
       "unit": "هر متر مربع",
       "minPrice": 200000,
-      "maxPrice": 270000,
-      "averagePrice": 235000,
-      "changePercent": 4.44,
-      "updatedAt": "2026-11-27T12:56:47.370Z"
+      "maxPrice": 300000,
+      "averagePrice": 250000,
+      "changePercent": 6.38,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-پلاستیک-ساختمان-با-مصالح",
@@ -172,10 +172,10 @@
       "title": "رنگ اکریلیک ساختمان بدون مصالح",
       "unit": "هر متر مربع",
       "minPrice": 200000,
-      "maxPrice": 250000,
-      "averagePrice": 225000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:28.502Z"
+      "maxPrice": 280000,
+      "averagePrice": 240000,
+      "changePercent": 6.67,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نقاشی-روی-کناف",
@@ -184,10 +184,10 @@
       "title": "نقاشی روی کناف",
       "unit": "هر متر مربع",
       "minPrice": 350000,
-      "maxPrice": 400000,
-      "averagePrice": 375000,
-      "changePercent": 7.14,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 450000,
+      "averagePrice": 400000,
+      "changePercent": 6.67,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-درب-و-پنجره",
@@ -196,10 +196,10 @@
       "title": "رنگ درب و پنجره",
       "unit": "هر متر طول",
       "minPrice": 250000,
-      "maxPrice": 300000,
-      "averagePrice": 275000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:28.502Z"
+      "maxPrice": 350000,
+      "averagePrice": 300000,
+      "changePercent": 9.09,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-نرده-(راه-پله،-حفاظ-و-..)",
@@ -243,11 +243,11 @@
       "type": "نقاشی ساختمان",
       "title": "بتونه کشی و درزگیری کناف",
       "unit": "هر متر مربع",
-      "minPrice": 150000,
-      "maxPrice": 200000,
-      "averagePrice": 175000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:28.502Z"
+      "minPrice": 170000,
+      "maxPrice": 220000,
+      "averagePrice": 195000,
+      "changePercent": 11.43,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "زیرسازی",
@@ -255,11 +255,11 @@
       "type": "نقاشی ساختمان",
       "title": "زیرسازی",
       "unit": "هر متر مربع",
-      "minPrice": 120000,
-      "maxPrice": 180000,
-      "averagePrice": 150000,
-      "changePercent": 15.38,
-      "updatedAt": "2026-11-20T12:00:48.345Z"
+      "minPrice": 150000,
+      "maxPrice": 200000,
+      "averagePrice": 175000,
+      "changePercent": 16.67,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نصب-کفپوش-pvc-رولی",
@@ -279,11 +279,11 @@
       "type": "کفپوش",
       "title": "نصب کفپوش pvc تایلی",
       "unit": "هر متر مربع",
-      "minPrice": 180000,
-      "maxPrice": 240000,
-      "averagePrice": 210000,
-      "changePercent": -4.55,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 200000,
+      "maxPrice": 250000,
+      "averagePrice": 225000,
+      "changePercent": 7.14,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "اجرای-کفپوش-اپوکسی-بدون-مصالح",
@@ -292,10 +292,10 @@
       "title": "اجرای کفپوش اپوکسی بدون مصالح",
       "unit": "هر متر مربع",
       "minPrice": 225000,
-      "maxPrice": 310000,
-      "averagePrice": 267500,
-      "changePercent": 7,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 285000,
+      "averagePrice": 255000,
+      "changePercent": -4.67,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نصب-کفپوش-وینیل",
@@ -303,11 +303,11 @@
       "type": "کفپوش",
       "title": "نصب کفپوش وینیل",
       "unit": "هر متر مربع",
-      "minPrice": 180000,
+      "minPrice": 165000,
       "maxPrice": 250000,
-      "averagePrice": 215000,
-      "changePercent": 16.22,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 207500,
+      "changePercent": -3.49,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نصب-کفپوش-زیر-50-متر",
@@ -315,11 +315,11 @@
       "type": "کفپوش",
       "title": "نصب کفپوش زیر 50 متر",
       "unit": "پروژه‌ای",
-      "minPrice": 3500000,
+      "minPrice": 4000000,
       "maxPrice": 5000000,
-      "averagePrice": 4250000,
-      "changePercent": 6.25,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 4500000,
+      "changePercent": 5.88,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "زیرسازی",
@@ -327,11 +327,11 @@
       "type": "کفپوش",
       "title": "زیرسازی",
       "unit": "هر متر مربع",
-      "minPrice": 95000,
+      "minPrice": 100000,
       "maxPrice": 150000,
-      "averagePrice": 122500,
-      "changePercent": 2.08,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 125000,
+      "changePercent": 2.04,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "حداقل-دستمزد-و-کارشناسی",
@@ -351,11 +351,11 @@
       "type": "کفپوش",
       "title": "ایاب و ذهاب",
       "unit": "هر سرویس",
-      "minPrice": 522000,
-      "maxPrice": 690000,
-      "averagePrice": 606000,
-      "changePercent": 9.09,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 435000,
+      "maxPrice": 575000,
+      "averagePrice": 505000,
+      "changePercent": -16.67,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "طراحی-و-ساخت-کابینت-چوبی",
@@ -364,10 +364,10 @@
       "title": "طراحی و ساخت کابینت چوبی",
       "unit": "هر متر طول",
       "minPrice": 42000000,
-      "maxPrice": 60000000,
-      "averagePrice": 51000000,
-      "changePercent": 2,
-      "updatedAt": "2026-11-27T12:56:47.370Z"
+      "maxPrice": 67500000,
+      "averagePrice": 54750000,
+      "changePercent": 7.35,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "طراحی-و-ساخت-کابینت-ام‌دی‌اف",
@@ -376,10 +376,10 @@
       "title": "طراحی و ساخت کابینت ام‌دی‌اف",
       "unit": "هر متر طول",
       "minPrice": 30000000,
-      "maxPrice": 38000000,
-      "averagePrice": 34000000,
-      "changePercent": 6.25,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 38500000,
+      "averagePrice": 34250000,
+      "changePercent": 0.74,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کابینت-ام‌دی‌اف-با-روکش-ممبران",
@@ -387,11 +387,11 @@
       "type": "کابینت آشپزخانه",
       "title": "ساخت کابینت ام‌دی‌اف با روکش ممبران",
       "unit": "هر متر طول",
-      "minPrice": 40000000,
-      "maxPrice": 48000000,
-      "averagePrice": 44000000,
-      "changePercent": 4.76,
-      "updatedAt": "2026-11-27T12:56:47.370Z"
+      "minPrice": 40500000,
+      "maxPrice": 50000000,
+      "averagePrice": 45250000,
+      "changePercent": 2.84,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کابینت-ام‌دی‌اف-با-روکش-PVC",
@@ -399,11 +399,11 @@
       "type": "کابینت آشپزخانه",
       "title": "ساخت کابینت ام‌دی‌اف با روکش PVC",
       "unit": "هر متر طول",
-      "minPrice": 35000000,
-      "maxPrice": 40000000,
-      "averagePrice": 37500000,
-      "changePercent": 4.17,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 35500000,
+      "maxPrice": 42000000,
+      "averagePrice": 38750000,
+      "changePercent": 3.33,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کابینت-ام‌دی‌اف-با-روکش-پلی‌اورتان",
@@ -411,11 +411,11 @@
       "type": "کابینت آشپزخانه",
       "title": "ساخت کابینت ام‌دی‌اف با روکش پلی‌اورتان",
       "unit": "هر متر طول",
-      "minPrice": 47000000,
-      "maxPrice": 57500000,
-      "averagePrice": 52250000,
-      "changePercent": 4.5,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 48000000,
+      "maxPrice": 60000000,
+      "averagePrice": 54000000,
+      "changePercent": 3.35,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کابینت-ام‌دی‌اف-با-روکش-چوب",
@@ -424,10 +424,10 @@
       "title": "ساخت کابینت ام‌دی‌اف با روکش چوب",
       "unit": "هر متر طول",
       "minPrice": 45000000,
-      "maxPrice": 55000000,
-      "averagePrice": 50000000,
-      "changePercent": 4.71,
-      "updatedAt": "2026-11-20T12:00:48.345Z"
+      "maxPrice": 60000000,
+      "averagePrice": 52500000,
+      "changePercent": 5,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کابینت-ام‌دی‌اف-با-روکش-هایگلاس",
@@ -447,11 +447,11 @@
       "type": "کابینت آشپزخانه",
       "title": "ساخت کابینت ام‌دی‌اف با روکش لمینت",
       "unit": "هر متر طول",
-      "minPrice": 27500000,
+      "minPrice": 28000000,
       "maxPrice": 35000000,
-      "averagePrice": 31250000,
-      "changePercent": 9.65,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 31500000,
+      "changePercent": 0.8,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-و-طراحی-کابینت-فلزی",
@@ -483,11 +483,11 @@
       "type": "کابینت آشپزخانه",
       "title": "بازدید اولیه و تهیه 3d کامپیوتری",
       "unit": "پروژه‌ای",
-      "minPrice": 1800000,
-      "maxPrice": 3800000,
-      "averagePrice": 2800000,
-      "changePercent": -3.45,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 1900000,
+      "maxPrice": 4000000,
+      "averagePrice": 2950000,
+      "changePercent": 5.36,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "حداقل-دستمزد-و-کارشناسی",
@@ -519,11 +519,11 @@
       "type": "نجاری",
       "title": "ساخت مبلمان ۷ نفره چوب",
       "unit": "کل کار",
-      "minPrice": 23500000,
-      "maxPrice": 94500000,
-      "averagePrice": 59000000,
-      "changePercent": 5.36,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 22000000,
+      "maxPrice": 90000000,
+      "averagePrice": 56000000,
+      "changePercent": -5.08,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-مبلمان-۹-نفره-چوب",
@@ -531,11 +531,11 @@
       "type": "نجاری",
       "title": "ساخت مبلمان ۹ نفره چوب",
       "unit": "کل کار",
-      "minPrice": 45000000,
-      "maxPrice": 145000000,
-      "averagePrice": 95000000,
-      "changePercent": 15.15,
-      "updatedAt": "2026-11-27T12:56:47.370Z"
+      "minPrice": 62500000,
+      "maxPrice": 135000000,
+      "averagePrice": 98750000,
+      "changePercent": 3.95,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-بوفه-و-کنسول-چوبی",
@@ -544,10 +544,10 @@
       "title": "ساخت بوفه و کنسول چوبی",
       "unit": "کل کار",
       "minPrice": 15000000,
-      "maxPrice": 60000000,
-      "averagePrice": 37500000,
-      "changePercent": -6.25,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 70000000,
+      "averagePrice": 42500000,
+      "changePercent": 13.33,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-قفسه-و-شلف-چوبی",
@@ -555,11 +555,11 @@
       "type": "نجاری",
       "title": "ساخت قفسه و شلف چوبی",
       "unit": "کل کار",
-      "minPrice": 4000000,
-      "maxPrice": 12500000,
-      "averagePrice": 8250000,
-      "changePercent": -17.5,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 4500000,
+      "maxPrice": 13500000,
+      "averagePrice": 9000000,
+      "changePercent": 9.09,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کمد-دیواری-چوبی",
@@ -580,10 +580,10 @@
       "title": "ساخت میز ناهارخوری چوبی",
       "unit": "کل کار",
       "minPrice": 25000000,
-      "maxPrice": 82500000,
-      "averagePrice": 53750000,
-      "changePercent": 30.3,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 95000000,
+      "averagePrice": 60000000,
+      "changePercent": 11.63,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-تخت-خواب-چوبی",
@@ -591,11 +591,11 @@
       "type": "نجاری",
       "title": "ساخت تخت خواب چوبی",
       "unit": "کل کار",
-      "minPrice": 12000000,
-      "maxPrice": 58000000,
-      "averagePrice": 35000000,
-      "changePercent": -8.5,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 13500000,
+      "maxPrice": 63000000,
+      "averagePrice": 38250000,
+      "changePercent": 9.29,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-نرده-چوبی",
@@ -604,10 +604,10 @@
       "title": "ساخت نرده چوبی",
       "unit": "کل کار",
       "minPrice": 5000000,
-      "maxPrice": 10000000,
-      "averagePrice": 7500000,
-      "changePercent": 0.33,
-      "updatedAt": "2026-11-27T12:56:47.370Z"
+      "maxPrice": 12000000,
+      "averagePrice": 8500000,
+      "changePercent": 13.33,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-جاکفشی-چوبی",
@@ -615,11 +615,11 @@
       "type": "نجاری",
       "title": "ساخت جاکفشی چوبی",
       "unit": "کل کار",
-      "minPrice": 5000000,
-      "maxPrice": 10000000,
-      "averagePrice": 7500000,
-      "changePercent": -34.07,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 8000000,
+      "maxPrice": 25000000,
+      "averagePrice": 16500000,
+      "changePercent": 120,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-دراور-چوبی",
@@ -627,11 +627,11 @@
       "type": "نجاری",
       "title": "ساخت دراور چوبی",
       "unit": "کل کار",
-      "minPrice": 11000000,
+      "minPrice": 15000000,
       "maxPrice": 35000000,
-      "averagePrice": 23000000,
-      "changePercent": -8,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 25000000,
+      "changePercent": 8.7,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کتابخانه-چوبی",
@@ -639,11 +639,11 @@
       "type": "نجاری",
       "title": "ساخت کتابخانه چوبی",
       "unit": "کل کار",
-      "minPrice": 18000000,
-      "maxPrice": 50000000,
-      "averagePrice": 34000000,
-      "changePercent": -8.11,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 19000000,
+      "maxPrice": 47500000,
+      "averagePrice": 33250000,
+      "changePercent": -2.21,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-صندلی-چوبی",
@@ -651,11 +651,11 @@
       "type": "نجاری",
       "title": "ساخت صندلی چوبی",
       "unit": "کل کار",
-      "minPrice": 8750000,
+      "minPrice": 6500000,
       "maxPrice": 20000000,
-      "averagePrice": 14375000,
-      "changePercent": 9.52,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 13250000,
+      "changePercent": -7.83,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-پنجره-چوبی",
@@ -675,11 +675,11 @@
       "type": "نجاری",
       "title": "ساخت میز مدیریتی چوبی",
       "unit": "کل کار",
-      "minPrice": 20000000,
-      "maxPrice": 82500000,
-      "averagePrice": 51250000,
-      "changePercent": 64,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 22500000,
+      "maxPrice": 75000000,
+      "averagePrice": 48750000,
+      "changePercent": -4.88,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "حداقل-دستمزد-و-کارشناسی",
@@ -687,11 +687,11 @@
       "type": "نجاری",
       "title": "حداقل دستمزد و کارشناسی",
       "unit": "پروژه‌ای",
-      "minPrice": 1000000,
-      "maxPrice": 1600000,
-      "averagePrice": 1300000,
-      "changePercent": 30,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 1200000,
+      "maxPrice": 2000000,
+      "averagePrice": 1600000,
+      "changePercent": 23.08,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ایاب-و-ذهاب",
@@ -711,11 +711,11 @@
       "type": "شیشه دوجداره",
       "title": "نصب شیشه دوجداره ساده",
       "unit": "هر متر مربع",
-      "minPrice": 1000000,
-      "maxPrice": 1200000,
-      "averagePrice": 1100000,
-      "changePercent": -12,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 1100000,
+      "maxPrice": 1400000,
+      "averagePrice": 1250000,
+      "changePercent": 13.64,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نصب-شیشه-رفلکس-دوجداره",
@@ -831,11 +831,11 @@
       "type": "کرکره آهنی",
       "title": "آهن کشی",
       "unit": "هر متر مربع",
-      "minPrice": 896000,
-      "maxPrice": 1500000,
-      "averagePrice": 1198000,
-      "changePercent": 23.51,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 600000,
+      "maxPrice": 1470000,
+      "averagePrice": 1035000,
+      "changePercent": -13.61,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "آهنگری",
@@ -843,11 +843,11 @@
       "type": "کرکره آهنی",
       "title": "آهنگری",
       "unit": "کیلویی",
-      "minPrice": 230000,
+      "minPrice": 215000,
       "maxPrice": 250000,
-      "averagePrice": 240000,
-      "changePercent": 86.77,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 232500,
+      "changePercent": -3.12,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "آهنگری-روزمزد",
@@ -855,11 +855,11 @@
       "type": "کرکره آهنی",
       "title": "آهنگری روزمزد",
       "unit": "روزی",
-      "minPrice": 4750000,
-      "maxPrice": 6000000,
-      "averagePrice": 5375000,
-      "changePercent": 34.38,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 3500000,
+      "maxPrice": 5000000,
+      "averagePrice": 4250000,
+      "changePercent": -20.93,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "جوشکاری-روزمزد",
@@ -867,11 +867,11 @@
       "type": "کرکره آهنی",
       "title": "جوشکاری روزمزد",
       "unit": "روزی",
-      "minPrice": 4000000,
-      "maxPrice": 6000000,
-      "averagePrice": 5000000,
-      "changePercent": 17.65,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 3500000,
+      "maxPrice": 5000000,
+      "averagePrice": 4250000,
+      "changePercent": -15,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-سوله-سبک-نیمه-خرپایی",
@@ -879,11 +879,11 @@
       "type": "سوله و کانکس",
       "title": "ساخت سوله سبک نیمه خرپایی",
       "unit": "هر متر مربع",
-      "minPrice": 350000,
-      "maxPrice": 450000,
+      "minPrice": 375000,
+      "maxPrice": 425000,
       "averagePrice": 400000,
-      "changePercent": 1.27,
-      "updatedAt": "2026-11-27T12:56:47.370Z"
+      "changePercent": 0,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-سوله-سبک-تمام-خرپایی",
@@ -891,11 +891,11 @@
       "type": "سوله و کانکس",
       "title": "ساخت سوله سبک تمام خرپایی",
       "unit": "هر متر مربع",
-      "minPrice": 300000,
-      "maxPrice": 450000,
-      "averagePrice": 375000,
-      "changePercent": -6.25,
-      "updatedAt": "2026-11-06T11:18:41.063Z"
+      "minPrice": 350000,
+      "maxPrice": 500000,
+      "averagePrice": 425000,
+      "changePercent": 13.33,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-سوله-صنعتی-تیرورقی",
@@ -904,10 +904,10 @@
       "title": "ساخت سوله صنعتی تیرورقی",
       "unit": "هر متر مربع",
       "minPrice": 500000,
-      "maxPrice": 675000,
-      "averagePrice": 587500,
-      "changePercent": 2.17,
-      "updatedAt": "2026-11-27T12:56:47.370Z"
+      "maxPrice": 700000,
+      "averagePrice": 600000,
+      "changePercent": 2.13,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "جوشکاری-اسکلت-فلزی-و-سوله",
@@ -916,10 +916,10 @@
       "title": "جوشکاری اسکلت فلزی و سوله",
       "unit": "کیلویی",
       "minPrice": 20000,
-      "maxPrice": 30000,
-      "averagePrice": 25000,
-      "changePercent": 4.17,
-      "updatedAt": "2026-11-20T12:00:48.345Z"
+      "maxPrice": 33800,
+      "averagePrice": 26900,
+      "changePercent": 7.6,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کانکس-کمتر-از-30-متر",
@@ -939,11 +939,11 @@
       "type": "سوله و کانکس",
       "title": "ساخت کانکس بیش از 30 متر",
       "unit": "هر متر مربع",
-      "minPrice": 2750000,
-      "maxPrice": 4750000,
-      "averagePrice": 3750000,
-      "changePercent": 0,
-      "updatedAt": "2026-11-20T12:00:48.345Z"
+      "minPrice": 3000000,
+      "maxPrice": 5000000,
+      "averagePrice": 4000000,
+      "changePercent": 6.67,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کانکس-ویلایی",
@@ -951,11 +951,11 @@
       "type": "سوله و کانکس",
       "title": "ساخت کانکس ویلایی",
       "unit": "هر متر مربع",
-      "minPrice": 1350000,
-      "maxPrice": 2000000,
-      "averagePrice": 1675000,
-      "changePercent": 4.69,
-      "updatedAt": "2026-11-13T11:23:57.918Z"
+      "minPrice": 1500000,
+      "maxPrice": 2220000,
+      "averagePrice": 1860000,
+      "changePercent": 11.04,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ساخت-کانکس-مسکونی",
@@ -963,11 +963,11 @@
       "type": "سوله و کانکس",
       "title": "ساخت کانکس مسکونی",
       "unit": "هر متر مربع",
-      "minPrice": 1500000,
-      "maxPrice": 2000000,
-      "averagePrice": 1750000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:28.502Z"
+      "minPrice": 1600000,
+      "maxPrice": 2220000,
+      "averagePrice": 1910000,
+      "changePercent": 9.14,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نصب-تایمر-راه-پله",
@@ -975,11 +975,11 @@
       "type": "سنسور و تایمر مشاعات",
       "title": "نصب تایمر راه پله",
       "unit": "هر عدد",
-      "minPrice": 450000,
+      "minPrice": 500000,
       "maxPrice": 700000,
-      "averagePrice": 575000,
-      "changePercent": 4.55,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 600000,
+      "changePercent": 4.35,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "تعویض-تایمر-راه-پله",
@@ -1000,10 +1000,10 @@
       "title": "تنظیم تایمر",
       "unit": "هر عدد",
       "minPrice": 250000,
-      "maxPrice": 375000,
-      "averagePrice": 312500,
-      "changePercent": 8.7,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 350000,
+      "averagePrice": 300000,
+      "changePercent": -4,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نصب-سنسور",
@@ -1011,11 +1011,11 @@
       "type": "سنسور و تایمر مشاعات",
       "title": "نصب سنسور",
       "unit": "هر عدد",
-      "minPrice": 400000,
-      "maxPrice": 525000,
-      "averagePrice": 462500,
-      "changePercent": 8.82,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 425000,
+      "maxPrice": 550000,
+      "averagePrice": 487500,
+      "changePercent": 5.41,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "تنظیم-سنسور",
@@ -1024,10 +1024,10 @@
       "title": "تنظیم سنسور",
       "unit": "هر عدد",
       "minPrice": 200000,
-      "maxPrice": 300000,
-      "averagePrice": 250000,
-      "changePercent": 11.11,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 350000,
+      "averagePrice": 275000,
+      "changePercent": 10,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "تعویض-سنسور",
@@ -1047,11 +1047,11 @@
       "type": "سنسور و تایمر مشاعات",
       "title": "نصب چراغ سنسوردار",
       "unit": "هر عدد",
-      "minPrice": 375000,
-      "maxPrice": 500000,
-      "averagePrice": 437500,
-      "changePercent": 2.94,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 450000,
+      "maxPrice": 600000,
+      "averagePrice": 525000,
+      "changePercent": 20,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "تعویض-چراغ-سنسوردار",
@@ -1059,11 +1059,11 @@
       "type": "سنسور و تایمر مشاعات",
       "title": "تعویض چراغ سنسوردار",
       "unit": "هر عدد",
-      "minPrice": 350000,
+      "minPrice": 375000,
       "maxPrice": 500000,
-      "averagePrice": 425000,
-      "changePercent": 13.33,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 437500,
+      "changePercent": 2.94,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نصب-یا-تعویض-فتوسل-(چشمی)",
@@ -1072,10 +1072,10 @@
       "title": "نصب یا تعویض فتوسل (چشمی)",
       "unit": "هر عدد",
       "minPrice": 400000,
-      "maxPrice": 575000,
-      "averagePrice": 487500,
-      "changePercent": 5.41,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 600000,
+      "averagePrice": 500000,
+      "changePercent": 2.56,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نصب-سنسور-و-تایمر-به-همراه-کنتاکتور",
@@ -1083,11 +1083,11 @@
       "type": "سنسور و تایمر مشاعات",
       "title": "نصب سنسور و تایمر به همراه کنتاکتور",
       "unit": "هر عدد",
-      "minPrice": 700000,
+      "minPrice": 750000,
       "maxPrice": 1000000,
-      "averagePrice": 850000,
-      "changePercent": 3.03,
-      "updatedAt": "2026-11-06T11:18:41.063Z"
+      "averagePrice": 875000,
+      "changePercent": 2.94,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "سیم-کشی-روکار",
@@ -1095,11 +1095,11 @@
       "type": "سنسور و تایمر مشاعات",
       "title": "سیم کشی روکار",
       "unit": "متری",
-      "minPrice": 85000,
-      "maxPrice": 100000,
-      "averagePrice": 92500,
-      "changePercent": 8.82,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 87500,
+      "maxPrice": 118000,
+      "averagePrice": 102750,
+      "changePercent": 11.08,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "سیم-کشی-توکار",
@@ -1107,11 +1107,11 @@
       "type": "سنسور و تایمر مشاعات",
       "title": "سیم کشی توکار",
       "unit": "متری",
-      "minPrice": 80000,
-      "maxPrice": 143000,
-      "averagePrice": 111500,
-      "changePercent": 3.72,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 90000,
+      "maxPrice": 165000,
+      "averagePrice": 127500,
+      "changePercent": 14.35,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "عیب-یابی-و-تست",
@@ -1132,10 +1132,10 @@
       "title": "حداقل دستمزد و کارشناسی",
       "unit": "پروژه‌ای",
       "minPrice": 500000,
-      "maxPrice": 800000,
-      "averagePrice": 650000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:28.502Z"
+      "maxPrice": 1000000,
+      "averagePrice": 750000,
+      "changePercent": 15.38,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "ایاب-و-ذهاب",
@@ -1168,10 +1168,10 @@
       "title": "رنگ نانو بدون مصالح",
       "unit": "هر متر مربع",
       "minPrice": 300000,
-      "maxPrice": 350000,
-      "averagePrice": 325000,
-      "changePercent": 8.33,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 400000,
+      "averagePrice": 350000,
+      "changePercent": 7.69,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-نانو-با-مصالح",
@@ -1180,10 +1180,10 @@
       "title": "رنگ نانو با مصالح",
       "unit": "هر متر مربع",
       "minPrice": 400000,
-      "maxPrice": 500000,
-      "averagePrice": 450000,
-      "changePercent": 5.88,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 525000,
+      "averagePrice": 462500,
+      "changePercent": 2.78,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-پلیمری-بدون-مصالح",
@@ -1191,11 +1191,11 @@
       "type": "رنگ‌آمیزی استخر",
       "title": "رنگ پلیمری بدون مصالح",
       "unit": "هر متر مربع",
-      "minPrice": 200000,
-      "maxPrice": 250000,
-      "averagePrice": 225000,
-      "changePercent": -7.22,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 220000,
+      "maxPrice": 350000,
+      "averagePrice": 285000,
+      "changePercent": 26.67,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-پلیمری-با-مصالح",
@@ -1203,11 +1203,11 @@
       "type": "رنگ‌آمیزی استخر",
       "title": "رنگ پلیمری با مصالح",
       "unit": "هر متر مربع",
-      "minPrice": 350000,
+      "minPrice": 400000,
       "maxPrice": 450000,
-      "averagePrice": 400000,
-      "changePercent": -2.44,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 425000,
+      "changePercent": 6.25,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-اپوکسی-بدون-مصالح",
@@ -1216,10 +1216,10 @@
       "title": "رنگ اپوکسی بدون مصالح",
       "unit": "هر متر مربع",
       "minPrice": 300000,
-      "maxPrice": 425000,
-      "averagePrice": 362500,
-      "changePercent": -6.45,
-      "updatedAt": "2026-11-20T12:00:48.345Z"
+      "maxPrice": 450000,
+      "averagePrice": 375000,
+      "changePercent": 3.45,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-اپوکسی-با-مصالح",
@@ -1227,11 +1227,11 @@
       "type": "رنگ‌آمیزی استخر",
       "title": "رنگ اپوکسی با مصالح",
       "unit": "هر متر مربع",
-      "minPrice": 550000,
-      "maxPrice": 800000,
-      "averagePrice": 675000,
-      "changePercent": 12.5,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 650000,
+      "maxPrice": 850000,
+      "averagePrice": 750000,
+      "changePercent": 11.11,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-روغنی-بدون-مصالح",
@@ -1239,11 +1239,11 @@
       "type": "رنگ‌آمیزی استخر",
       "title": "رنگ روغنی بدون مصالح",
       "unit": "هر متر مربع",
-      "minPrice": 250000,
-      "maxPrice": 275000,
-      "averagePrice": 262500,
-      "changePercent": 35.31,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 200000,
+      "maxPrice": 250000,
+      "averagePrice": 225000,
+      "changePercent": -14.29,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "رنگ-روغنی-با-مصالح",
@@ -1251,11 +1251,11 @@
       "type": "رنگ‌آمیزی استخر",
       "title": "رنگ روغنی با مصالح",
       "unit": "هر متر مربع",
-      "minPrice": 350000,
-      "maxPrice": 400000,
-      "averagePrice": 375000,
-      "changePercent": 36.36,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 280000,
+      "maxPrice": 360000,
+      "averagePrice": 320000,
+      "changePercent": -14.67,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "بازدید-و-کارشناسی-اولیه",
@@ -1287,11 +1287,11 @@
       "type": "سرویس استخر",
       "title": "جاروی استخر",
       "unit": "هر متر مربع",
-      "minPrice": 500000,
-      "maxPrice": 700000,
-      "averagePrice": 600000,
-      "changePercent": -35.14,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 350000,
+      "maxPrice": 600000,
+      "averagePrice": 475000,
+      "changePercent": -20.83,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "تعمیر-جت-پمپ-استخر",
@@ -1311,11 +1311,11 @@
       "type": "سرویس استخر",
       "title": "تعویض چراغ و لامپ استخر",
       "unit": "هر عدد",
-      "minPrice": 600000,
-      "maxPrice": 1650000,
-      "averagePrice": 1125000,
-      "changePercent": 4.65,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 500000,
+      "maxPrice": 1300000,
+      "averagePrice": 900000,
+      "changePercent": -20,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "تعمیر-و-نگهداری-لوله-کشی-استخر",
@@ -1335,11 +1335,11 @@
       "type": "سرویس استخر",
       "title": "بازدید و بررسی کیفیت آب استخر",
       "unit": "هر سرویس",
-      "minPrice": 1300000,
-      "maxPrice": 3000000,
-      "averagePrice": 2150000,
-      "changePercent": 1.18,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 1500000,
+      "maxPrice": 5000000,
+      "averagePrice": 3250000,
+      "changePercent": 51.16,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "کلر-زنی",
@@ -1347,11 +1347,11 @@
       "type": "سرویس استخر",
       "title": "کلر زنی",
       "unit": "هر متر ‌مکعب",
-      "minPrice": 550000,
-      "maxPrice": 1000000,
-      "averagePrice": 775000,
-      "changePercent": 3.33,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 300000,
+      "maxPrice": 700000,
+      "averagePrice": 500000,
+      "changePercent": -35.48,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "نصب-سخت-گیر",
@@ -1359,11 +1359,11 @@
       "type": "سرویس استخر",
       "title": "نصب سخت گیر",
       "unit": "پروژه‌ای",
-      "minPrice": 4250000,
-      "maxPrice": 12300000,
-      "averagePrice": 8275000,
-      "changePercent": 37.92,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 2000000,
+      "maxPrice": 7000000,
+      "averagePrice": 4500000,
+      "changePercent": -45.62,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "تعمیر-تابلو-برق",
@@ -1395,11 +1395,11 @@
       "type": "سرویس استخر",
       "title": "تعویض گیج فشار",
       "unit": "هر عدد",
-      "minPrice": 750000,
-      "maxPrice": 2000000,
-      "averagePrice": 1375000,
-      "changePercent": 10,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "minPrice": 500000,
+      "maxPrice": 1000000,
+      "averagePrice": 750000,
+      "changePercent": -45.45,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "سرویس-پمپ-تصفیه",
@@ -1407,11 +1407,11 @@
       "type": "سرویس استخر",
       "title": "سرویس پمپ تصفیه",
       "unit": "پروژه‌ای",
-      "minPrice": 2500000,
+      "minPrice": 1950000,
       "maxPrice": 5000000,
-      "averagePrice": 3750000,
-      "changePercent": -4.46,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "averagePrice": 3475000,
+      "changePercent": -7.33,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "عایق-کاری-موتورخانه",
@@ -1432,10 +1432,10 @@
       "title": "سرویس و تعویض فیلتر",
       "unit": "هر عدد",
       "minPrice": 2000000,
-      "maxPrice": 6500000,
-      "averagePrice": 4250000,
-      "changePercent": 3.03,
-      "updatedAt": "2026-12-04T13:50:06.720Z"
+      "maxPrice": 4000000,
+      "averagePrice": 3000000,
+      "changePercent": -29.41,
+      "updatedAt": "2026-12-11T19:58:24.732Z"
     },
     {
       "id": "بازدید-و-مشاوره",
