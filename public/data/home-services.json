@@ -2,7 +2,7 @@
   "source": "sanjagh",
   "groupId": "home",
   "currency": "تومان",
-  "generatedAt": "2026-12-04T14:04:05.622Z",
+  "generatedAt": "2026-12-11T22:15:55.317Z",
   "types": [
     {
       "id": "moving",
@@ -10,8 +10,8 @@
       "slug": "کارگر-اسباب-کشی",
       "order": 0,
       "status": "fresh",
-      "checkedAt": "2026-12-04T14:04:05.622Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T22:15:55.317Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "dry-cleaning",
@@ -19,8 +19,8 @@
       "slug": "خشکشویی-لباس",
       "order": 1,
       "status": "fresh",
-      "checkedAt": "2026-12-04T14:04:05.622Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T22:15:55.317Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "sofa-cleaning",
@@ -28,8 +28,8 @@
       "slug": "مبل-شویی",
       "order": 2,
       "status": "fresh",
-      "checkedAt": "2026-12-04T14:04:05.622Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T22:15:55.317Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     }
   ],
   "items": [
@@ -40,10 +40,10 @@
       "title": "کارگر حمل بار - ۳ ساعت",
       "unit": "کل کار",
       "minPrice": 1500000,
-      "maxPrice": 2000000,
-      "averagePrice": 1750000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:52.551Z"
+      "maxPrice": 1950000,
+      "averagePrice": 1725000,
+      "changePercent": -1.43,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "کارگر-حمل-بار-به-ازای-هر-یک-ساعت-اضافه",
@@ -64,10 +64,10 @@
       "title": "کت و شلوار",
       "unit": "هر دست",
       "minPrice": 300000,
-      "maxPrice": 400000,
-      "averagePrice": 350000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:52.551Z"
+      "maxPrice": 450000,
+      "averagePrice": 375000,
+      "changePercent": 7.14,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "کت",
@@ -75,11 +75,11 @@
       "type": "خشکشویی لباس",
       "title": "کت",
       "unit": "هر عدد",
-      "minPrice": 170000,
+      "minPrice": 180000,
       "maxPrice": 250000,
-      "averagePrice": 210000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:52.551Z"
+      "averagePrice": 215000,
+      "changePercent": 2.38,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شلوار،-پیراهن",
@@ -88,10 +88,10 @@
       "title": "شلوار، پیراهن",
       "unit": "هر عدد",
       "minPrice": 130000,
-      "maxPrice": 155000,
-      "averagePrice": 142500,
-      "changePercent": 1.79,
-      "updatedAt": "2026-11-27T15:27:41.193Z"
+      "maxPrice": 165000,
+      "averagePrice": 147500,
+      "changePercent": 3.51,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "کروات،-پاپیون",
@@ -136,10 +136,10 @@
       "title": "پالتو، بارانی",
       "unit": "هر عدد",
       "minPrice": 300000,
-      "maxPrice": 425000,
-      "averagePrice": 362500,
-      "changePercent": 3.57,
-      "updatedAt": "2026-11-27T15:27:41.193Z"
+      "maxPrice": 400000,
+      "averagePrice": 350000,
+      "changePercent": -3.45,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "کاپشن",
@@ -147,11 +147,11 @@
       "type": "خشکشویی لباس",
       "title": "کاپشن",
       "unit": "هر عدد",
-      "minPrice": 265000,
+      "minPrice": 280000,
       "maxPrice": 450000,
-      "averagePrice": 357500,
-      "changePercent": 2.14,
-      "updatedAt": "2026-11-27T15:27:41.193Z"
+      "averagePrice": 365000,
+      "changePercent": 2.1,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شلوار،شلوارک",
@@ -159,11 +159,11 @@
       "type": "خشکشویی لباس",
       "title": "شلوار،شلوارک",
       "unit": "هر عدد",
-      "minPrice": 110000,
-      "maxPrice": 150000,
-      "averagePrice": 130000,
-      "changePercent": 1.96,
-      "updatedAt": "2026-11-27T15:27:41.193Z"
+      "minPrice": 120000,
+      "maxPrice": 160000,
+      "averagePrice": 140000,
+      "changePercent": 7.69,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "کت-و-دامن",
@@ -256,10 +256,10 @@
       "title": "مانتو معمولی",
       "unit": "هر عدد",
       "minPrice": 170000,
-      "maxPrice": 240000,
-      "averagePrice": 205000,
-      "changePercent": 2.5,
-      "updatedAt": "2026-11-27T15:27:41.193Z"
+      "maxPrice": 250000,
+      "averagePrice": 210000,
+      "changePercent": 2.44,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "مانتو-مدل‌دار",
@@ -279,11 +279,11 @@
       "type": "خشکشویی لباس",
       "title": "لباس عروس",
       "unit": "هر عدد",
-      "minPrice": 1500000,
+      "minPrice": 1450000,
       "maxPrice": 3000000,
-      "averagePrice": 2250000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:52.551Z"
+      "averagePrice": 2225000,
+      "changePercent": -1.11,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "دستکش،-کلاه،-شال‌گردن",
@@ -316,10 +316,10 @@
       "title": "کفش معمولی، کتانی",
       "unit": "هر عدد",
       "minPrice": 250000,
-      "maxPrice": 300000,
-      "averagePrice": 275000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:52.551Z"
+      "maxPrice": 325000,
+      "averagePrice": 287500,
+      "changePercent": 4.55,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "بوت-بلند",
@@ -352,10 +352,10 @@
       "title": "شستشوی ست مبلمان ۵ نفره معمولی",
       "unit": "هر ست",
       "minPrice": 1500000,
-      "maxPrice": 1700000,
-      "averagePrice": 1600000,
-      "changePercent": 4.92,
-      "updatedAt": "2026-12-04T14:04:05.622Z"
+      "maxPrice": 1650000,
+      "averagePrice": 1575000,
+      "changePercent": -1.56,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-ست-مبلمان-۵-نفره-تشک-دوبل",
@@ -363,11 +363,11 @@
       "type": "مبل‌شویی",
       "title": "شستشوی ست مبلمان ۵ نفره تشک دوبل",
       "unit": "هر ست",
-      "minPrice": 1700000,
-      "maxPrice": 1900000,
-      "averagePrice": 1800000,
-      "changePercent": 2.86,
-      "updatedAt": "2026-12-04T14:04:05.622Z"
+      "minPrice": 1780000,
+      "maxPrice": 1880000,
+      "averagePrice": 1830000,
+      "changePercent": 1.67,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-ست-مبلمان-۷-نفره-معمولی",
@@ -387,11 +387,11 @@
       "type": "مبل‌شویی",
       "title": "شستشوی ست مبلمان ۷ نفره تشک دوبل",
       "unit": "هر ست",
-      "minPrice": 2200000,
+      "minPrice": 2300000,
       "maxPrice": 2500000,
-      "averagePrice": 2350000,
-      "changePercent": -1.05,
-      "updatedAt": "2026-12-04T14:04:05.622Z"
+      "averagePrice": 2400000,
+      "changePercent": 2.13,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-ست-مبلمان-۹-نفره-معمولی",
@@ -411,11 +411,11 @@
       "type": "مبل‌شویی",
       "title": "شستشوی ست مبلمان ۹ نفره تشک دوبل",
       "unit": "هر دست",
-      "minPrice": 2700000,
+      "minPrice": 2750000,
       "maxPrice": 3100000,
-      "averagePrice": 2900000,
-      "changePercent": -0.85,
-      "updatedAt": "2026-12-04T14:04:05.622Z"
+      "averagePrice": 2925000,
+      "changePercent": 0.86,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-صندلی-ناهار-خوری",
@@ -423,11 +423,11 @@
       "type": "مبل‌شویی",
       "title": "شستشوی صندلی ناهار خوری",
       "unit": "هر عدد",
-      "minPrice": 143000,
-      "maxPrice": 190000,
-      "averagePrice": 166500,
-      "changePercent": -5.67,
-      "updatedAt": "2026-11-27T15:27:41.193Z"
+      "minPrice": 148000,
+      "maxPrice": 195000,
+      "averagePrice": 171500,
+      "changePercent": 3,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-مبل-تختخوابشو-تک-نفره",
@@ -447,11 +447,11 @@
       "type": "مبل‌شویی",
       "title": "شستشوی مبل تختخوابشو دو نفره",
       "unit": "هر عدد",
-      "minPrice": 950000,
-      "maxPrice": 1200000,
-      "averagePrice": 1075000,
-      "changePercent": 13.16,
-      "updatedAt": "2026-12-04T14:04:05.622Z"
+      "minPrice": 1000000,
+      "maxPrice": 1300000,
+      "averagePrice": 1150000,
+      "changePercent": 6.98,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-مبل-تختخوابشو-سه-نفره",
@@ -459,11 +459,11 @@
       "type": "مبل‌شویی",
       "title": "شستشوی مبل تختخوابشو سه نفره",
       "unit": "هر عدد",
-      "minPrice": 1200000,
-      "maxPrice": 1500000,
-      "averagePrice": 1350000,
-      "changePercent": 8,
-      "updatedAt": "2026-10-30T11:32:38.133Z"
+      "minPrice": 1400000,
+      "maxPrice": 1600000,
+      "averagePrice": 1500000,
+      "changePercent": 11.11,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-خوشخواب-تک-نفره",
@@ -496,10 +496,10 @@
       "title": "شستشوی بالشتک (کوسن)",
       "unit": "هر عدد",
       "minPrice": 50000,
-      "maxPrice": 75000,
-      "averagePrice": 62500,
-      "changePercent": 2.04,
-      "updatedAt": "2026-12-04T14:04:05.622Z"
+      "maxPrice": 80000,
+      "averagePrice": 65000,
+      "changePercent": 4,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-مبل-تک-نفره-تشک-دوبل",
@@ -507,11 +507,11 @@
       "type": "مبل‌شویی",
       "title": "شستشوی مبل تک نفره تشک دوبل",
       "unit": "هر عدد",
-      "minPrice": 335000,
+      "minPrice": 350000,
       "maxPrice": 400000,
-      "averagePrice": 367500,
-      "changePercent": 2.08,
-      "updatedAt": "2026-12-04T14:04:05.622Z"
+      "averagePrice": 375000,
+      "changePercent": 2.04,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-مبل-تک-نفره-معمولی",
@@ -520,10 +520,10 @@
       "title": "شستشوی مبل تک نفره معمولی",
       "unit": "هر عدد",
       "minPrice": 300000,
-      "maxPrice": 320000,
-      "averagePrice": 310000,
-      "changePercent": 3.33,
-      "updatedAt": "2026-12-04T14:04:05.622Z"
+      "maxPrice": 333000,
+      "averagePrice": 316500,
+      "changePercent": 2.1,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-موکت-در-محل",
@@ -531,11 +531,11 @@
       "type": "مبل‌شویی",
       "title": "شستشوی موکت در محل",
       "unit": "متری",
-      "minPrice": 80000,
+      "minPrice": 82500,
       "maxPrice": 100000,
-      "averagePrice": 90000,
-      "changePercent": 1.41,
-      "updatedAt": "2026-11-06T13:09:00.476Z"
+      "averagePrice": 91250,
+      "changePercent": 1.39,
+      "updatedAt": "2026-12-11T22:15:55.317Z"
     },
     {
       "id": "شستشوی-فرش-ماشینی-در-محل",
