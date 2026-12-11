@@ -2,7 +2,7 @@
   "source": "sanjagh",
   "groupId": "personal",
   "currency": "تومان",
-  "generatedAt": "2026-12-04T15:13:49.703Z",
+  "generatedAt": "2026-12-11T23:51:04.558Z",
   "types": [
     {
       "id": "hair-color",
@@ -10,8 +10,8 @@
       "slug": "رنگ-موی-ساده-بانوان",
       "order": 0,
       "status": "fresh",
-      "checkedAt": "2026-12-04T15:13:49.703Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T23:51:04.558Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "nails",
@@ -19,8 +19,8 @@
       "slug": "ترمیم-و-کاشت-ناخن-بانوان",
       "order": 1,
       "status": "fresh",
-      "checkedAt": "2026-12-04T15:13:49.703Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T23:51:04.558Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "facial",
@@ -28,8 +28,8 @@
       "slug": "پاکسازی-صورت-بانوان",
       "order": 2,
       "status": "fresh",
-      "checkedAt": "2026-12-04T15:13:49.703Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T23:51:04.558Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "suit",
@@ -37,8 +37,8 @@
       "slug": "دوخت-کت-و-شلوار",
       "order": 3,
       "status": "fresh",
-      "checkedAt": "2026-12-04T15:13:49.703Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T23:51:04.558Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     }
   ],
   "items": [
@@ -49,10 +49,10 @@
       "title": "رنگ موی کوتاه با مواد",
       "unit": "هر نفر",
       "minPrice": 1000000,
-      "maxPrice": 1400000,
-      "averagePrice": 1200000,
-      "changePercent": 2.13,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "maxPrice": 1430000,
+      "averagePrice": 1215000,
+      "changePercent": 1.25,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "رنگ-موی-کوتاه-بدون-مواد",
@@ -85,10 +85,10 @@
       "title": "رنگ موی تا سرشانه بدون مواد",
       "unit": "هر نفر",
       "minPrice": 800000,
-      "maxPrice": 1000000,
-      "averagePrice": 900000,
-      "changePercent": -5.26,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "maxPrice": 1100000,
+      "averagePrice": 950000,
+      "changePercent": 5.56,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "رنگ-موی-بلند-با-مواد",
@@ -96,11 +96,11 @@
       "type": "رنگ مو",
       "title": "رنگ موی بلند با مواد",
       "unit": "هر نفر",
-      "minPrice": 2100000,
+      "minPrice": 2000000,
       "maxPrice": 3300000,
-      "averagePrice": 2700000,
-      "changePercent": 8,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "averagePrice": 2650000,
+      "changePercent": -1.85,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "رنگ-موی-بلند-بدون-مواد",
@@ -108,11 +108,11 @@
       "type": "رنگ مو",
       "title": "رنگ موی بلند بدون مواد",
       "unit": "هر نفر",
-      "minPrice": 1200000,
-      "maxPrice": 1800000,
-      "averagePrice": 1500000,
-      "changePercent": -4.76,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 1300000,
+      "maxPrice": 1850000,
+      "averagePrice": 1575000,
+      "changePercent": 5,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "رنگ-ریشه",
@@ -132,11 +132,11 @@
       "type": "رنگ مو",
       "title": "دکوپاژ موی کوتاه",
       "unit": "هر نفر",
-      "minPrice": 1500000,
-      "maxPrice": 2000000,
-      "averagePrice": 1750000,
-      "changePercent": -11.39,
-      "updatedAt": "2026-11-13T14:48:42.574Z"
+      "minPrice": 1000000,
+      "maxPrice": 1800000,
+      "averagePrice": 1400000,
+      "changePercent": -20,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "دکوپاژ-مو-تا-سرشانه",
@@ -156,11 +156,11 @@
       "type": "رنگ مو",
       "title": "دکوپاژ موی بلند",
       "unit": "هر نفر",
-      "minPrice": 3000000,
+      "minPrice": 2800000,
       "maxPrice": 3500000,
-      "averagePrice": 3250000,
-      "changePercent": -13.33,
-      "updatedAt": "2026-11-20T15:41:59.189Z"
+      "averagePrice": 3150000,
+      "changePercent": -3.08,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "کاشت-پودر",
@@ -168,11 +168,11 @@
       "type": "کاشت ناخن",
       "title": "کاشت پودر",
       "unit": "کل کار",
-      "minPrice": 800000,
-      "maxPrice": 990000,
-      "averagePrice": 895000,
-      "changePercent": -0.56,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 900000,
+      "maxPrice": 1100000,
+      "averagePrice": 1000000,
+      "changePercent": 11.73,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "کاشت-ژل",
@@ -180,11 +180,11 @@
       "type": "کاشت ناخن",
       "title": "کاشت ژل",
       "unit": "کل کار",
-      "minPrice": 800000,
-      "maxPrice": 965000,
-      "averagePrice": 882500,
-      "changePercent": -4.59,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 850000,
+      "maxPrice": 1000000,
+      "averagePrice": 925000,
+      "changePercent": 4.82,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "ترمیم-پودر",
@@ -192,11 +192,11 @@
       "type": "کاشت ناخن",
       "title": "ترمیم پودر",
       "unit": "کل کار",
-      "minPrice": 600000,
-      "maxPrice": 700000,
-      "averagePrice": 650000,
-      "changePercent": 1.56,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 650000,
+      "maxPrice": 750000,
+      "averagePrice": 700000,
+      "changePercent": 7.69,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "ترمیم-ژل",
@@ -204,11 +204,11 @@
       "type": "کاشت ناخن",
       "title": "ترمیم ژل",
       "unit": "کل کار",
-      "minPrice": 600000,
-      "maxPrice": 650000,
-      "averagePrice": 625000,
-      "changePercent": -3.85,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 650000,
+      "maxPrice": 700000,
+      "averagePrice": 675000,
+      "changePercent": 8,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "کاشت-فیبر",
@@ -217,10 +217,10 @@
       "title": "کاشت فیبر",
       "unit": "کل کار",
       "minPrice": 800000,
-      "maxPrice": 950000,
-      "averagePrice": 875000,
-      "changePercent": 2.94,
-      "updatedAt": "2026-11-20T15:41:59.189Z"
+      "maxPrice": 975000,
+      "averagePrice": 887500,
+      "changePercent": 1.43,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "ترمیم-فیبر",
@@ -264,11 +264,11 @@
       "type": "کاشت ناخن",
       "title": "کاشت بیبی بومر",
       "unit": "کل کار",
-      "minPrice": 800000,
+      "minPrice": 825000,
       "maxPrice": 1000000,
-      "averagePrice": 900000,
-      "changePercent": -7.69,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "averagePrice": 912500,
+      "changePercent": 1.39,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "کاشت-قالبی-پودر",
@@ -277,10 +277,10 @@
       "title": "کاشت قالبی پودر",
       "unit": "کل کار",
       "minPrice": 800000,
-      "maxPrice": 1200000,
-      "averagePrice": 1000000,
-      "changePercent": 14.29,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "maxPrice": 1400000,
+      "averagePrice": 1100000,
+      "changePercent": 10,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "لمینیت",
@@ -288,11 +288,11 @@
       "type": "کاشت ناخن",
       "title": "لمینیت",
       "unit": "کل کار",
-      "minPrice": 500000,
+      "minPrice": 550000,
       "maxPrice": 600000,
-      "averagePrice": 550000,
-      "changePercent": 4.76,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "averagePrice": 575000,
+      "changePercent": 4.55,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "ترمیم-لمینت",
@@ -300,11 +300,11 @@
       "type": "کاشت ناخن",
       "title": "ترمیم لمینت",
       "unit": "کل کار",
-      "minPrice": 450000,
-      "maxPrice": 525000,
-      "averagePrice": 487500,
-      "changePercent": 2.63,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 500000,
+      "maxPrice": 600000,
+      "averagePrice": 550000,
+      "changePercent": 12.82,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "کاور-پودر",
@@ -312,11 +312,11 @@
       "type": "کاشت ناخن",
       "title": "کاور پودر",
       "unit": "کل کار",
-      "minPrice": 550000,
-      "maxPrice": 650000,
-      "averagePrice": 600000,
-      "changePercent": -14.29,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 700000,
+      "maxPrice": 750000,
+      "averagePrice": 725000,
+      "changePercent": 20.83,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "کاور-با-ژل",
@@ -324,11 +324,11 @@
       "type": "کاشت ناخن",
       "title": "کاور با ژل",
       "unit": "کل کار",
-      "minPrice": 550000,
-      "maxPrice": 650000,
-      "averagePrice": 600000,
-      "changePercent": 2.13,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 600000,
+      "maxPrice": 700000,
+      "averagePrice": 650000,
+      "changePercent": 8.33,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "پاکسازی-صورت-با-بخور-و-ماسک",
@@ -337,10 +337,10 @@
       "title": "پاکسازی صورت با بخور و ماسک",
       "unit": "جلسه‌ای",
       "minPrice": 1000000,
-      "maxPrice": 1400000,
-      "averagePrice": 1200000,
-      "changePercent": -4,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "maxPrice": 1300000,
+      "averagePrice": 1150000,
+      "changePercent": -4.17,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "فیشیال-وی-ای-پی",
@@ -348,11 +348,11 @@
       "type": "پاکسازی صورت",
       "title": "فیشیال وی ای پی",
       "unit": "جلسه‌ای",
-      "minPrice": 1500000,
-      "maxPrice": 2750000,
-      "averagePrice": 2125000,
-      "changePercent": -15,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 2000000,
+      "maxPrice": 3000000,
+      "averagePrice": 2500000,
+      "changePercent": 17.65,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "دوخت-کت-و-شلوار-مردانه",
@@ -384,11 +384,11 @@
       "type": "دوخت کت و شلوار",
       "title": "دوخت جلیقه مردانه",
       "unit": "هر عدد",
-      "minPrice": 1100000,
-      "maxPrice": 1650000,
-      "averagePrice": 1375000,
-      "changePercent": -5.17,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "minPrice": 1150000,
+      "maxPrice": 1830000,
+      "averagePrice": 1490000,
+      "changePercent": 8.36,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "دوخت-شلوار-مردانه",
@@ -408,11 +408,11 @@
       "type": "دوخت کت و شلوار",
       "title": "دوخت کت و شلوار زنانه",
       "unit": "هر دست",
-      "minPrice": 2150000,
+      "minPrice": 2330000,
       "maxPrice": 3500000,
-      "averagePrice": 2825000,
-      "changePercent": -31.1,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "averagePrice": 2915000,
+      "changePercent": 3.19,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "دوخت-کت-دامن-ساده",
@@ -420,11 +420,11 @@
       "type": "دوخت کت و شلوار",
       "title": "دوخت کت دامن ساده",
       "unit": "هر عدد",
-      "minPrice": 1780000,
+      "minPrice": 1800000,
       "maxPrice": 2500000,
-      "averagePrice": 2140000,
-      "changePercent": -28.67,
-      "updatedAt": "2026-12-04T15:13:49.703Z"
+      "averagePrice": 2150000,
+      "changePercent": 0.47,
+      "updatedAt": "2026-12-11T23:51:04.558Z"
     },
     {
       "id": "دوخت-کت-با-آستر-و-لایی-پرکار",
