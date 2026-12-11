@@ -2,7 +2,7 @@
   "source": "sanjagh",
   "groupId": "car-repair",
   "currency": "تومان",
-  "generatedAt": "2026-12-04T13:43:59.756Z",
+  "generatedAt": "2026-12-11T18:31:28.502Z",
   "types": [
     {
       "id": "oil-change",
@@ -10,8 +10,8 @@
       "slug": "تعویض-روغن-و-فیلتر-ماشین",
       "order": 0,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:43:59.756Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T18:31:28.502Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "suspension",
@@ -19,8 +19,8 @@
       "slug": "تعمیر-جلوبندی-خودرو",
       "order": 1,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:43:59.756Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T18:31:28.502Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "gearbox",
@@ -28,8 +28,8 @@
       "slug": "تعمیر-گیربکس",
       "order": 2,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:43:59.756Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T18:31:28.502Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "bumper",
@@ -37,8 +37,8 @@
       "slug": "سپرسازی-و-تعمیر-سپر-خودرو",
       "order": 3,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:43:59.756Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T18:31:28.502Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "mirror",
@@ -46,8 +46,8 @@
       "slug": "تعویض-و-تعمیر-آینه-خودرو",
       "order": 4,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:43:59.756Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T18:31:28.502Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "mobile-mechanic",
@@ -55,8 +55,8 @@
       "slug": "مکانیکی-سیار",
       "order": 5,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:43:59.756Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T18:31:28.502Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "wax-polish",
@@ -64,8 +64,8 @@
       "slug": "واکس-و-پولیش-خودرو",
       "order": 6,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:43:59.756Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T18:31:28.502Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "inspection",
@@ -73,8 +73,8 @@
       "slug": "کارشناس-خودرو",
       "order": 7,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:43:59.756Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T18:31:28.502Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     },
     {
       "id": "seat-cover",
@@ -82,8 +82,8 @@
       "slug": "نصب-روکش-صندلی-خودرو",
       "order": 8,
       "status": "fresh",
-      "checkedAt": "2026-12-04T13:43:59.756Z",
-      "sourceUpdatedAt": "13 آذر 1405"
+      "checkedAt": "2026-12-11T18:31:28.502Z",
+      "sourceUpdatedAt": "20 آذر 1405"
     }
   ],
   "items": [
@@ -94,10 +94,10 @@
       "title": "سرویس کامل روغن موتور و فیلتر هوای خودروی ایرانی",
       "unit": "هر سرویس",
       "minPrice": 500000,
-      "maxPrice": 800000,
-      "averagePrice": 650000,
-      "changePercent": -27.78,
-      "updatedAt": "2026-11-20T10:17:15.847Z"
+      "maxPrice": 1250000,
+      "averagePrice": 875000,
+      "changePercent": 34.62,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "سرویس-کامل-روغن-موتور-و-فیلتر-هوای-خودروی-خارجی",
@@ -105,11 +105,11 @@
       "type": "تعویض روغن و فیلتر",
       "title": "سرویس کامل روغن موتور و فیلتر هوای خودروی خارجی",
       "unit": "هر سرویس",
-      "minPrice": 625000,
+      "minPrice": 800000,
       "maxPrice": 1500000,
-      "averagePrice": 1062500,
-      "changePercent": 18.06,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "averagePrice": 1150000,
+      "changePercent": 8.24,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-روغن-موتور",
@@ -130,10 +130,10 @@
       "title": "تعویض فیلتر روغن",
       "unit": "هر سرویس",
       "minPrice": 200000,
-      "maxPrice": 365000,
-      "averagePrice": 282500,
-      "changePercent": 18.95,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "maxPrice": 450000,
+      "averagePrice": 325000,
+      "changePercent": 15.04,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-فیلتر-بنزین",
@@ -141,11 +141,11 @@
       "type": "تعویض روغن و فیلتر",
       "title": "تعویض فیلتر بنزین",
       "unit": "هر سرویس",
-      "minPrice": 250000,
-      "maxPrice": 375000,
-      "averagePrice": 312500,
-      "changePercent": 8.7,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "minPrice": 300000,
+      "maxPrice": 400000,
+      "averagePrice": 350000,
+      "changePercent": 12,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-فیلتر-هوا",
@@ -154,10 +154,10 @@
       "title": "تعویض فیلتر هوا",
       "unit": "هر عدد",
       "minPrice": 150000,
-      "maxPrice": 275000,
-      "averagePrice": 212500,
-      "changePercent": 13.33,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "maxPrice": 300000,
+      "averagePrice": 225000,
+      "changePercent": 5.88,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-فیلتر-کابین",
@@ -165,11 +165,11 @@
       "type": "تعویض روغن و فیلتر",
       "title": "تعویض فیلتر کابین",
       "unit": "هر سرویس",
-      "minPrice": 175000,
+      "minPrice": 200000,
       "maxPrice": 300000,
-      "averagePrice": 237500,
-      "changePercent": -5,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 250000,
+      "changePercent": 5.26,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "بازدید-و-تعویض-روغن-گیربکس-دستی-(واسکازین)",
@@ -189,11 +189,11 @@
       "type": "تعویض روغن و فیلتر",
       "title": "تعویض روغن گیربکس اتوماتیک (با دستگاه)",
       "unit": "هر سرویس",
-      "minPrice": 550000,
-      "maxPrice": 1250000,
-      "averagePrice": 900000,
-      "changePercent": -14.29,
-      "updatedAt": "2026-11-13T09:51:00.646Z"
+      "minPrice": 600000,
+      "maxPrice": 1500000,
+      "averagePrice": 1050000,
+      "changePercent": 16.67,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "بازدید-و-تعویض-روغن-دیفرانسیل-(خودروهای-شاسی‌بلند)",
@@ -213,11 +213,11 @@
       "type": "جلوبندی",
       "title": "تنظیم فرمان دستی",
       "unit": "هر سرویس",
-      "minPrice": 300000,
+      "minPrice": 250000,
       "maxPrice": 600000,
-      "averagePrice": 450000,
-      "changePercent": 12.5,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "averagePrice": 425000,
+      "changePercent": -5.56,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تنظیم-فرمان-با-دستگاه",
@@ -225,11 +225,11 @@
       "type": "جلوبندی",
       "title": "تنظیم فرمان با دستگاه",
       "unit": "هر سرویس",
-      "minPrice": 600000,
-      "maxPrice": 1200000,
-      "averagePrice": 900000,
-      "changePercent": -1.37,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 725000,
+      "maxPrice": 2250000,
+      "averagePrice": 1487500,
+      "changePercent": 65.28,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "بالانس-چرخ",
@@ -238,10 +238,10 @@
       "title": "بالانس چرخ",
       "unit": "هر عدد",
       "minPrice": 200000,
-      "maxPrice": 400000,
-      "averagePrice": 300000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:15:56.844Z"
+      "maxPrice": 450000,
+      "averagePrice": 325000,
+      "changePercent": 8.33,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "سرویس-و-تعمیر-کامل-جلوبندی",
@@ -249,11 +249,11 @@
       "type": "جلوبندی",
       "title": "سرویس و تعمیر کامل جلوبندی",
       "unit": "هر سرویس",
-      "minPrice": 2000000,
-      "maxPrice": 6000000,
-      "averagePrice": 4000000,
-      "changePercent": 23.08,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "minPrice": 2100000,
+      "maxPrice": 6500000,
+      "averagePrice": 4300000,
+      "changePercent": 7.5,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-سیبک-فرمان",
@@ -261,11 +261,11 @@
       "type": "جلوبندی",
       "title": "تعویض سیبک فرمان",
       "unit": "هر قطعه",
-      "minPrice": 325000,
+      "minPrice": 300000,
       "maxPrice": 500000,
-      "averagePrice": 412500,
-      "changePercent": -2.94,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 400000,
+      "changePercent": -3.03,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-قرقری-فرمان",
@@ -273,11 +273,11 @@
       "type": "جلوبندی",
       "title": "تعویض قرقری فرمان",
       "unit": "هر قطعه",
-      "minPrice": 375000,
-      "maxPrice": 725000,
+      "minPrice": 400000,
+      "maxPrice": 700000,
       "averagePrice": 550000,
-      "changePercent": -4.35,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "changePercent": 0,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-میل-موجگیر",
@@ -286,10 +286,10 @@
       "title": "تعویض میل موجگیر",
       "unit": "هر قطعه",
       "minPrice": 300000,
-      "maxPrice": 650000,
-      "averagePrice": 475000,
-      "changePercent": -5,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 800000,
+      "averagePrice": 550000,
+      "changePercent": 15.79,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-کمک-فنر-جلو",
@@ -297,11 +297,11 @@
       "type": "جلوبندی",
       "title": "تعویض کمک فنر جلو",
       "unit": "هر قطعه",
-      "minPrice": 500000,
+      "minPrice": 640000,
       "maxPrice": 2000000,
-      "averagePrice": 1250000,
-      "changePercent": 47.06,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "averagePrice": 1320000,
+      "changePercent": 5.6,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-کمک-فنر-عقب",
@@ -309,11 +309,11 @@
       "type": "جلوبندی",
       "title": "تعویض کمک فنر عقب",
       "unit": "هر قطعه",
-      "minPrice": 500000,
-      "maxPrice": 1350000,
-      "averagePrice": 925000,
-      "changePercent": -7.5,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 475000,
+      "maxPrice": 1200000,
+      "averagePrice": 837500,
+      "changePercent": -9.46,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-یا-تعویض-بلبرینگ-چرخ",
@@ -322,10 +322,10 @@
       "title": "تعمیر یا تعویض بلبرینگ چرخ",
       "unit": "هر قطعه",
       "minPrice": 600000,
-      "maxPrice": 1250000,
-      "averagePrice": 925000,
-      "changePercent": -11.9,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 1100000,
+      "averagePrice": 850000,
+      "changePercent": -8.11,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-لاستیک‌های-چاک‌دار-موج‌گیر-یا-بوش-میل-تعادل",
@@ -333,11 +333,11 @@
       "type": "جلوبندی",
       "title": "تعویض لاستیک‌های چاک‌دار موج‌گیر یا بوش میل تعادل",
       "unit": "هر قطعه",
-      "minPrice": 350000,
-      "maxPrice": 750000,
-      "averagePrice": 550000,
-      "changePercent": -8.33,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 400000,
+      "maxPrice": 800000,
+      "averagePrice": 600000,
+      "changePercent": 9.09,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "باز-و-بست-طبق-هر-دو-طرف",
@@ -345,11 +345,11 @@
       "type": "جلوبندی",
       "title": "باز و بست طبق هر دو طرف",
       "unit": "هر سرویس",
-      "minPrice": 725000,
-      "maxPrice": 2500000,
-      "averagePrice": 1612500,
-      "changePercent": -0.77,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 750000,
+      "maxPrice": 1800000,
+      "averagePrice": 1275000,
+      "changePercent": -20.93,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "باز-و-بست-و-تعمیر-کامل-جعبه-فرمان",
@@ -357,11 +357,11 @@
       "type": "جلوبندی",
       "title": "باز و بست و تعمیر کامل جعبه فرمان",
       "unit": "هر دستگاه",
-      "minPrice": 1000000,
+      "minPrice": 2000000,
       "maxPrice": 4000000,
-      "averagePrice": 2500000,
-      "changePercent": -16.67,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "averagePrice": 3000000,
+      "changePercent": 20,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-میل-فرمان",
@@ -370,10 +370,10 @@
       "title": "تعویض میل فرمان",
       "unit": "هر قطعه",
       "minPrice": 1000000,
-      "maxPrice": 2500000,
-      "averagePrice": 1750000,
-      "changePercent": -12.5,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "maxPrice": 3000000,
+      "averagePrice": 2000000,
+      "changePercent": 14.29,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-بوش‌های-اکسل-عقب",
@@ -382,10 +382,10 @@
       "title": "تعویض بوش‌های اکسل عقب",
       "unit": "هر سرویس",
       "minPrice": 1000000,
-      "maxPrice": 3750000,
-      "averagePrice": 2375000,
-      "changePercent": 18.75,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "maxPrice": 3000000,
+      "averagePrice": 2000000,
+      "changePercent": -15.79,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-یا-تعویض-اکسل-عقب",
@@ -393,11 +393,11 @@
       "type": "جلوبندی",
       "title": "تعمیر یا تعویض اکسل عقب",
       "unit": "هر قطعه",
-      "minPrice": 2500000,
+      "minPrice": 3000000,
       "maxPrice": 6000000,
-      "averagePrice": 4250000,
-      "changePercent": 21.43,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 4500000,
+      "changePercent": 5.88,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-یا-تعویض-ژامبون‌های-عقب",
@@ -405,11 +405,11 @@
       "type": "جلوبندی",
       "title": "تعمیر یا تعویض ژامبون‌های عقب",
       "unit": "هر سرویس",
-      "minPrice": 1750000,
-      "maxPrice": 3250000,
-      "averagePrice": 2500000,
-      "changePercent": -9.09,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 2000000,
+      "maxPrice": 4000000,
+      "averagePrice": 3000000,
+      "changePercent": 20,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-یا-تعویض-میل-تعادل-عقب",
@@ -417,11 +417,11 @@
       "type": "جلوبندی",
       "title": "تعمیر یا تعویض میل تعادل عقب",
       "unit": "هر قطعه",
-      "minPrice": 625000,
-      "maxPrice": 1950000,
-      "averagePrice": 1287500,
-      "changePercent": -0.96,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 650000,
+      "maxPrice": 2000000,
+      "averagePrice": 1325000,
+      "changePercent": 2.91,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "باز-و-بست-کمک-فنر",
@@ -453,11 +453,11 @@
       "type": "جلوبندی",
       "title": "تعمیر کمک فنر روغنی",
       "unit": "هر قطعه",
-      "minPrice": 750000,
-      "maxPrice": 1160000,
-      "averagePrice": 955000,
-      "changePercent": 0.53,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "minPrice": 800000,
+      "maxPrice": 1200000,
+      "averagePrice": 1000000,
+      "changePercent": 4.71,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-کمک-فنر-گازی-روغنی",
@@ -465,11 +465,11 @@
       "type": "جلوبندی",
       "title": "تعمیر کمک فنر گازی-روغنی",
       "unit": "هر قطعه",
-      "minPrice": 750000,
-      "maxPrice": 1400000,
-      "averagePrice": 1075000,
-      "changePercent": -6.52,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "minPrice": 800000,
+      "maxPrice": 1600000,
+      "averagePrice": 1200000,
+      "changePercent": 11.63,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-کمک-فنر-برقی",
@@ -478,10 +478,10 @@
       "title": "تعمیر کمک فنر برقی",
       "unit": "هر قطعه",
       "minPrice": 1000000,
-      "maxPrice": 2850000,
-      "averagePrice": 1925000,
-      "changePercent": -3.75,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "maxPrice": 3000000,
+      "averagePrice": 2000000,
+      "changePercent": 3.9,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-گیربکس-اتوماتیک-خودروی-ایرانی",
@@ -489,11 +489,11 @@
       "type": "گیربکس",
       "title": "تعمیر گیربکس اتوماتیک خودروی ایرانی",
       "unit": "هر دستگاه",
-      "minPrice": 6000000,
-      "maxPrice": 15000000,
-      "averagePrice": 10500000,
-      "changePercent": -10.64,
-      "updatedAt": "2026-11-13T09:51:00.646Z"
+      "minPrice": 4500000,
+      "maxPrice": 12500000,
+      "averagePrice": 8500000,
+      "changePercent": -19.05,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-گیربکس-اتوماتیک-خودروی-ایرانی",
@@ -502,10 +502,10 @@
       "title": "تعویض گیربکس اتوماتیک خودروی ایرانی",
       "unit": "هر دستگاه",
       "minPrice": 4000000,
-      "maxPrice": 10000000,
-      "averagePrice": 7000000,
-      "changePercent": 7.69,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "maxPrice": 8000000,
+      "averagePrice": 6000000,
+      "changePercent": -14.29,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "سرویس-روغن-گیربکس-اتوماتیک-خودروی-ایرانی-با-دستگاه",
@@ -526,10 +526,10 @@
       "title": "تعویض فیلتر روغن گیربکس اتوماتیک خودروی ایرانی",
       "unit": "هر سرویس",
       "minPrice": 1500000,
-      "maxPrice": 3000000,
-      "averagePrice": 2250000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:15:56.844Z"
+      "maxPrice": 2750000,
+      "averagePrice": 2125000,
+      "changePercent": -5.56,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-گیربکس-دستی-خودروی-ایرانی",
@@ -561,11 +561,11 @@
       "type": "گیربکس",
       "title": "تعویض دیسک و صفحه (کیت کلاچ کامل) خودروی ایرانی",
       "unit": "هر دست",
-      "minPrice": 2300000,
-      "maxPrice": 4500000,
-      "averagePrice": 3400000,
-      "changePercent": 2.26,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "minPrice": 3000000,
+      "maxPrice": 6750000,
+      "averagePrice": 4875000,
+      "changePercent": 43.38,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-گیربکس-اتوماتیک-خودروی-خارجی",
@@ -585,11 +585,11 @@
       "type": "گیربکس",
       "title": "تعویض گیربکس اتوماتیک خودروی خارجی",
       "unit": "هر دستگاه",
-      "minPrice": 8000000,
+      "minPrice": 7000000,
       "maxPrice": 15000000,
-      "averagePrice": 11500000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:15:56.844Z"
+      "averagePrice": 11000000,
+      "changePercent": -4.35,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "سرویس-روغن-گیربکس-اتوماتیک-خودروی-خارجی-با-دستگاه",
@@ -597,11 +597,11 @@
       "type": "گیربکس",
       "title": "سرویس روغن گیربکس اتوماتیک خودروی خارجی با دستگاه",
       "unit": "هر سرویس",
-      "minPrice": 1900000,
-      "maxPrice": 3750000,
-      "averagePrice": 2825000,
-      "changePercent": -5.83,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 1800000,
+      "maxPrice": 3500000,
+      "averagePrice": 2650000,
+      "changePercent": -6.19,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-فیلتر-روغن-گیربکس-اتوماتیک-خودروی-خارجی",
@@ -610,10 +610,10 @@
       "title": "تعویض فیلتر روغن گیربکس اتوماتیک خودروی خارجی",
       "unit": "هر سرویس",
       "minPrice": 1500000,
-      "maxPrice": 5000000,
-      "averagePrice": 3250000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:15:56.844Z"
+      "maxPrice": 4750000,
+      "averagePrice": 3125000,
+      "changePercent": -3.85,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-گیربکس-دستی-خودروی-خارجی",
@@ -621,11 +621,11 @@
       "type": "گیربکس",
       "title": "تعمیر گیربکس دستی خودروی خارجی",
       "unit": "هر دستگاه",
-      "minPrice": 4750000,
+      "minPrice": 5250000,
       "maxPrice": 12500000,
-      "averagePrice": 8625000,
-      "changePercent": 4.55,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 8875000,
+      "changePercent": 2.9,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-گیربکس-دستی-خودروی-خارجی",
@@ -645,11 +645,11 @@
       "type": "گیربکس",
       "title": "تعویض دیسک و صفحه (کیت کلاچ کامل) خودروی خارجی",
       "unit": "هر دست",
-      "minPrice": 4750000,
+      "minPrice": 5000000,
       "maxPrice": 10000000,
-      "averagePrice": 7375000,
-      "changePercent": -1.67,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 7500000,
+      "changePercent": 1.69,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "باز-و-بست-سپر-خودروی-ایرانی",
@@ -777,11 +777,11 @@
       "type": "آینه",
       "title": "تعویض شیشه آینه",
       "unit": "هر عدد",
-      "minPrice": 150000,
+      "minPrice": 175000,
       "maxPrice": 350000,
-      "averagePrice": 250000,
-      "changePercent": 5.26,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 262500,
+      "changePercent": 5,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-پایه-آینه-دستی",
@@ -801,11 +801,11 @@
       "type": "آینه",
       "title": "تعویض پایه آینه برقی",
       "unit": "هر عدد",
-      "minPrice": 450000,
+      "minPrice": 500000,
       "maxPrice": 600000,
-      "averagePrice": 525000,
-      "changePercent": 5,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 550000,
+      "changePercent": 4.76,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-پایه-آینه-تاشو-برقی",
@@ -813,11 +813,11 @@
       "type": "آینه",
       "title": "تعویض پایه آینه تاشو برقی",
       "unit": "هر عدد",
-      "minPrice": 400000,
-      "maxPrice": 650000,
+      "minPrice": 425000,
+      "maxPrice": 625000,
       "averagePrice": 525000,
-      "changePercent": 5,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "changePercent": 0,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-یا-تعویض-موتور-آینه-برقی",
@@ -838,10 +838,10 @@
       "title": "تعمیر یا تعویض کلیدهای آینه برقی",
       "unit": "هر سرویس",
       "minPrice": 200000,
-      "maxPrice": 600000,
-      "averagePrice": 400000,
-      "changePercent": 1.52,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 588000,
+      "averagePrice": 394000,
+      "changePercent": -1.5,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "بازبینی-و-تعمیر-سیم‌کشی-آینه-برقی",
@@ -850,10 +850,10 @@
       "title": "بازبینی و تعمیر سیم‌کشی آینه برقی",
       "unit": "هر سرویس",
       "minPrice": 400000,
-      "maxPrice": 850000,
-      "averagePrice": 625000,
-      "changePercent": 13.64,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 750000,
+      "averagePrice": 575000,
+      "changePercent": -8,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-یا-تعویض-موتور-آینه-تاشو-برقی",
@@ -873,11 +873,11 @@
       "type": "آینه",
       "title": "تعمیر یا تعویض کلیدهای آینه تاشو برقی",
       "unit": "هر سرویس",
-      "minPrice": 400000,
-      "maxPrice": 700000,
+      "minPrice": 425000,
+      "maxPrice": 675000,
       "averagePrice": 550000,
-      "changePercent": 7.32,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "changePercent": 0,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "بازبینی-و-تعمیر-سیم‌کشی-آینه-تاشو-برقی",
@@ -886,10 +886,10 @@
       "title": "بازبینی و تعمیر سیم‌کشی آینه تاشو برقی",
       "unit": "هر سرویس",
       "minPrice": 500000,
-      "maxPrice": 1000000,
-      "averagePrice": 750000,
-      "changePercent": 7.14,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 900000,
+      "averagePrice": 700000,
+      "changePercent": -6.67,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "ایاب-و-ذهاب",
@@ -909,11 +909,11 @@
       "type": "مکانیک سیار",
       "title": "بازدید و عیب یابی",
       "unit": "هر سرویس",
-      "minPrice": 375000,
+      "minPrice": 500000,
       "maxPrice": 1000000,
-      "averagePrice": 687500,
-      "changePercent": 37.5,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 750000,
+      "changePercent": 9.09,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-موتور-کامل-خودرو",
@@ -921,11 +921,11 @@
       "type": "مکانیک سیار",
       "title": "تعمیر موتور کامل خودرو",
       "unit": "هر دستگاه",
-      "minPrice": 8500000,
-      "maxPrice": 25000000,
-      "averagePrice": 16750000,
-      "changePercent": -8.22,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 9500000,
+      "maxPrice": 22500000,
+      "averagePrice": 16000000,
+      "changePercent": -4.48,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-نیم-موتور",
@@ -958,10 +958,10 @@
       "title": "تعویض کوئل",
       "unit": "هر قطعه",
       "minPrice": 400000,
-      "maxPrice": 1150000,
-      "averagePrice": 775000,
-      "changePercent": -3.12,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 1200000,
+      "averagePrice": 800000,
+      "changePercent": 3.23,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-سیم‌کشی",
@@ -970,10 +970,10 @@
       "title": "تعمیر سیم‌کشی",
       "unit": "پروژه‌ای",
       "minPrice": 1000000,
-      "maxPrice": 4750000,
-      "averagePrice": 2875000,
-      "changePercent": -47.73,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 5000000,
+      "averagePrice": 3000000,
+      "changePercent": 4.35,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-موتور-فن",
@@ -982,10 +982,10 @@
       "title": "تعویض موتور فن",
       "unit": "هر قطعه",
       "minPrice": 1000000,
-      "maxPrice": 2250000,
-      "averagePrice": 1625000,
-      "changePercent": 16.07,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 2000000,
+      "averagePrice": 1500000,
+      "changePercent": -7.69,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-رله‌های-فن",
@@ -993,11 +993,11 @@
       "type": "مکانیک سیار",
       "title": "تعویض رله‌های فن",
       "unit": "هر قطعه",
-      "minPrice": 475000,
-      "maxPrice": 950000,
-      "averagePrice": 712500,
-      "changePercent": -5,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 450000,
+      "maxPrice": 900000,
+      "averagePrice": 675000,
+      "changePercent": -5.26,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-مقاومت-فن",
@@ -1005,11 +1005,11 @@
       "type": "مکانیک سیار",
       "title": "تعویض مقاومت فن",
       "unit": "هر قطعه",
-      "minPrice": 350000,
+      "minPrice": 375000,
       "maxPrice": 1000000,
-      "averagePrice": 675000,
-      "changePercent": -43.75,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 687500,
+      "changePercent": 1.85,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-فشنگی-فن",
@@ -1041,11 +1041,11 @@
       "type": "مکانیک سیار",
       "title": "تعویض رادیاتور بخاری",
       "unit": "هر قطعه",
-      "minPrice": 1500000,
-      "maxPrice": 4000000,
-      "averagePrice": 2750000,
-      "changePercent": 15.79,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "minPrice": 1450000,
+      "maxPrice": 3500000,
+      "averagePrice": 2475000,
+      "changePercent": -10,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-و-تعویض-شیشه-بالابر",
@@ -1054,10 +1054,10 @@
       "title": "تعمیر و تعویض شیشه بالابر",
       "unit": "هر قطعه",
       "minPrice": 1000000,
-      "maxPrice": 5000000,
-      "averagePrice": 3000000,
-      "changePercent": 215.79,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "maxPrice": 4000000,
+      "averagePrice": 2500000,
+      "changePercent": -16.67,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-لامپ-چراغ‌-جلو،-عقب-و-مه‌شکن-خودرو",
@@ -1065,11 +1065,11 @@
       "type": "مکانیک سیار",
       "title": "تعویض لامپ چراغ‌ جلو، عقب و مه‌شکن خودرو",
       "unit": "هر عدد",
-      "minPrice": 500000,
-      "maxPrice": 1000000,
-      "averagePrice": 750000,
-      "changePercent": 114.29,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "minPrice": 400000,
+      "maxPrice": 550000,
+      "averagePrice": 475000,
+      "changePercent": -36.67,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "باز-و-بست-داشبورد",
@@ -1077,11 +1077,11 @@
       "type": "مکانیک سیار",
       "title": "باز و بست داشبورد",
       "unit": "هر سرویس",
-      "minPrice": 2000000,
+      "minPrice": 2500000,
       "maxPrice": 5000000,
-      "averagePrice": 3500000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:15:56.844Z"
+      "averagePrice": 3750000,
+      "changePercent": 7.14,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-دینام",
@@ -1090,10 +1090,10 @@
       "title": "تعویض دینام",
       "unit": "هر قطعه",
       "minPrice": 1000000,
-      "maxPrice": 4000000,
-      "averagePrice": 2500000,
-      "changePercent": 9.89,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 3550000,
+      "averagePrice": 2275000,
+      "changePercent": -9,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-استارت",
@@ -1114,10 +1114,10 @@
       "title": "تعویض واتر پمپ",
       "unit": "هر قطعه",
       "minPrice": 1900000,
-      "maxPrice": 4250000,
-      "averagePrice": 3075000,
-      "changePercent": -12.14,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 4500000,
+      "averagePrice": 3200000,
+      "changePercent": 4.07,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-تسمه-دینام",
@@ -1125,11 +1125,11 @@
       "type": "مکانیک سیار",
       "title": "تعویض تسمه دینام",
       "unit": "هر قطعه",
-      "minPrice": 550000,
-      "maxPrice": 1650000,
-      "averagePrice": 1100000,
-      "changePercent": 9.18,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 625000,
+      "maxPrice": 1500000,
+      "averagePrice": 1062500,
+      "changePercent": -3.41,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-تسمه-تایم",
@@ -1149,11 +1149,11 @@
       "type": "مکانیک سیار",
       "title": "تعویض لنت‌های ترمز جلو",
       "unit": "هر قطعه",
-      "minPrice": 500000,
-      "maxPrice": 1000000,
-      "averagePrice": 750000,
-      "changePercent": -7.69,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 550000,
+      "maxPrice": 1150000,
+      "averagePrice": 850000,
+      "changePercent": 13.33,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-لنت‌های-ترمز-عقب-(دیسکی-و-کاسه‌ای)",
@@ -1161,11 +1161,11 @@
       "type": "مکانیک سیار",
       "title": "تعویض لنت‌های ترمز عقب (دیسکی و کاسه‌ای)",
       "unit": "هر قطعه",
-      "minPrice": 770000,
-      "maxPrice": 1750000,
-      "averagePrice": 1260000,
-      "changePercent": -8.03,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 800000,
+      "maxPrice": 1500000,
+      "averagePrice": 1150000,
+      "changePercent": -8.73,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-شلنگ‌های-رادیاتور",
@@ -1174,10 +1174,10 @@
       "title": "تعویض شلنگ‌های رادیاتور",
       "unit": "هر قطعه",
       "minPrice": 500000,
-      "maxPrice": 1000000,
-      "averagePrice": 750000,
-      "changePercent": -0.66,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 1050000,
+      "averagePrice": 775000,
+      "changePercent": 3.33,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-شلنگ‌های-بخاری",
@@ -1210,10 +1210,10 @@
       "title": "تعویض هوزینگ ترموستات",
       "unit": "هر قطعه",
       "minPrice": 750000,
-      "maxPrice": 1500000,
-      "averagePrice": 1125000,
-      "changePercent": -30.02,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 1350000,
+      "averagePrice": 1050000,
+      "changePercent": -6.67,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعمیر-یا-تعویض-بلبرینگ-چرخ",
@@ -1221,11 +1221,11 @@
       "type": "مکانیک سیار",
       "title": "تعمیر یا تعویض بلبرینگ چرخ",
       "unit": "هر قطعه",
-      "minPrice": 900000,
-      "maxPrice": 2750000,
-      "averagePrice": 1825000,
-      "changePercent": 73.81,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 1000000,
+      "maxPrice": 2800000,
+      "averagePrice": 1900000,
+      "changePercent": 4.11,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-سیبک-فرمان",
@@ -1318,10 +1318,10 @@
       "title": "تعویض سنسورهای خودرو (آب، دریچه گاز، دور موتور..)",
       "unit": "هر قطعه",
       "minPrice": 500000,
-      "maxPrice": 1250000,
-      "averagePrice": 875000,
-      "changePercent": -22.22,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 1000000,
+      "averagePrice": 750000,
+      "changePercent": -14.29,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "دیاگ-و-عیب‌یابی",
@@ -1329,11 +1329,11 @@
       "type": "مکانیک سیار",
       "title": "دیاگ و عیب‌یابی",
       "unit": "هر دستگاه",
-      "minPrice": 400000,
-      "maxPrice": 750000,
-      "averagePrice": 575000,
-      "changePercent": 53.33,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 450000,
+      "maxPrice": 800000,
+      "averagePrice": 625000,
+      "changePercent": 8.7,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "پنچرگیری",
@@ -1378,10 +1378,10 @@
       "title": "تعویض بست باتری",
       "unit": "هر سرویس",
       "minPrice": 200000,
-      "maxPrice": 800000,
-      "averagePrice": 500000,
-      "changePercent": 100,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 500000,
+      "averagePrice": 350000,
+      "changePercent": -30,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض،-تست-و-نصب-باتری",
@@ -1390,10 +1390,10 @@
       "title": "تعویض، تست و نصب باتری",
       "unit": "هر سرویس",
       "minPrice": 350000,
-      "maxPrice": 1000000,
-      "averagePrice": 675000,
-      "changePercent": 80,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 800000,
+      "averagePrice": 575000,
+      "changePercent": -14.81,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تعویض-سیم-کلاچ",
@@ -1414,10 +1414,10 @@
       "title": "واکس و پولیش هاچ بک",
       "unit": "هر دستگاه",
       "minPrice": 3500000,
-      "maxPrice": 6000000,
-      "averagePrice": 4750000,
-      "changePercent": 5.56,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 4500000,
+      "averagePrice": 4000000,
+      "changePercent": -15.79,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "واکس-و-پولیش-سدان",
@@ -1425,11 +1425,11 @@
       "type": "واکس و پولیش",
       "title": "واکس و پولیش سدان",
       "unit": "هر دستگاه",
-      "minPrice": 4250000,
-      "maxPrice": 6750000,
-      "averagePrice": 5500000,
-      "changePercent": 15.79,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 4000000,
+      "maxPrice": 5500000,
+      "averagePrice": 4750000,
+      "changePercent": -13.64,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "واکس-و-پولیش-نیم-شاسی",
@@ -1437,11 +1437,11 @@
       "type": "واکس و پولیش",
       "title": "واکس و پولیش نیم شاسی",
       "unit": "هر دستگاه",
-      "minPrice": 5000000,
-      "maxPrice": 8000000,
-      "averagePrice": 6500000,
-      "changePercent": 13.04,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 4500000,
+      "maxPrice": 6500000,
+      "averagePrice": 5500000,
+      "changePercent": -15.38,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "واکس-و-پولیش-شاسی-بلند",
@@ -1449,11 +1449,11 @@
       "type": "واکس و پولیش",
       "title": "واکس و پولیش شاسی بلند",
       "unit": "هر دستگاه",
-      "minPrice": 5750000,
-      "maxPrice": 10300000,
-      "averagePrice": 8025000,
-      "changePercent": 10.69,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 5500000,
+      "maxPrice": 8500000,
+      "averagePrice": 7000000,
+      "changePercent": -12.77,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "ایاب-و-ذهاب",
@@ -1461,11 +1461,11 @@
       "type": "واکس و پولیش",
       "title": "ایاب و ذهاب",
       "unit": "هر سرویس",
-      "minPrice": 430000,
-      "maxPrice": 569000,
-      "averagePrice": 499500,
-      "changePercent": 64.85,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 425000,
+      "maxPrice": 562000,
+      "averagePrice": 493500,
+      "changePercent": -1.2,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "حداقل-دستمزد-و-کارشناسی",
@@ -1473,11 +1473,11 @@
       "type": "واکس و پولیش",
       "title": "حداقل دستمزد و کارشناسی",
       "unit": "پروژه‌ای",
-      "minPrice": 500000,
-      "maxPrice": 1000000,
-      "averagePrice": 750000,
-      "changePercent": -16.67,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "minPrice": 900000,
+      "maxPrice": 1250000,
+      "averagePrice": 1075000,
+      "changePercent": 43.33,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "بررسی-رنگ-و-بدنه",
@@ -1498,10 +1498,10 @@
       "title": "بررسی قطعات فنی و عملکرد",
       "unit": "جلسه‌ای",
       "minPrice": 1000000,
-      "maxPrice": 3000000,
-      "averagePrice": 2000000,
-      "changePercent": 21.21,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "maxPrice": 2500000,
+      "averagePrice": 1750000,
+      "changePercent": -12.5,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "تست-رانندگی-و-عملکرد-خودرو",
@@ -1509,11 +1509,11 @@
       "type": "کارشناسی خودرو",
       "title": "تست رانندگی و عملکرد خودرو",
       "unit": "جلسه‌ای",
-      "minPrice": 600000,
-      "maxPrice": 1500000,
-      "averagePrice": 1050000,
-      "changePercent": 40,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "minPrice": 550000,
+      "maxPrice": 1250000,
+      "averagePrice": 900000,
+      "changePercent": -14.29,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "بررسی-سیستم‌های-الکتریکی-و-الکترونیکی",
@@ -1521,11 +1521,11 @@
       "type": "کارشناسی خودرو",
       "title": "بررسی سیستم‌های الکتریکی و الکترونیکی",
       "unit": "جلسه‌ای",
-      "minPrice": 500000,
+      "minPrice": 750000,
       "maxPrice": 1750000,
-      "averagePrice": 1125000,
-      "changePercent": 12.5,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 1250000,
+      "changePercent": 11.11,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "بررسی-شاسی-خودرو-با-جک",
@@ -1546,10 +1546,10 @@
       "title": "قیمت گذاری",
       "unit": "جلسه‌ای",
       "minPrice": 500000,
-      "maxPrice": 1000000,
-      "averagePrice": 750000,
-      "changePercent": 87.5,
-      "updatedAt": "2026-11-27T11:10:33.356Z"
+      "maxPrice": 600000,
+      "averagePrice": 550000,
+      "changePercent": -26.67,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "ارزیابی-کیلومتر-خودرو",
@@ -1557,11 +1557,11 @@
       "type": "کارشناسی خودرو",
       "title": "ارزیابی کیلومتر خودرو",
       "unit": "جلسه‌ای",
-      "minPrice": 550000,
+      "minPrice": 500000,
       "maxPrice": 1500000,
-      "averagePrice": 1025000,
-      "changePercent": 2.5,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 1000000,
+      "changePercent": -2.44,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "ارائه-گزارش-رسمی-و-ضمانت",
@@ -1569,11 +1569,11 @@
       "type": "کارشناسی خودرو",
       "title": "ارائه گزارش رسمی و ضمانت",
       "unit": "جلسه‌ای",
-      "minPrice": 500000,
+      "minPrice": 600000,
       "maxPrice": 1000000,
-      "averagePrice": 750000,
-      "changePercent": -25,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "averagePrice": 800000,
+      "changePercent": 6.67,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "ایاب-و-ذهاب",
@@ -1593,11 +1593,11 @@
       "type": "کارشناسی خودرو",
       "title": "حداقل دستمزد و کارشناسی",
       "unit": "پروژه‌ای",
-      "minPrice": 1500000,
-      "maxPrice": 5500000,
+      "minPrice": 2000000,
+      "maxPrice": 5000000,
       "averagePrice": 3500000,
-      "changePercent": 7.69,
-      "updatedAt": "2026-12-04T13:43:59.756Z"
+      "changePercent": 0,
+      "updatedAt": "2026-12-11T18:31:28.502Z"
     },
     {
       "id": "نصب-روکش-صندلی-خودروی-ایرانی",
