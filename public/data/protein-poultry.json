@@ -1,7 +1,7 @@
 {
   "source": "https://stdt.ir/product-category/poultry/",
-  "generatedAt": "2026-12-15T13:41:16.852Z",
-  "sourceUpdatedAt": "۲۴ آذر ۱۴۰۵",
+  "generatedAt": "2026-12-16T08:21:27.816Z",
+  "sourceUpdatedAt": "۲۵ آذر ۱۴۰۵",
   "category": "پروتئین - ماکیان",
   "currency": "تومان",
   "items": [
@@ -26,15 +26,15 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۴/۰۹/۱۴۰۵",
-      "price": 225880
+      "date": "۲۵/۰۹/۱۴۰۵",
+      "price": 222710
     },
     {
       "title": "جوجه شترمرغ",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "عدد",
-      "date": "۲۴/۰۹/۱۴۰۵",
+      "date": "۲۵/۰۹/۱۴۰۵",
       "price": 8000000
     },
     {
@@ -42,15 +42,15 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۴/۰۹/۱۴۰۵",
-      "price": 730000
+      "date": "۲۵/۰۹/۱۴۰۵",
+      "price": 743330
     },
     {
       "title": "گوشت بلدرچین",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۴/۰۹/۱۴۰۵",
+      "date": "۲۵/۰۹/۱۴۰۵",
       "price": 10340000
     },
     {
@@ -58,7 +58,7 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۴/۰۹/۱۴۰۵",
+      "date": "۲۵/۰۹/۱۴۰۵",
       "price": 1450000
     }
   ]
