@@ -1,7 +1,7 @@
 {
   "source": "https://stdt.ir/product-category/dried-fruits/",
-  "generatedAt": "2026-12-18T03:48:14.434Z",
-  "sourceUpdatedAt": "۲۶ آذر ۱۴۰۵",
+  "generatedAt": "2026-12-18T11:57:08.017Z",
+  "sourceUpdatedAt": "۲۷ آذر ۱۴۰۵",
   "category": "میوه خشک",
   "currency": "تومان",
   "items": [
@@ -10,7 +10,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۶/۰۹/۱۴۰۵",
+      "date": "۲۷/۰۹/۱۴۰۵",
       "price": 2080000
     },
     {
@@ -18,7 +18,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۶/۰۹/۱۴۰۵",
+      "date": "۲۷/۰۹/۱۴۰۵",
       "price": 680000
     },
     {
@@ -26,15 +26,23 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۶/۰۹/۱۴۰۵",
+      "date": "۲۷/۰۹/۱۴۰۵",
       "price": 2923840
+    },
+    {
+      "title": "تخمه کدو",
+      "freshness": "تازه",
+      "origin": "داخلی",
+      "unit": "کیلوگرم",
+      "date": "۲۷/۰۹/۱۴۰۵",
+      "price": 300800
     },
     {
       "title": "خرما پیارم",
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۶/۰۹/۱۴۰۵",
+      "date": "۲۷/۰۹/۱۴۰۵",
       "price": 461250
     },
     {
@@ -42,7 +50,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۶/۰۹/۱۴۰۵",
+      "date": "۲۷/۰۹/۱۴۰۵",
       "price": 420000
     },
     {
@@ -50,7 +58,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۶/۰۹/۱۴۰۵",
+      "date": "۲۷/۰۹/۱۴۰۵",
       "price": 243750
     }
   ]
