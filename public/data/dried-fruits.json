@@ -1,7 +1,7 @@
 {
   "source": "https://stdt.ir/product-category/dried-fruits/",
-  "generatedAt": "2026-12-19T03:44:22.468Z",
-  "sourceUpdatedAt": "۲۷ آذر ۱۴۰۵",
+  "generatedAt": "2026-12-19T11:26:49.007Z",
+  "sourceUpdatedAt": "۲۸ آذر ۱۴۰۵",
   "category": "میوه خشک",
   "currency": "تومان",
   "items": [
@@ -10,15 +10,15 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۷/۰۹/۱۴۰۵",
-      "price": 2080000
+      "date": "۲۸/۰۹/۱۴۰۵",
+      "price": 2400000
     },
     {
       "title": "بادام زمینی",
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۷/۰۹/۱۴۰۵",
+      "date": "۲۸/۰۹/۱۴۰۵",
       "price": 680000
     },
     {
@@ -26,15 +26,15 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۷/۰۹/۱۴۰۵",
-      "price": 2923840
+      "date": "۲۸/۰۹/۱۴۰۵",
+      "price": 3126320
     },
     {
       "title": "تخمه کدو",
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۷/۰۹/۱۴۰۵",
+      "date": "۲۸/۰۹/۱۴۰۵",
       "price": 300800
     },
     {
@@ -42,7 +42,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۷/۰۹/۱۴۰۵",
+      "date": "۲۸/۰۹/۱۴۰۵",
       "price": 461250
     },
     {
@@ -50,7 +50,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۷/۰۹/۱۴۰۵",
+      "date": "۲۸/۰۹/۱۴۰۵",
       "price": 420000
     },
     {
@@ -58,7 +58,7 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۷/۰۹/۱۴۰۵",
+      "date": "۲۸/۰۹/۱۴۰۵",
       "price": 243750
     }
   ]
