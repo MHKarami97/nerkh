@@ -1,7 +1,7 @@
 {
   "source": "https://stdt.ir/product-category/meat-chicken/",
-  "generatedAt": "2026-12-20T03:29:58.836Z",
-  "sourceUpdatedAt": "۲۸ آذر ۱۴۰۵",
+  "generatedAt": "2026-12-20T11:34:35.112Z",
+  "sourceUpdatedAt": "۲۹ آذر ۱۴۰۵",
   "category": "پروتئین - مرغ",
   "currency": "تومان",
   "items": [
@@ -10,15 +10,15 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۸/۰۹/۱۴۰۵",
-      "price": 329600
+      "date": "۲۹/۰۹/۱۴۰۵",
+      "price": 339900
     },
     {
       "title": "پولت",
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "عدد",
-      "date": "۲۸/۰۹/۱۴۰۵",
+      "date": "۲۹/۰۹/۱۴۰۵",
       "price": 885430
     },
     {
@@ -26,32 +26,32 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۸/۰۹/۱۴۰۵",
-      "price": 208740
+      "date": "۲۹/۰۹/۱۴۰۵",
+      "price": 200740
     },
     {
       "title": "ران مرغ",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۸/۰۹/۱۴۰۵",
-      "price": 288400
+      "date": "۲۹/۰۹/۱۴۰۵",
+      "price": 309000
     },
     {
       "title": "سینه مرغ",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۸/۰۹/۱۴۰۵",
-      "price": 657710
+      "date": "۲۹/۰۹/۱۴۰۵",
+      "price": 678100
     },
     {
       "title": "فیله مرغ",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۲۸/۰۹/۱۴۰۵",
-      "price": 751900
+      "date": "۲۹/۰۹/۱۴۰۵",
+      "price": 772500
     }
   ]
 }
