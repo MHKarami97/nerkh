@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:14:05.034Z",
+  "generatedAt": "2026-12-22T07:50:46.824Z",
   "source": "tgju",
   "assets": [
     {
@@ -186,7 +186,7 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "دلار",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:35:49.000Z",
       "source": "tgju"
     },
     {
@@ -208,7 +208,7 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:41:44.000Z",
       "source": "tgju"
     },
     {
@@ -237,11 +237,11 @@
       "symbol": "sekee",
       "label": "سکه امامی",
       "category": "gold",
-      "price": 2522300000,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 2520000000,
+      "changePercent": 0.09,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:41:44.000Z",
       "source": "tgju"
     },
     {
@@ -270,11 +270,11 @@
       "symbol": "sekeb",
       "label": "سکه بهار آزادی",
       "category": "gold",
-      "price": 2454000000,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 2540000000,
+      "changePercent": 3.5,
+      "changeDirection": "up",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:41:44.000Z",
       "source": "tgju"
     },
     {
@@ -285,7 +285,7 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:41:44.000Z",
       "source": "tgju"
     },
     {
@@ -303,11 +303,11 @@
       "symbol": "rob",
       "label": "ربع سکه",
       "category": "gold",
-      "price": 718400000,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 715000000,
+      "changePercent": 0.48,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:41:44.000Z",
       "source": "tgju"
     },
     {
@@ -1898,11 +1898,11 @@
       "symbol": "ons",
       "label": "انس جهانی طلا",
       "category": "metals",
-      "price": 3645.55,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 3598,
+      "changePercent": 1.32,
+      "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:35:49.000Z",
       "source": "tgju"
     },
     {
@@ -1920,11 +1920,11 @@
       "symbol": "oil_brent",
       "label": "نفت برنت",
       "category": "index",
-      "price": 89.5805,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 90.52,
+      "changePercent": 1.05,
+      "changeDirection": "up",
       "unit": "دلار",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:36:54.000Z",
       "source": "tgju"
     },
     {
@@ -1946,7 +1946,7 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:41:44.000Z",
       "source": "tgju"
     },
     {
@@ -1964,11 +1964,11 @@
       "symbol": "nim",
       "label": "نیم سکه",
       "category": "gold",
-      "price": 1302300000,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 1310000000,
+      "changePercent": 0.59,
+      "changeDirection": "up",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:41:44.000Z",
       "source": "tgju"
     },
     {
@@ -1986,11 +1986,11 @@
       "symbol": "mesghal",
       "label": "مثقال طلا",
       "category": "gold",
-      "price": 1091050000,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 1080300000,
+      "changePercent": 1,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:35:49.000Z",
       "source": "tgju"
     },
     {
@@ -2452,29 +2452,29 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:41:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "geram24",
       "label": "طلای ۲۴ عیار",
       "category": "gold",
-      "price": 335792000,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 332480000,
+      "changePercent": 1,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:35:49.000Z",
       "source": "tgju"
     },
     {
       "symbol": "geram18",
       "label": "طلای ۱۸ عیار",
       "category": "gold",
-      "price": 251847000,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 249389000,
+      "changePercent": 0.99,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:35:49.000Z",
       "source": "tgju"
     },
     {
@@ -3097,11 +3097,11 @@
       "symbol": "crypto-bitcoin",
       "label": "بیت‌کوین (دلار)",
       "category": "crypto",
-      "price": 44735.79,
-      "changePercent": 0,
-      "changeDirection": "neutral",
+      "price": 44871.02,
+      "changePercent": 0.3,
+      "changeDirection": "up",
       "unit": "دلار",
-      "updatedAt": "2026-12-20T20:30:00.000Z",
+      "updatedAt": "2026-12-22T07:37:44.000Z",
       "source": "tgju"
     },
     {
