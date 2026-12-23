@@ -1,7 +1,7 @@
 {
   "source": "https://stdt.ir/product-category/poultry/",
-  "generatedAt": "2026-12-23T04:39:44.549Z",
-  "sourceUpdatedAt": "۰۱ دی ۱۴۰۵",
+  "generatedAt": "2026-12-23T13:02:22.103Z",
+  "sourceUpdatedAt": "۰۲ دی ۱۴۰۵",
   "category": "پروتئین - ماکیان",
   "currency": "تومان",
   "items": [
@@ -26,15 +26,15 @@
       "freshness": "تازه",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۱/۱۰/۱۴۰۵",
-      "price": 215880
+      "date": "۰۲/۱۰/۱۴۰۵",
+      "price": 225360
     },
     {
       "title": "جوجه شترمرغ",
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "عدد",
-      "date": "۰۱/۱۰/۱۴۰۵",
+      "date": "۰۲/۱۰/۱۴۰۵",
       "price": 8000000
     },
     {
@@ -42,7 +42,7 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۱/۱۰/۱۴۰۵",
+      "date": "۰۲/۱۰/۱۴۰۵",
       "price": 743330
     },
     {
@@ -50,7 +50,7 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۱/۱۰/۱۴۰۵",
+      "date": "۰۲/۱۰/۱۴۰۵",
       "price": 10340000
     },
     {
@@ -58,7 +58,7 @@
       "freshness": "گرم",
       "origin": "داخلی",
       "unit": "کیلوگرم",
-      "date": "۰۱/۱۰/۱۴۰۵",
+      "date": "۰۲/۱۰/۱۴۰۵",
       "price": 1450000
     }
   ]
