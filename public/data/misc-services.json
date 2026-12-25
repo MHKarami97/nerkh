@@ -2,7 +2,7 @@
   "source": "sanjagh",
   "groupId": "misc",
   "currency": "تومان",
-  "generatedAt": "2026-12-18T14:10:51.373Z",
+  "generatedAt": "2026-12-25T14:58:23.646Z",
   "types": [
     {
       "id": "legal",
@@ -10,8 +10,8 @@
       "slug": "مشاوره-حقوقی",
       "order": 0,
       "status": "fresh",
-      "checkedAt": "2026-12-18T14:10:51.373Z",
-      "sourceUpdatedAt": "27 آذر 1405"
+      "checkedAt": "2026-12-25T14:58:23.646Z",
+      "sourceUpdatedAt": "4 دی 1405"
     },
     {
       "id": "subtitle",
@@ -19,8 +19,8 @@
       "slug": "زیرنویس-فیلم",
       "order": 1,
       "status": "fresh",
-      "checkedAt": "2026-12-18T14:10:51.373Z",
-      "sourceUpdatedAt": "27 آذر 1405"
+      "checkedAt": "2026-12-25T14:58:23.646Z",
+      "sourceUpdatedAt": "4 دی 1405"
     },
     {
       "id": "child-photo",
@@ -28,8 +28,8 @@
       "slug": "عکاسی-کودک",
       "order": 2,
       "status": "fresh",
-      "checkedAt": "2026-12-18T14:10:51.373Z",
-      "sourceUpdatedAt": "27 آذر 1405"
+      "checkedAt": "2026-12-25T14:58:23.646Z",
+      "sourceUpdatedAt": "4 دی 1405"
     },
     {
       "id": "bicycle",
@@ -37,8 +37,8 @@
       "slug": "سرویس-و-تعمیر-دوچرخه",
       "order": 3,
       "status": "fresh",
-      "checkedAt": "2026-12-18T14:10:51.373Z",
-      "sourceUpdatedAt": "27 آذر 1405"
+      "checkedAt": "2026-12-25T14:58:23.646Z",
+      "sourceUpdatedAt": "4 دی 1405"
     }
   ],
   "items": [
@@ -48,11 +48,11 @@
       "type": "مشاوره حقوقی",
       "title": "مشاوره هر ۳۰ دقیقه",
       "unit": "کل کار",
-      "minPrice": 900000,
-      "maxPrice": 2000000,
-      "averagePrice": 1450000,
-      "changePercent": -27.5,
-      "updatedAt": "2026-12-18T14:10:51.373Z"
+      "minPrice": 1000000,
+      "maxPrice": 3000000,
+      "averagePrice": 2000000,
+      "changePercent": 37.93,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "جلسه-مشاوره-آنلاین-خصوصی",
@@ -60,11 +60,11 @@
       "type": "مشاوره حقوقی",
       "title": "جلسه مشاوره آنلاین خصوصی",
       "unit": "ساعتی",
-      "minPrice": 1100000,
-      "maxPrice": 1500000,
-      "averagePrice": 1300000,
-      "changePercent": -3.7,
-      "updatedAt": "2026-12-18T14:10:51.373Z"
+      "minPrice": 1200000,
+      "maxPrice": 2000000,
+      "averagePrice": 1600000,
+      "changePercent": 23.08,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "جلسه-مشاوره-حضوری-خصوصی",
@@ -72,11 +72,11 @@
       "type": "مشاوره حقوقی",
       "title": "جلسه مشاوره حضوری خصوصی",
       "unit": "ساعتی",
-      "minPrice": 1900000,
-      "maxPrice": 2750000,
-      "averagePrice": 2325000,
-      "changePercent": -25.6,
-      "updatedAt": "2026-12-18T14:10:51.373Z"
+      "minPrice": 2100000,
+      "maxPrice": 4250000,
+      "averagePrice": 3175000,
+      "changePercent": 36.56,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "ترجمه-عمومی-زیرنویس-آماده",
@@ -121,10 +121,10 @@
       "title": "ترجمه عمومی به صورت هارد ساب در فرمت mp4",
       "unit": "دقیقه‌ای",
       "minPrice": 15000,
-      "maxPrice": 25500,
-      "averagePrice": 20250,
-      "changePercent": -1.22,
-      "updatedAt": "2026-11-13T15:33:06.588Z"
+      "maxPrice": 26000,
+      "averagePrice": 20500,
+      "changePercent": 1.23,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "ترجمه-تخصصی-زیرنویس-آماده",
@@ -133,10 +133,10 @@
       "title": "ترجمه تخصصی زیرنویس آماده",
       "unit": "دقیقه‌ای",
       "minPrice": 15000,
-      "maxPrice": 27500,
-      "averagePrice": 21250,
-      "changePercent": -1.16,
-      "updatedAt": "2026-11-13T15:33:06.588Z"
+      "maxPrice": 28000,
+      "averagePrice": 21500,
+      "changePercent": 1.18,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "ترجمه-تخصصی-در-فایل-Word",
@@ -144,11 +144,11 @@
       "type": "زیرنویس فیلم",
       "title": "ترجمه تخصصی در فایل Word",
       "unit": "دقیقه‌ای",
-      "minPrice": 15000,
-      "maxPrice": 30000,
-      "averagePrice": 22500,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:53:17.884Z"
+      "minPrice": 20000,
+      "maxPrice": 32500,
+      "averagePrice": 26250,
+      "changePercent": 16.67,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "ترجمه-تخصصی-و-پیاده‌سازی-در-فرمت-SRT-یا-ASS",
@@ -156,11 +156,11 @@
       "type": "زیرنویس فیلم",
       "title": "ترجمه تخصصی و پیاده‌سازی در فرمت SRT یا ASS",
       "unit": "دقیقه‌ای",
-      "minPrice": 21500,
-      "maxPrice": 38000,
-      "averagePrice": 29750,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:53:17.884Z"
+      "minPrice": 23000,
+      "maxPrice": 40000,
+      "averagePrice": 31500,
+      "changePercent": 5.88,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "ترجمه-تخصصی-به-صورت-هارد-ساب-در-فرمت-mp4",
@@ -168,11 +168,11 @@
       "type": "زیرنویس فیلم",
       "title": "ترجمه تخصصی به صورت هارد ساب در فرمت mp4",
       "unit": "دقیقه‌ای",
-      "minPrice": 25000,
-      "maxPrice": 35000,
-      "averagePrice": 30000,
-      "changePercent": -6.98,
-      "updatedAt": "2026-11-13T15:33:06.588Z"
+      "minPrice": 26000,
+      "maxPrice": 38500,
+      "averagePrice": 32250,
+      "changePercent": 7.5,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "عکاسی-نوزاد-در-محل-مشتری",
@@ -205,10 +205,10 @@
       "title": "عکاسی کودک در محل مشتری",
       "unit": "ساعتی",
       "minPrice": 2000000,
-      "maxPrice": 3250000,
-      "averagePrice": 2625000,
-      "changePercent": 1.94,
-      "updatedAt": "2026-12-18T14:10:51.373Z"
+      "maxPrice": 3000000,
+      "averagePrice": 2500000,
+      "changePercent": -4.76,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "عکاسی-کودک-در-آتلیه",
@@ -228,11 +228,11 @@
       "type": "عکاسی کودک",
       "title": "عکاسی بارداری",
       "unit": "ساعتی",
-      "minPrice": 1800000,
+      "minPrice": 1500000,
       "maxPrice": 3000000,
-      "averagePrice": 2400000,
-      "changePercent": -4.95,
-      "updatedAt": "2026-12-12T00:41:24.116Z"
+      "averagePrice": 2250000,
+      "changePercent": -6.25,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "ایاب-و-ذهاب-درون‌شهری",
@@ -240,11 +240,11 @@
       "type": "عکاسی کودک",
       "title": "ایاب و ذهاب درون‌شهری",
       "unit": "هر سرویس",
-      "minPrice": 220000,
+      "minPrice": 230000,
       "maxPrice": 500000,
-      "averagePrice": 360000,
-      "changePercent": 1.41,
-      "updatedAt": "2026-12-12T00:41:24.116Z"
+      "averagePrice": 365000,
+      "changePercent": 1.39,
+      "updatedAt": "2026-12-25T14:58:23.646Z"
     },
     {
       "id": "ایاب-و-ذهاب-برون‌شهری",
