@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:36:26.393Z",
+  "generatedAt": "2026-12-26T23:27:48.573Z",
   "source": "tgju",
   "assets": [
     {
@@ -19,9 +19,9 @@
       "category": "other",
       "price": 51.6095,
       "changePercent": 0,
-      "changeDirection": "up",
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-25T21:53:26.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -51,10 +51,10 @@
       "label": "دلار به دلار نیوزیلند (فروش)",
       "category": "other",
       "price": 1.8522,
-      "changePercent": 0.06,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-25T22:20:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -62,10 +62,10 @@
       "label": "دلار به وون کره جنوبی (فروش)",
       "category": "other",
       "price": 1332.8,
-      "changePercent": 0.01,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-25T21:53:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -116,33 +116,33 @@
       "symbol": "tgju_gold_irg18_buy",
       "label": "شاخص طلای ۱۸ عیار (پیش‌گشایی)",
       "category": "gold",
-      "price": 245335000,
-      "changePercent": 0.82,
-      "changeDirection": "down",
+      "price": 245425000,
+      "changePercent": 0.01,
+      "changeDirection": "up",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:34:13.000Z",
+      "updatedAt": "2026-12-26T23:27:10.000Z",
       "source": "tgju"
     },
     {
       "symbol": "tgju_gold_irg18",
       "label": "شاخص طلای ۱۸ عیار تی‌جی‌جی‌یو",
       "category": "gold",
-      "price": 247151000,
-      "changePercent": 0.78,
-      "changeDirection": "down",
+      "price": 247181000,
+      "changePercent": 0.02,
+      "changeDirection": "up",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:12.000Z",
+      "updatedAt": "2026-12-26T23:27:10.000Z",
       "source": "tgju"
     },
     {
       "symbol": "tether_gold_xaut",
       "label": "توکن طلای تتر (XAUt)",
       "category": "gold",
-      "price": 3626.43,
-      "changePercent": 0.01,
-      "changeDirection": "up",
+      "price": 3626.4,
+      "changePercent": 0,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:45.000Z",
       "source": "tgju"
     },
     {
@@ -161,10 +161,10 @@
       "label": "نقره خالص ۹۹۹ (هر گرم)",
       "category": "gold",
       "price": 4195400,
-      "changePercent": 0.27,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:08:11.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -172,10 +172,10 @@
       "label": "نقره استرلینگ ۹۲۵ (هر گرم)",
       "category": "gold",
       "price": 3880760,
-      "changePercent": 0.27,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:09:11.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -194,10 +194,10 @@
       "label": "سکه امامی (بازار آزاد)",
       "category": "gold",
       "price": 2408582000,
-      "changePercent": 1.02,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:51.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -205,10 +205,10 @@
       "label": "سکه امامی (پایین بازار)",
       "category": "gold",
       "price": 2435000000,
-      "changePercent": 0.62,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T14:32:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -238,10 +238,10 @@
       "label": "سکه امامی",
       "category": "gold",
       "price": 2487350000,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -260,10 +260,10 @@
       "label": "حباب سکه بهار آزادی",
       "category": "gold",
       "price": 24820000,
-      "changePercent": 8.7,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -271,10 +271,10 @@
       "label": "سکه بهار آزادی",
       "category": "gold",
       "price": 2435400000,
-      "changePercent": 1.17,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -285,7 +285,7 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T07:34:50.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -293,10 +293,10 @@
       "label": "حباب ربع سکه",
       "category": "gold",
       "price": 92310000,
-      "changePercent": 8.57,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -304,10 +304,10 @@
       "label": "ربع سکه",
       "category": "gold",
       "price": 707200000,
-      "changePercent": 2.19,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:09:53.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -315,10 +315,10 @@
       "label": "سکه امامی (خرد فروشی)",
       "category": "gold",
       "price": 2497400000,
-      "changePercent": 1.17,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:53.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -326,10 +326,10 @@
       "label": "سکه بهار آزادی (خرد فروشی)",
       "category": "gold",
       "price": 2441500000,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -337,10 +337,10 @@
       "label": "ربع سکه (خرد فروشی)",
       "category": "gold",
       "price": 710200000,
-      "changePercent": 2.18,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:09:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -348,10 +348,10 @@
       "label": "نیم سکه (خرد فروشی)",
       "category": "gold",
       "price": 1300400000,
-      "changePercent": 0.68,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:09:56.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -362,7 +362,7 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T07:34:50.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -370,10 +370,10 @@
       "label": "نرخ کواچای زامبیا",
       "category": "currency",
       "price": 131800,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -381,10 +381,10 @@
       "label": "نرخ رند آفریقای‌جنوبی",
       "category": "currency",
       "price": 161900,
-      "changePercent": 1.05,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -392,10 +392,10 @@
       "label": "نرخ ریال یمن",
       "category": "currency",
       "price": 12120,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:06:59.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -403,10 +403,10 @@
       "label": "نرخ فرانک پلی‌نزی",
       "category": "currency",
       "price": 25000,
-      "changePercent": 1.2,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -414,10 +414,10 @@
       "label": "نرخ فرانک آفریقای غربی",
       "category": "currency",
       "price": 4550,
-      "changePercent": 1.1,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T14:06:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -425,10 +425,10 @@
       "label": "نرخ دلار کارائیب شرقی",
       "category": "currency",
       "price": 1055900,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -436,10 +436,10 @@
       "label": "نرخ فرانک آفریقای مرکزی",
       "category": "currency",
       "price": 4550,
-      "changePercent": 1.1,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -447,10 +447,10 @@
       "label": "نرخ واتوی وانواتو",
       "category": "currency",
       "price": 23500,
-      "changePercent": 1.28,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:06:31.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -480,10 +480,10 @@
       "label": "نرخ پزوی اروگوئه",
       "category": "currency",
       "price": 71500,
-      "changePercent": 1.12,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:06:59.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -502,10 +502,10 @@
       "label": "نرخ گریونای اوکراین",
       "category": "currency",
       "price": 61900,
-      "changePercent": 1.13,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T15:50:49.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -513,10 +513,10 @@
       "label": "نرخ شیلینگ تانزانیا",
       "category": "currency",
       "price": 1020,
-      "changePercent": 0.98,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T10:18:18.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -524,10 +524,10 @@
       "label": "نرخ دلار تایوان",
       "category": "currency",
       "price": 87000,
-      "changePercent": 1.38,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:40.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -535,10 +535,10 @@
       "label": "نرخ دلار ترینیداد",
       "category": "currency",
       "price": 405300,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -546,10 +546,10 @@
       "label": "نرخ لیر ترکیه",
       "category": "currency",
       "price": 55700,
-      "changePercent": 1.26,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:39.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -557,10 +557,10 @@
       "label": "نرخ دینار تونس",
       "category": "currency",
       "price": 900400,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -568,10 +568,10 @@
       "label": "نرخ مانات ترکمنستان",
       "category": "currency",
       "price": 784700,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -579,10 +579,10 @@
       "label": "نرخ سامانی تاجیکستان",
       "category": "currency",
       "price": 300500,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -590,10 +590,10 @@
       "label": "نرخ بات تایلند",
       "category": "currency",
       "price": 84440,
-      "changePercent": 1.49,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -601,10 +601,10 @@
       "label": "نرخ لیلانگنی سواتینی",
       "category": "currency",
       "price": 159200,
-      "changePercent": 1.19,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -612,10 +612,10 @@
       "label": "نرخ لیر سوریه",
       "category": "currency",
       "price": 23645,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -623,10 +623,10 @@
       "label": "نرخ کولون السالوادور",
       "category": "currency",
       "price": 315400,
-      "changePercent": 1.17,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:53.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -634,10 +634,10 @@
       "label": "نرخ دوبرای سائوتومه",
       "category": "currency",
       "price": 125220,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -645,10 +645,10 @@
       "label": "نرخ شیلینگ سومالی",
       "category": "currency",
       "price": 4720,
-      "changePercent": 1.06,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -667,10 +667,10 @@
       "label": "نرخ دلار سنگاپور",
       "category": "currency",
       "price": 2209200,
-      "changePercent": 1.23,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -678,10 +678,10 @@
       "label": "نرخ کرون سوئد",
       "category": "currency",
       "price": 273700,
-      "changePercent": 1.06,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:13.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -689,10 +689,10 @@
       "label": "نرخ روپیه سیشل",
       "category": "currency",
       "price": 185600,
-      "changePercent": 1.24,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -700,10 +700,10 @@
       "label": "نرخ ریال عربستان",
       "category": "currency",
       "price": 765700,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -711,10 +711,10 @@
       "label": "نرخ فرانک رواندا",
       "category": "currency",
       "price": 1880,
-      "changePercent": 1.06,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -722,10 +722,10 @@
       "label": "نرخ روبل روسیه",
       "category": "currency",
       "price": 35040,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:13.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -733,10 +733,10 @@
       "label": "نرخ دینار صربستان",
       "category": "currency",
       "price": 26000,
-      "changePercent": 1,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -744,10 +744,10 @@
       "label": "نرخ لئوی رومانی",
       "category": "currency",
       "price": 574100,
-      "changePercent": 1.17,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -755,10 +755,10 @@
       "label": "نرخ ریال قطر",
       "category": "currency",
       "price": 781800,
-      "changePercent": 1.11,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -766,10 +766,10 @@
       "label": "نرخ گوارانی پاراگوئه",
       "category": "currency",
       "price": 450,
-      "changePercent": 2.22,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T07:30:16.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -777,10 +777,10 @@
       "label": "نرخ زلوتی لهستان",
       "category": "currency",
       "price": 693600,
-      "changePercent": 1.18,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:53.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -788,10 +788,10 @@
       "label": "نرخ روپیه پاکستان",
       "category": "currency",
       "price": 10254,
-      "changePercent": 1.13,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -799,10 +799,10 @@
       "label": "نرخ پزوی فیلیپین",
       "category": "currency",
       "price": 44800,
-      "changePercent": 1.12,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:40.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -810,10 +810,10 @@
       "label": "نرخ کینای پاپوا",
       "category": "currency",
       "price": 624000,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -821,10 +821,10 @@
       "label": "نرخ سول پرو",
       "category": "currency",
       "price": 849000,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -832,10 +832,10 @@
       "label": "نرخ بالبوآی پاناما",
       "category": "currency",
       "price": 2804800,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -843,10 +843,10 @@
       "label": "نرخ ریال عمان",
       "category": "currency",
       "price": 7470100,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -854,10 +854,10 @@
       "label": "نرخ دلار نیوزیلند",
       "category": "currency",
       "price": 1548900,
-      "changePercent": 1.05,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -865,10 +865,10 @@
       "label": "نرخ روپیه نپال",
       "category": "currency",
       "price": 18700,
-      "changePercent": 1.07,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T10:31:17.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -876,10 +876,10 @@
       "label": "نرخ کرون نروژ",
       "category": "currency",
       "price": 288900,
-      "changePercent": 0.97,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:13.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -887,10 +887,10 @@
       "label": "نرخ کوردوبای نیکاراگوئه",
       "category": "currency",
       "price": 76000,
-      "changePercent": 1.05,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T15:50:49.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -898,10 +898,10 @@
       "label": "نرخ نایرای نیجریه",
       "category": "currency",
       "price": 2060,
-      "changePercent": 0.97,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T11:48:50.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -909,10 +909,10 @@
       "label": "نرخ دلار نامیبیا",
       "category": "currency",
       "price": 162000,
-      "changePercent": 1.05,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:06:59.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -920,10 +920,10 @@
       "label": "نرخ متیکال موزامبیک",
       "category": "currency",
       "price": 44300,
-      "changePercent": 1.13,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -931,10 +931,10 @@
       "label": "نرخ رینگیت مالزی",
       "category": "currency",
       "price": 691300,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -942,10 +942,10 @@
       "label": "نرخ پزوی مکزیک",
       "category": "currency",
       "price": 144800,
-      "changePercent": 0.69,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -953,10 +953,10 @@
       "label": "نرخ کواچای مالاوی",
       "category": "currency",
       "price": 1629,
-      "changePercent": 1.23,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T10:39:23.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -964,10 +964,10 @@
       "label": "نرخ روفیای مالدیو",
       "category": "currency",
       "price": 185300,
-      "changePercent": 1.13,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -975,10 +975,10 @@
       "label": "نرخ روپیه موریس",
       "category": "currency",
       "price": 59300,
-      "changePercent": 1.18,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T15:50:48.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -986,10 +986,10 @@
       "label": "نرخ اوگویای موریتانی",
       "category": "currency",
       "price": 70100,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:53.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -997,10 +997,10 @@
       "label": "نرخ پاتاکای ماکائو",
       "category": "currency",
       "price": 355200,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1008,10 +1008,10 @@
       "label": "نرخ کیات میانمار",
       "category": "currency",
       "price": 1370,
-      "changePercent": 1.46,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1019,10 +1019,10 @@
       "label": "نرخ دینار مقدونیه",
       "category": "currency",
       "price": 49500,
-      "changePercent": 1.21,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1030,10 +1030,10 @@
       "label": "نرخ آریاری ماداگاسکار",
       "category": "currency",
       "price": 600,
-      "changePercent": 1.67,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:01:35.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1041,10 +1041,10 @@
       "label": "نرخ لئوی مولداوی",
       "category": "currency",
       "price": 151700,
-      "changePercent": 1.19,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1052,10 +1052,10 @@
       "label": "نرخ درهم مراکش",
       "category": "currency",
       "price": 278900,
-      "changePercent": 1,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1063,10 +1063,10 @@
       "label": "نرخ دینار لیبی",
       "category": "currency",
       "price": 437100,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1074,10 +1074,10 @@
       "label": "نرخ لوتی لسوتو",
       "category": "currency",
       "price": 162000,
-      "changePercent": 1.05,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:06:59.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1085,10 +1085,10 @@
       "label": "نرخ دلار لیبریا",
       "category": "currency",
       "price": 17500,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1096,10 +1096,10 @@
       "label": "نرخ روپیه سریلانکا",
       "category": "currency",
       "price": 8610,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:06:59.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1129,10 +1129,10 @@
       "label": "نرخ تنگه قزاقستان",
       "category": "currency",
       "price": 6280,
-      "changePercent": 0.96,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:52.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1140,10 +1140,10 @@
       "label": "نرخ دلار کیمن",
       "category": "currency",
       "price": 3470900,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1151,10 +1151,10 @@
       "label": "نرخ دینار کویت",
       "category": "currency",
       "price": 9307900,
-      "changePercent": 0.09,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1162,10 +1162,10 @@
       "label": "نرخ وون کره جنوبی",
       "category": "currency",
       "price": 2147,
-      "changePercent": 1.4,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1173,10 +1173,10 @@
       "label": "نرخ فرانک کومور",
       "category": "currency",
       "price": 6230,
-      "changePercent": 1.12,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:05:59.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1184,10 +1184,10 @@
       "label": "نرخ ریل کامبوج",
       "category": "currency",
       "price": 675,
-      "changePercent": 1.48,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T10:31:17.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1195,10 +1195,10 @@
       "label": "نرخ سام قرقیزستان",
       "category": "currency",
       "price": 32840,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1206,10 +1206,10 @@
       "label": "نرخ شیلینگ کنیا",
       "category": "currency",
       "price": 22000,
-      "changePercent": 1.36,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1217,10 +1217,10 @@
       "label": "نرخ ین ژاپن",
       "category": "currency",
       "price": 1775670,
-      "changePercent": 1.13,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1228,10 +1228,10 @@
       "label": "نرخ دینار اردن",
       "category": "currency",
       "price": 4056600,
-      "changePercent": 1.22,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1239,10 +1239,10 @@
       "label": "نرخ دلار جامائیکا",
       "category": "currency",
       "price": 17500,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T15:49:47.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1250,10 +1250,10 @@
       "label": "نرخ کرون ایسلند",
       "category": "currency",
       "price": 22600,
-      "changePercent": 1.33,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:37.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1261,10 +1261,10 @@
       "label": "نرخ دینار عراق",
       "category": "currency",
       "price": 1842,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:14.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1272,10 +1272,10 @@
       "label": "نرخ روپیه هند",
       "category": "currency",
       "price": 30930,
-      "changePercent": 1.13,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:14.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1294,10 +1294,10 @@
       "label": "نرخ فورینت مجارستان",
       "category": "currency",
       "price": 8330,
-      "changePercent": 1.2,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:46.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1305,10 +1305,10 @@
       "label": "نرخ گورد هائیتی",
       "category": "currency",
       "price": 21700,
-      "changePercent": 1.38,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1316,10 +1316,10 @@
       "label": "نرخ کرون کرواسی",
       "category": "currency",
       "price": 408100,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1327,10 +1327,10 @@
       "label": "نرخ لمپیرای هندوراس",
       "category": "currency",
       "price": 106800,
-      "changePercent": 1.12,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T15:50:48.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1338,10 +1338,10 @@
       "label": "نرخ دلار هنگ‌کنگ",
       "category": "currency",
       "price": 366500,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1349,10 +1349,10 @@
       "label": "نرخ دلار گویان",
       "category": "currency",
       "price": 13800,
-      "changePercent": 1.45,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T10:31:17.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1360,10 +1360,10 @@
       "label": "نرخ کتزال گواتمالا",
       "category": "currency",
       "price": 374900,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:52.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1371,10 +1371,10 @@
       "label": "نرخ دالاسی گامبیا",
       "category": "currency",
       "price": 38200,
-      "changePercent": 1.05,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1382,10 +1382,10 @@
       "label": "نرخ سدی غنا",
       "category": "currency",
       "price": 230400,
-      "changePercent": 1.17,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:53.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1393,10 +1393,10 @@
       "label": "نرخ لاری گرجستان",
       "category": "currency",
       "price": 1108300,
-      "changePercent": 1.22,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1404,10 +1404,10 @@
       "label": "نرخ پوند انگلیس",
       "category": "currency",
       "price": 3672000,
-      "changePercent": 1.11,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1415,10 +1415,10 @@
       "label": "نرخ دلار فیجی",
       "category": "currency",
       "price": 1207761,
-      "changePercent": 1.11,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1426,10 +1426,10 @@
       "label": "نرخ یورو",
       "category": "currency",
       "price": 3078100,
-      "changePercent": 1.11,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1437,10 +1437,10 @@
       "label": "نرخ بیر اتیوپی",
       "category": "currency",
       "price": 17200,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T10:39:23.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1448,10 +1448,10 @@
       "label": "نرخ پوند مصر",
       "category": "currency",
       "price": 53300,
-      "changePercent": 1.13,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1459,10 +1459,10 @@
       "label": "نرخ دینار الجزایر",
       "category": "currency",
       "price": 20400,
-      "changePercent": 0.98,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T10:39:23.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1470,10 +1470,10 @@
       "label": "نرخ پزوی دومینیکن",
       "category": "currency",
       "price": 45800,
-      "changePercent": 1.09,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T14:06:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1481,10 +1481,10 @@
       "label": "دلار آزاد",
       "category": "currency",
       "price": 2862000,
-      "changePercent": 1.23,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1492,10 +1492,10 @@
       "label": "نرخ کرون دانمارک",
       "category": "currency",
       "price": 411300,
-      "changePercent": 1.07,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1503,10 +1503,10 @@
       "label": "نرخ فرانک جیبوتی",
       "category": "currency",
       "price": 16100,
-      "changePercent": 1.24,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T10:18:16.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1514,10 +1514,10 @@
       "label": "نرخ کرون چک",
       "category": "currency",
       "price": 125800,
-      "changePercent": 0.95,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:06:59.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1525,10 +1525,10 @@
       "label": "نرخ اسکودو کیپ‌ورد",
       "category": "currency",
       "price": 27900,
-      "changePercent": 0.72,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:37.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1536,10 +1536,10 @@
       "label": "نرخ پزوی کوبا",
       "category": "currency",
       "price": 119500,
-      "changePercent": 1.17,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1558,10 +1558,10 @@
       "label": "نرخ پزوی کلمبیا",
       "category": "currency",
       "price": 840,
-      "changePercent": 1.19,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:06:59.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1569,10 +1569,10 @@
       "label": "نرخ یوان چین",
       "category": "currency",
       "price": 430000,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1580,10 +1580,10 @@
       "label": "نرخ پزوی شیلی",
       "category": "currency",
       "price": 2870,
-      "changePercent": 1.39,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:40.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1591,10 +1591,10 @@
       "label": "نرخ فرانک سوئیس",
       "category": "currency",
       "price": 3332400,
-      "changePercent": 0.9,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1613,10 +1613,10 @@
       "label": "نرخ دلار کانادا",
       "category": "currency",
       "price": 2002100,
-      "changePercent": 1.06,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1624,10 +1624,10 @@
       "label": "نرخ دلار بلیز",
       "category": "currency",
       "price": 1387000,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1635,10 +1635,10 @@
       "label": "نرخ روبل بلاروس",
       "category": "currency",
       "price": 988600,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1646,10 +1646,10 @@
       "label": "نرخ پولای بوتسوانا",
       "category": "currency",
       "price": 189000,
-      "changePercent": 0.69,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1657,10 +1657,10 @@
       "label": "نرخ نگولترم بوتان",
       "category": "currency",
       "price": 30900,
-      "changePercent": 1.29,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T13:36:37.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1668,10 +1668,10 @@
       "label": "نرخ دلار باهاما",
       "category": "currency",
       "price": 2781200,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1679,10 +1679,10 @@
       "label": "نرخ رئال برزیل",
       "category": "currency",
       "price": 508400,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1712,10 +1712,10 @@
       "label": "نرخ فرانک بوروندی",
       "category": "currency",
       "price": 946,
-      "changePercent": 1.16,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T15:50:48.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1723,10 +1723,10 @@
       "label": "نرخ دینار بحرین",
       "category": "currency",
       "price": 7632300,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1734,10 +1734,10 @@
       "label": "نرخ لوی بلغارستان",
       "category": "currency",
       "price": 1712900,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1745,10 +1745,10 @@
       "label": "نرخ تاکای بنگلادش",
       "category": "currency",
       "price": 22900,
-      "changePercent": 1.18,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:12:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1756,10 +1756,10 @@
       "label": "نرخ مارک بوسنی",
       "category": "currency",
       "price": 1572100,
-      "changePercent": 0.93,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1767,10 +1767,10 @@
       "label": "نرخ مانات آذربایجان",
       "category": "currency",
       "price": 1688500,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1778,10 +1778,10 @@
       "label": "نرخ فلورین آروبا",
       "category": "currency",
       "price": 1604700,
-      "changePercent": 1.17,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1789,10 +1789,10 @@
       "label": "نرخ دلار استرالیا",
       "category": "currency",
       "price": 1871700,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1800,10 +1800,10 @@
       "label": "نرخ پزوی آرژانتین",
       "category": "currency",
       "price": 1770,
-      "changePercent": 0.56,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T11:48:51.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1811,10 +1811,10 @@
       "label": "نرخ گیلدر آنتیل هلند",
       "category": "currency",
       "price": 1593600,
-      "changePercent": 1.14,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1822,10 +1822,10 @@
       "label": "نرخ درام ارمنستان",
       "category": "currency",
       "price": 8040,
-      "changePercent": 1.9,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:06:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1833,10 +1833,10 @@
       "label": "نرخ لک آلبانی",
       "category": "currency",
       "price": 34400,
-      "changePercent": 0.87,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T11:48:49.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1844,10 +1844,10 @@
       "label": "نرخ افغانی افغانستان",
       "category": "currency",
       "price": 42870,
-      "changePercent": 1.12,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1855,10 +1855,10 @@
       "label": "نرخ درهم امارات",
       "category": "currency",
       "price": 783360,
-      "changePercent": 1.15,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1946,7 +1946,7 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T07:34:50.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1954,10 +1954,10 @@
       "label": "حباب نیم سکه",
       "category": "gold",
       "price": 66660000,
-      "changePercent": 10.38,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1965,10 +1965,10 @@
       "label": "نیم سکه",
       "category": "gold",
       "price": 1296400000,
-      "changePercent": 0.69,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:09:53.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1987,10 +1987,10 @@
       "label": "مثقال طلا",
       "category": "gold",
       "price": 1068960000,
-      "changePercent": 1,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -1998,10 +1998,10 @@
       "label": "صندوق طلای زمرد",
       "category": "fund",
       "price": 32872,
-      "changePercent": 24.86,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:57:20.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2009,10 +2009,10 @@
       "label": "صندوق طلای زرافشان",
       "category": "fund",
       "price": 47851,
-      "changePercent": 25.59,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:56:53.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2020,10 +2020,10 @@
       "label": "صندوق طلای زرگر",
       "category": "fund",
       "price": 23900,
-      "changePercent": 25.02,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:56:33.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2031,10 +2031,10 @@
       "label": "صندوق طلای زرفام",
       "category": "fund",
       "price": 171200,
-      "changePercent": 24.09,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:56:11.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2042,10 +2042,10 @@
       "label": "صندوق طلای زر",
       "category": "fund",
       "price": 1005032,
-      "changePercent": 26.28,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:55:45.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2053,10 +2053,10 @@
       "label": "صندوق طلای تابش",
       "category": "fund",
       "price": 95115,
-      "changePercent": 27.67,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:52:12.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2086,10 +2086,10 @@
       "label": "صندوق طلای زعفران",
       "category": "fund",
       "price": 68300,
-      "changePercent": 0.38,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:08:08.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2097,10 +2097,10 @@
       "label": "صندوق طلای رزگلد",
       "category": "fund",
       "price": 21691,
-      "changePercent": 24.1,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:54:56.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2119,10 +2119,10 @@
       "label": "صندوق طلای ریتون",
       "category": "fund",
       "price": 22510,
-      "changePercent": 25.68,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:55:18.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2163,10 +2163,10 @@
       "label": "صندوق طلای نهال",
       "category": "fund",
       "price": 66583,
-      "changePercent": 0.3,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:07:43.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2174,10 +2174,10 @@
       "label": "صندوق طلای نفیس",
       "category": "fund",
       "price": 137310,
-      "changePercent": 27.79,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:03:42.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2185,10 +2185,10 @@
       "label": "صندوق طلای ناب",
       "category": "fund",
       "price": 81869,
-      "changePercent": 29.09,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:02:36.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2196,10 +2196,10 @@
       "label": "صندوق طلای میراث",
       "category": "fund",
       "price": 14270,
-      "changePercent": 42.7,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:07:17.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2207,10 +2207,10 @@
       "label": "صندوق طلای مثقال",
       "category": "fund",
       "price": 189045,
-      "changePercent": 25.61,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:01:59.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2218,10 +2218,10 @@
       "label": "صندوق طلای لوتوس",
       "category": "fund",
       "price": 5150,
-      "changePercent": 4.67,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:01:03.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2240,10 +2240,10 @@
       "label": "صندوق طلای لیان",
       "category": "fund",
       "price": 42908,
-      "changePercent": 23.98,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:01:30.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2251,10 +2251,10 @@
       "label": "صندوق طلای کهربا",
       "category": "fund",
       "price": 227010,
-      "changePercent": 26.09,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:58:38.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2262,10 +2262,10 @@
       "label": "صندوق طلای جواهر",
       "category": "fund",
       "price": 87001,
-      "changePercent": 26.71,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:53:09.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2273,10 +2273,10 @@
       "label": "صندوق طلای همیان",
       "category": "fund",
       "price": 21374,
-      "changePercent": 28.22,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:05:42.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2284,10 +2284,10 @@
       "label": "صندوق طلای گلدیس",
       "category": "fund",
       "price": 45528,
-      "changePercent": 25.24,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:59:36.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2295,10 +2295,10 @@
       "label": "صندوق طلای گلدا",
       "category": "fund",
       "price": 21149,
-      "changePercent": 20.52,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:59:09.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2306,10 +2306,10 @@
       "label": "صندوق طلای گوهر",
       "category": "fund",
       "price": 14048,
-      "changePercent": 1.07,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:00:31.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2317,10 +2317,10 @@
       "label": "صندوق طلای قیراط",
       "category": "fund",
       "price": 42699,
-      "changePercent": 23.3,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:58:11.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2328,10 +2328,10 @@
       "label": "صندوق طلای گنج",
       "category": "fund",
       "price": 204027,
-      "changePercent": 28.8,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T09:00:05.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2339,10 +2339,10 @@
       "label": "صندوق طلای زمرد (Emerald)",
       "category": "fund",
       "price": 31852,
-      "changePercent": 28.78,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:51:48.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2350,10 +2350,10 @@
       "label": "صندوق طلای درنا",
       "category": "fund",
       "price": 26870,
-      "changePercent": 23.56,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:54:01.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2361,10 +2361,10 @@
       "label": "صندوق طلای درخشان",
       "category": "fund",
       "price": 42651,
-      "changePercent": 23.97,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:53:36.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2372,10 +2372,10 @@
       "label": "صندوق طلای عیار",
       "category": "fund",
       "price": 650830,
-      "changePercent": 26.57,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:57:45.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2383,10 +2383,10 @@
       "label": "صندوق طلای آتش",
       "category": "fund",
       "price": 42400,
-      "changePercent": 24.5,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:50:52.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2394,10 +2394,10 @@
       "label": "صندوق طلای آلتون",
       "category": "fund",
       "price": 74651,
-      "changePercent": 23.77,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T08:51:17.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2405,10 +2405,10 @@
       "label": "آبشده بنکداری",
       "category": "gold",
       "price": 1069550000,
-      "changePercent": 1.02,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:50.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2416,10 +2416,10 @@
       "label": "آبشده تحویل",
       "category": "gold",
       "price": 1069020000,
-      "changePercent": 0.99,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2428,9 +2428,9 @@
       "category": "gold",
       "price": 1080550000,
       "changePercent": 0,
-      "changeDirection": "down",
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:58.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2438,10 +2438,10 @@
       "label": "حباب سکه گرمی",
       "category": "gold",
       "price": 57560000,
-      "changePercent": 6.95,
-      "changeDirection": "up",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:57.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2452,7 +2452,7 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T07:34:50.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2460,10 +2460,10 @@
       "label": "طلای ۲۴ عیار",
       "category": "gold",
       "price": 329051000,
-      "changePercent": 1.02,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:51.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2471,32 +2471,32 @@
       "label": "طلای ۱۸ عیار",
       "category": "gold",
       "price": 246791000,
-      "changePercent": 1.02,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T16:29:51.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-zcash",
       "label": "زی‌کش (دلار)",
       "category": "crypto",
-      "price": 806,
-      "changePercent": 0.05,
-      "changeDirection": "up",
+      "price": 803.47,
+      "changePercent": 0.21,
+      "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-waves",
       "label": "ویوز (دلار)",
       "category": "crypto",
-      "price": 0.0845958,
-      "changePercent": 5.18,
+      "price": 0.08301733,
+      "changePercent": 1.83,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:31:19.000Z",
+      "updatedAt": "2026-12-26T23:20:55.000Z",
       "source": "tgju"
     },
     {
@@ -2507,7 +2507,7 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:43.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2525,33 +2525,33 @@
       "symbol": "crypto-uniswap",
       "label": "یونی‌سواپ (دلار)",
       "category": "crypto",
-      "price": 4.49,
-      "changePercent": 1.81,
+      "price": 4.54,
+      "changePercent": 0.89,
       "changeDirection": "up",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:19:17.000Z",
+      "updatedAt": "2026-12-26T23:21:19.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-tron-irr",
       "label": "ترون (ریال)",
       "category": "crypto",
-      "price": 830400,
-      "changePercent": 0.25,
+      "price": 830100,
+      "changePercent": 0.06,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:43.000Z",
+      "updatedAt": "2026-12-26T23:24:16.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-tron",
       "label": "ترون (دلار)",
       "category": "crypto",
-      "price": 0.28608733,
-      "changePercent": 0.25,
+      "price": 0.28598795,
+      "changePercent": 0.06,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
@@ -2580,22 +2580,22 @@
       "symbol": "crypto-tezos",
       "label": "تزوس (دلار)",
       "category": "crypto",
-      "price": 0.18883978,
-      "changePercent": 2.84,
+      "price": 0.18890581,
+      "changePercent": 0.01,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:46.000Z",
+      "updatedAt": "2026-12-26T23:26:46.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-tether-irr",
       "label": "تتر",
       "category": "crypto",
-      "price": 2902720,
+      "price": 2902860,
       "changePercent": 0,
-      "changeDirection": "down",
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:56.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     },
     {
@@ -2606,51 +2606,51 @@
       "changePercent": 0,
       "changeDirection": "neutral",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T07:55:39.000Z",
+      "updatedAt": "2026-12-26T20:32:53.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-stellar-irr",
       "label": "استلار (ریال)",
       "category": "crypto",
-      "price": 336600,
-      "changePercent": 1.69,
+      "price": 335700,
+      "changePercent": 0.09,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:43.000Z",
+      "updatedAt": "2026-12-26T23:21:19.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-stellar",
       "label": "استلار (دلار)",
       "category": "crypto",
-      "price": 0.11597272,
-      "changePercent": 1.69,
+      "price": 0.11565731,
+      "changePercent": 0.09,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-solana-irr",
       "label": "سولانا (ریال)",
       "category": "crypto",
-      "price": 174946000,
-      "changePercent": 1.13,
+      "price": 174104000,
+      "changePercent": 0.37,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:24:16.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-solana",
       "label": "سولانا (دلار)",
       "category": "crypto",
-      "price": 60.27,
-      "changePercent": 1.13,
+      "price": 59.98,
+      "changePercent": 0.37,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:31:09.000Z",
+      "updatedAt": "2026-12-26T23:24:16.000Z",
       "source": "tgju"
     },
     {
@@ -2668,44 +2668,44 @@
       "symbol": "crypto-shiba-inu",
       "label": "شیبا اینو (دلار)",
       "category": "crypto",
-      "price": 0.00000318,
-      "changePercent": 0.31,
+      "price": 0.00000317,
+      "changePercent": 0.63,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:31:10.000Z",
+      "updatedAt": "2026-12-26T23:20:55.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-sandbox",
       "label": "سندباکس (دلار)",
       "category": "crypto",
-      "price": 0.02865753,
-      "changePercent": 0.3,
+      "price": 0.02856523,
+      "changePercent": 0.1,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:47.000Z",
+      "updatedAt": "2026-12-26T23:26:47.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-ripple-irr",
       "label": "ریپل (ریال)",
       "category": "crypto",
-      "price": 2342700,
-      "changePercent": 1,
+      "price": 2333300,
+      "changePercent": 0.33,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:48.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-ripple",
       "label": "ریپل (دلار)",
       "category": "crypto",
-      "price": 0.80708987,
-      "changePercent": 1,
+      "price": 0.80383621,
+      "changePercent": 0.33,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
@@ -2713,21 +2713,21 @@
       "label": "پولکادات (ریال)",
       "category": "crypto",
       "price": 1571000,
-      "changePercent": 2.67,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:34:45.000Z",
+      "updatedAt": "2026-12-26T23:26:45.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-polkadot",
       "label": "پولکادات (دلار)",
       "category": "crypto",
-      "price": 0.5413337,
-      "changePercent": 2.65,
+      "price": 0.54126878,
+      "changePercent": 0,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:45.000Z",
+      "updatedAt": "2026-12-26T23:26:45.000Z",
       "source": "tgju"
     },
     {
@@ -2745,121 +2745,121 @@
       "symbol": "crypto-neo",
       "label": "نئو (دلار)",
       "category": "crypto",
-      "price": 1.38,
-      "changePercent": 2.17,
-      "changeDirection": "down",
+      "price": 1.39,
+      "changePercent": 0.72,
+      "changeDirection": "up",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T16:53:19.000Z",
+      "updatedAt": "2026-12-26T22:07:07.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-nem",
       "label": "نم (دلار)",
       "category": "crypto",
-      "price": 0.00030595,
-      "changePercent": 12.59,
-      "changeDirection": "up",
+      "price": 0.00031175,
+      "changePercent": 0.31,
+      "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:31:31.000Z",
+      "updatedAt": "2026-12-26T23:21:13.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-monero-irr",
       "label": "مونرو (ریال)",
       "category": "crypto",
-      "price": 1131501500,
-      "changePercent": 2.69,
+      "price": 1128889100,
+      "changePercent": 0.99,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:24:16.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-monero",
       "label": "مونرو (دلار)",
       "category": "crypto",
-      "price": 389.81,
-      "changePercent": 2.69,
+      "price": 388.91,
+      "changePercent": 0.99,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:24:16.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-maker",
       "label": "میکر (دلار)",
       "category": "crypto",
-      "price": 994.72,
-      "changePercent": 0.89,
+      "price": 996.23,
+      "changePercent": 0.17,
       "changeDirection": "up",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:32:31.000Z",
+      "updatedAt": "2026-12-26T23:22:10.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-loopring-irc",
       "label": "لوپ‌رینگ (دلار)",
       "category": "crypto",
-      "price": 0.00526971,
-      "changePercent": 0.99,
+      "price": 0.00525229,
+      "changePercent": 0.27,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:31:23.000Z",
+      "updatedAt": "2026-12-26T23:21:00.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-litecoin-irr",
       "label": "لایت‌کوین (ریال)",
       "category": "crypto",
-      "price": 122029500,
-      "changePercent": 0.98,
-      "changeDirection": "up",
+      "price": 122377800,
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-litecoin",
       "label": "لایت‌کوین (دلار)",
       "category": "crypto",
-      "price": 42.04,
-      "changePercent": 0.98,
-      "changeDirection": "up",
+      "price": 42.16,
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-gala",
       "label": "گالا (دلار)",
       "category": "crypto",
-      "price": 0.0008567,
-      "changePercent": 4.35,
+      "price": 0.00085355,
+      "changePercent": 1.05,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:51.000Z",
+      "updatedAt": "2026-12-26T23:27:16.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-flow",
       "label": "فلو (دلار)",
       "category": "crypto",
-      "price": 0.0122842,
-      "changePercent": 1.19,
+      "price": 0.01220641,
+      "changePercent": 0.61,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:31:14.000Z",
+      "updatedAt": "2026-12-26T23:20:52.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-filecoin",
       "label": "فایل‌کوین (دلار)",
       "category": "crypto",
-      "price": 0.43768267,
-      "changePercent": 1.71,
+      "price": 0.43888912,
+      "changePercent": 0.02,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:45.000Z",
+      "updatedAt": "2026-12-26T23:26:46.000Z",
       "source": "tgju"
     },
     {
@@ -2877,275 +2877,275 @@
       "symbol": "crypto-ethereum-irr",
       "label": "اتریوم",
       "category": "crypto",
-      "price": 4587862500,
-      "changePercent": 0.27,
-      "changeDirection": "up",
+      "price": 4576716100,
+      "changePercent": 0.05,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-ethereum-classic",
       "label": "اتریوم کلاسیک (دلار)",
       "category": "crypto",
-      "price": 4.93,
-      "changePercent": 0.41,
+      "price": 4.91,
+      "changePercent": 0.61,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:22:16.000Z",
+      "updatedAt": "2026-12-26T23:01:55.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-ethereum",
       "label": "اتریوم (دلار)",
       "category": "crypto",
-      "price": 1580.55,
-      "changePercent": 0.27,
-      "changeDirection": "up",
+      "price": 1576.71,
+      "changePercent": 0.05,
+      "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-eos-irr",
       "label": "ایاواس (ریال)",
       "category": "crypto",
-      "price": 163000,
-      "changePercent": 1.53,
+      "price": 162800,
+      "changePercent": 0.49,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:32:29.000Z",
+      "updatedAt": "2026-12-26T23:12:35.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-eos",
       "label": "ایاواس (دلار)",
       "category": "crypto",
-      "price": 0.05615062,
-      "changePercent": 1.56,
+      "price": 0.05610098,
+      "changePercent": 0.45,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:32:29.000Z",
+      "updatedAt": "2026-12-26T23:22:09.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-elrond",
       "label": "مالتی‌ورس ایکس (دلار)",
       "category": "crypto",
-      "price": 2.46,
-      "changePercent": 3.25,
-      "changeDirection": "down",
+      "price": 2.47,
+      "changePercent": 0.41,
+      "changeDirection": "up",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:32:20.000Z",
+      "updatedAt": "2026-12-26T22:17:15.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-dogecoin-irr",
       "label": "دوج‌کوین (ریال)",
       "category": "crypto",
-      "price": 142900,
-      "changePercent": 1.26,
+      "price": 141900,
+      "changePercent": 0.56,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:31:09.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-dogecoin",
       "label": "دوج‌کوین (دلار)",
       "category": "crypto",
-      "price": 0.0492278,
-      "changePercent": 1.28,
+      "price": 0.04888573,
+      "changePercent": 0.54,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-decred",
       "label": "دیکرد (دلار)",
       "category": "crypto",
-      "price": 7.79,
-      "changePercent": 2.1,
+      "price": 7.73,
+      "changePercent": 0.26,
       "changeDirection": "up",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:46.000Z",
+      "updatedAt": "2026-12-26T23:26:47.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-dash-irr",
       "label": "دش (ریال)",
       "category": "crypto",
-      "price": 86935900,
-      "changePercent": 0.33,
+      "price": 86616600,
+      "changePercent": 0.54,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:26:46.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-dash",
       "label": "دش (دلار)",
       "category": "crypto",
-      "price": 29.95,
-      "changePercent": 0.33,
+      "price": 29.84,
+      "changePercent": 0.54,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:45.000Z",
+      "updatedAt": "2026-12-26T23:26:46.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-cosmos",
       "label": "کازماس (دلار)",
       "category": "crypto",
-      "price": 0.94387056,
-      "changePercent": 1.2,
+      "price": 0.94000451,
+      "changePercent": 0.25,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:45.000Z",
+      "updatedAt": "2026-12-26T23:26:46.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-chainlink-irr",
       "label": "چین‌لینک (ریال)",
       "category": "crypto",
-      "price": 22786200,
-      "changePercent": 0.13,
-      "changeDirection": "up",
+      "price": 22670100,
+      "changePercent": 0.38,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:22:55.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-chainlink",
       "label": "چین‌لینک (دلار)",
       "category": "crypto",
-      "price": 7.85,
-      "changePercent": 0.13,
-      "changeDirection": "up",
+      "price": 7.81,
+      "changePercent": 0.38,
+      "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:32:16.000Z",
+      "updatedAt": "2026-12-26T23:03:16.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-cardano-irr",
       "label": "کاردانو",
       "category": "crypto",
-      "price": 371100,
-      "changePercent": 0.92,
+      "price": 368800,
+      "changePercent": 0.41,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:43.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-cardano",
       "label": "کاردانو (دلار)",
       "category": "crypto",
-      "price": 0.12785971,
-      "changePercent": 0.9,
+      "price": 0.12704532,
+      "changePercent": 0.42,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-bittorrent",
       "label": "بیت‌تورنت (دلار)",
       "category": "crypto",
-      "price": 0.00039665,
-      "changePercent": 1.26,
+      "price": 0.00039669,
+      "changePercent": 0,
       "changeDirection": "up",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:32:53.000Z",
+      "updatedAt": "2026-12-26T23:22:31.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-bitcoin-irr",
       "label": "بیت‌کوین",
       "category": "crypto",
-      "price": 143635639000,
-      "changePercent": 0.13,
-      "changeDirection": "up",
+      "price": 143046972000,
+      "changePercent": 0.27,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-bitcoin-cash-irr",
       "label": "بیت‌کوین کش (ریال)",
       "category": "crypto",
-      "price": 539408700,
-      "changePercent": 0.31,
+      "price": 538421800,
+      "changePercent": 0.13,
       "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-bitcoin-cash",
       "label": "بیت‌کوین کش (دلار)",
       "category": "crypto",
-      "price": 185.83,
-      "changePercent": 0.31,
+      "price": 185.49,
+      "changePercent": 0.13,
       "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-bitcoin",
       "label": "بیت‌کوین (دلار)",
       "category": "crypto",
-      "price": 49483.46,
-      "changePercent": 0.13,
-      "changeDirection": "up",
+      "price": 49280.66,
+      "changePercent": 0.27,
+      "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-binance-coin-irr",
       "label": "بایننس کوین (ریال)",
       "category": "crypto",
-      "price": 1355793100,
-      "changePercent": 0.53,
-      "changeDirection": "up",
+      "price": 1354341800,
+      "changePercent": 0.02,
+      "changeDirection": "down",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-binance-coin",
       "label": "بایننس کوین (دلار)",
       "category": "crypto",
-      "price": 467.08,
-      "changePercent": 0.53,
-      "changeDirection": "up",
+      "price": 466.58,
+      "changePercent": 0.02,
+      "changeDirection": "down",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:34:44.000Z",
+      "updatedAt": "2026-12-26T23:26:44.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-avalanche-irr",
       "label": "اولنچ (ریال)",
       "category": "crypto",
-      "price": 16720000,
-      "changePercent": 2.43,
-      "changeDirection": "down",
+      "price": 16691000,
+      "changePercent": 0.18,
+      "changeDirection": "up",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T19:35:50.000Z",
+      "updatedAt": "2026-12-26T23:22:55.000Z",
       "source": "tgju"
     },
     {
       "symbol": "crypto-avalanche",
       "label": "اولنچ (دلار)",
       "category": "crypto",
-      "price": 5.76,
-      "changePercent": 2.43,
-      "changeDirection": "down",
+      "price": 5.75,
+      "changePercent": 0.17,
+      "changeDirection": "up",
       "unit": "دلار",
-      "updatedAt": "2026-12-26T19:22:16.000Z",
+      "updatedAt": "2026-12-26T23:21:19.000Z",
       "source": "tgju"
     },
     {
@@ -3164,10 +3164,10 @@
       "label": "دلار در بازار افغانستان",
       "category": "currency",
       "price": 2840000,
-      "changePercent": 0.99,
-      "changeDirection": "down",
+      "changePercent": 0,
+      "changeDirection": "neutral",
       "unit": "ریال",
-      "updatedAt": "2026-12-26T18:30:15.000Z",
+      "updatedAt": "2026-12-25T20:30:00.000Z",
       "source": "tgju"
     }
   ]
