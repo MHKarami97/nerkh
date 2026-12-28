@@ -1,6 +1,6 @@
 {
   "source": "https://avalkeshavarz.ir/prices",
-  "generatedAt": "2026-12-28T01:33:32.389Z",
+  "generatedAt": "2026-12-28T09:31:43.236Z",
   "sourceUpdatedAt": "۱۴۰۵/۱۰/۰۶",
   "validUntil": "۱۴۰۵/۱۰/۱۴",
   "isExpired": false,
@@ -135,6 +135,14 @@
       "changePercent": 20
     },
     {
+      "id": "موز-هندی",
+      "title": "موز هندی",
+      "minPrice": 230000,
+      "maxPrice": 250000,
+      "averagePrice": 240000,
+      "changePercent": 0
+    },
+    {
       "id": "سیب-قرمز",
       "title": "سیب قرمز",
       "minPrice": 70000,
@@ -175,14 +183,6 @@
       "changePercent": 10
     },
     {
-      "id": "سیر-تازه",
-      "title": "سیر تازه",
-      "minPrice": 180000,
-      "maxPrice": 220000,
-      "averagePrice": 206000,
-      "changePercent": 0
-    },
-    {
       "id": "انگور-شاهرودی",
       "title": "انگور شاهرودی",
       "minPrice": 70000,
@@ -213,14 +213,6 @@
       "maxPrice": 320000,
       "averagePrice": 246000,
       "changePercent": 0
-    },
-    {
-      "id": "انگور-بی-دانه-سفید",
-      "title": "انگور بی دانه سفید",
-      "minPrice": 80000,
-      "maxPrice": 120000,
-      "averagePrice": 105000,
-      "changePercent": 20
     },
     {
       "id": "انگور-بی-دانه-سفید-ارومیه",
