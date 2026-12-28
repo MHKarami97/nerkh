@@ -1,6 +1,6 @@
 {
   "source": "https://avalkeshavarz.ir/prices",
-  "generatedAt": "2026-12-28T09:31:43.236Z",
+  "generatedAt": "2026-12-28T20:40:38.774Z",
   "sourceUpdatedAt": "۱۴۰۵/۱۰/۰۶",
   "validUntil": "۱۴۰۵/۱۰/۱۴",
   "isExpired": false,
@@ -20,7 +20,7 @@
       "minPrice": 280000,
       "maxPrice": 300000,
       "averagePrice": 293000,
-      "changePercent": 0
+      "changePercent": 50
     },
     {
       "id": "سیب-زمینی",
@@ -140,7 +140,7 @@
       "minPrice": 230000,
       "maxPrice": 250000,
       "averagePrice": 240000,
-      "changePercent": 0
+      "changePercent": 24999900
     },
     {
       "id": "سیب-قرمز",
@@ -388,7 +388,7 @@
       "minPrice": 150000,
       "maxPrice": 180000,
       "averagePrice": 166000,
-      "changePercent": 5.88
+      "changePercent": 0
     },
     {
       "id": "آووکادو-دانه-ای",
@@ -412,7 +412,7 @@
       "minPrice": 60000,
       "maxPrice": 70000,
       "averagePrice": 66000,
-      "changePercent": 0
+      "changePercent": 86
     },
     {
       "id": "لیمو-ترش-سنگی",
@@ -532,7 +532,7 @@
       "minPrice": 180000,
       "maxPrice": 210000,
       "averagePrice": 195000,
-      "changePercent": 0
+      "changePercent": null
     },
     {
       "id": "گوجه-گیلاسی",
@@ -540,7 +540,7 @@
       "minPrice": 600000,
       "maxPrice": 700000,
       "averagePrice": 650000,
-      "changePercent": 0
+      "changePercent": null
     }
   ]
 }
