@@ -155,6 +155,20 @@ button, input {
   margin: 0;
 }
 
+.app-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  /* On small screens keep the icon buttons at the end opposite the brand
+     instead of hugging it. */
+  .app-header__actions {
+    margin-inline-start: auto;
+  }
+}
+
 .app-header__search-wrap {
   flex: 2;
   min-width: 220px;
