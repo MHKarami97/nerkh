@@ -51,6 +51,8 @@ html, body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  /* Reserve space for the bottom dock so it never covers page content or the footer. */
+  padding-bottom: calc(84px + env(safe-area-inset-bottom));
 }
 
 button, input {

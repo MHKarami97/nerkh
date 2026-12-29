@@ -5,6 +5,7 @@ import { MarketService } from './services/marketService.js'
 import { FoodMarketService } from './services/foodMarketService.js'
 import AppHeader from './components/AppHeader.vue'
 import AppFooter from './components/AppFooter.vue'
+import BottomNav from './components/BottomNav.vue'
 import UpdateToast from './components/UpdateToast.vue'
 
 const store = useMarketStore()
@@ -35,5 +36,6 @@ onBeforeUnmount(() => {
     </transition>
   </router-view>
   <AppFooter />
+  <BottomNav />
   <UpdateToast />
 </template>

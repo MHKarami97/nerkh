@@ -1,6 +1,6 @@
 <script setup>
 import { computed, onBeforeUnmount, ref, watch } from 'vue';
-import { useRoute, useRouter } from 'vue-router';
+import { useRoute } from 'vue-router';
 import { useMarketStore } from '../stores/market.js';
 import { getSymbolHistory, HISTORY_RANGES, HISTORY_RANGE_LABELS } from '../services/history.js';
 import { formatDisplayPrice, toDisplayPrice } from '../utils/priceDisplay.js';
@@ -18,7 +18,6 @@ const FEEDBACK_DURATION_MS = 2000;
 const updatedFormat = new Intl.DateTimeFormat('fa-IR-u-ca-persian', { dateStyle: 'medium', timeStyle: 'short' });
 
 const route = useRoute();
-const router = useRouter();
 const store = useMarketStore();
 const preferences = useChartPreferences();
 
@@ -67,11 +66,6 @@ async function loadHistory() {
   }
 }
 
-function goBack() {
-  if (window.history.state?.back) router.back();
-  else router.push({ name: 'home' });
-}
-
 function showFeedback(message) {
   feedback.value = message;
   clearTimeout(feedbackTimer);
@@ -113,13 +107,6 @@ onBeforeUnmount(() => clearTimeout(feedbackTimer));
 
 <template>
   <div class="container detail">
-    <button type="button" class="icon-btn detail__back" @click="goBack">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-        <path d="M9 6l6 6-6 6" />
-      </svg>
-      بازگشت
-    </button>
-
     <template v-if="asset">
       <section class="detail__hero card" :style="{ '--accent': accentColor }">
         <header class="detail__title-row">
@@ -218,13 +205,6 @@ onBeforeUnmount(() => clearTimeout(feedbackTimer));
 .detail {
   padding-top: 20px;
   padding-bottom: 48px;
-}
-
-.detail__back {
-  width: auto;
-  gap: 6px;
-  padding: 0 14px;
-  font-size: 0.85rem;
 }
 
 .detail__hero {
