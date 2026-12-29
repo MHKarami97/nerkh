@@ -6,7 +6,6 @@ import { getSymbolHistory, HISTORY_RANGES, HISTORY_RANGE_LABELS } from '../servi
 import { formatDisplayPrice, toDisplayPrice } from '../utils/priceDisplay.js';
 import { getPriceRange, toDisplayValue } from '../utils/priceRange.js';
 import { computeStats } from '../utils/chartMath.js';
-import { downloadPriceCsv } from '../utils/exportCsv.js';
 import { CATEGORY_COLORS, CATEGORY_ICONS, CATEGORY_LABELS } from '../services/categories.js';
 import { useChartPreferences } from '../composables/useChartPreferences.js';
 import PriceHistoryChart from '../components/PriceHistoryChart.vue';
@@ -92,15 +91,6 @@ async function shareAsset() {
   }
 }
 
-function exportCsv() {
-  const rows = history.value.map((point) => ({
-    date: point.date,
-    t: point.t,
-    value: toDisplayValue(asset.value, point.p),
-  }));
-  downloadPriceCsv(`${symbol.value}-${preferences.range}`, rows, unit.value);
-}
-
 watch([symbol, () => preferences.range], loadHistory, { immediate: true });
 onBeforeUnmount(() => clearTimeout(feedbackTimer));
 </script>
@@ -180,17 +170,9 @@ onBeforeUnmount(() => clearTimeout(feedbackTimer));
 
       <PriceStats v-if="hasChart" :stats="stats" :unit="unit" />
 
-      <div class="detail__footer">
-        <button type="button" class="detail__export" :disabled="!history.length" @click="exportCsv">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16" />
-          </svg>
-          دانلود CSV
-        </button>
-        <p class="detail__note">
-          نمودار بر اساس بیشترین قیمت ثبت‌شده‌ی هر روز در سرور نمایش داده می‌شود.
-        </p>
-      </div>
+      <p class="detail__note">
+        نمودار بر اساس بیشترین قیمت ثبت‌شده‌ی هر روز در سرور نمایش داده می‌شود.
+      </p>
     </template>
 
     <p v-else class="detail__empty detail__empty--page">این آیتم پیدا نشد یا هنوز در حال بارگذاری است.</p>
@@ -333,36 +315,8 @@ onBeforeUnmount(() => clearTimeout(feedbackTimer));
   text-align: start;
 }
 
-.detail__footer {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 12px 16px;
-  margin-top: 16px;
-}
-
-.detail__export {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 14px;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--bg-elevated);
-  color: var(--text);
-  font-size: 0.8rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.detail__export:disabled {
-  opacity: 0.45;
-  cursor: not-allowed;
-}
-
 .detail__note {
-  flex: 1 1 280px;
-  margin: 0;
+  margin: 16px 0 0;
   font-size: 0.76rem;
   line-height: 1.9;
   color: var(--text-muted);

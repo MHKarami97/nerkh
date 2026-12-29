@@ -2,6 +2,7 @@ import { createRouter, createWebHashHistory } from 'vue-router'
 import HomeView from './views/HomeView.vue'
 import CategoryView from './views/CategoryView.vue'
 import AssetDetailView from './views/AssetDetailView.vue'
+import AboutView from './views/AboutView.vue'
 import { CATEGORY_LABELS } from './services/categories.js'
 
 var DEFAULT_TITLE = 'نرخ | قیمت لحظه‌ای دلار، طلا، سکه، رمزارز و کالاهای اساسی'
@@ -16,6 +17,7 @@ export const router = createRouter({
     { path: '/', name: 'home', component: HomeView },
     { path: '/category/:category', name: 'category', component: CategoryView },
     { path: '/asset/:symbol', name: 'asset-detail', component: AssetDetailView },
+    { path: '/about', name: 'about', component: AboutView },
   ],
   // Always start a new page at the top instead of keeping whatever scroll
   // position the previous page was at.
@@ -29,6 +31,8 @@ router.afterEach((to) => {
     document.title = `جزئیات نرخ ${String(to.params.symbol)} | نرخ`
   } else if (to.name === 'category' && to.params.category) {
     document.title = `دسته ${CATEGORY_LABELS[to.params.category] ?? ''} | نرخ`
+  } else if (to.name === 'about') {
+    document.title = 'درباره | نرخ'
   } else {
     document.title = DEFAULT_TITLE
   }

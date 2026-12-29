@@ -16,6 +16,7 @@ onMounted(() => {
 onBeforeUnmount(() => clearInterval(tickId))
 
 const isHome = computed(() => route.name === 'home')
+const isAbout = computed(() => route.name === 'about')
 const updatedAgoLabel = computed(() => {
   if (!store.lastUpdatedAt) return '—'
   const diffSec = Math.max(0, Math.round((now.value - new Date(store.lastUpdatedAt).getTime()) / 1000))
@@ -26,6 +27,10 @@ const updatedAgoLabel = computed(() => {
 function goHome() {
   store.setSearch('')
   router.push({ name: 'home' })
+}
+
+function goAbout() {
+  router.push({ name: 'about' })
 }
 </script>
 
@@ -48,6 +53,21 @@ function goHome() {
       </div>
 
       <div class="app-header__actions">
+        <button
+          v-if="!isAbout"
+          type="button"
+          class="icon-btn"
+          title="درباره"
+          aria-label="درباره"
+          @click="goAbout"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 11v5" />
+            <path d="M12 8.2h.01" />
+          </svg>
+        </button>
+
         <button
           v-if="!isHome"
           type="button"
