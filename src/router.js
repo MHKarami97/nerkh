@@ -1,6 +1,7 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
 import HomeView from './views/HomeView.vue'
 import CategoryView from './views/CategoryView.vue'
+import FavoritesView from './views/FavoritesView.vue'
 import AssetDetailView from './views/AssetDetailView.vue'
 import AboutView from './views/AboutView.vue'
 import { CATEGORY_LABELS } from './services/categories.js'
@@ -16,6 +17,7 @@ export const router = createRouter({
   routes: [
     { path: '/', name: 'home', component: HomeView },
     { path: '/category/:category', name: 'category', component: CategoryView },
+    { path: '/favorites', name: 'favorites', component: FavoritesView },
     { path: '/asset/:symbol', name: 'asset-detail', component: AssetDetailView },
     { path: '/about', name: 'about', component: AboutView },
   ],
@@ -33,6 +35,8 @@ router.afterEach((to) => {
     document.title = `دسته ${CATEGORY_LABELS[to.params.category] ?? ''} | نرخ`
   } else if (to.name === 'about') {
     document.title = 'درباره | نرخ'
+  } else if (to.name === 'favorites') {
+    document.title = 'علاقه‌مندی‌ها | نرخ'
   } else {
     document.title = DEFAULT_TITLE
   }

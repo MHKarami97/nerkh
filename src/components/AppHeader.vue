@@ -17,6 +17,7 @@ onBeforeUnmount(() => clearInterval(tickId))
 
 const isHome = computed(() => route.name === 'home')
 const isAbout = computed(() => route.name === 'about')
+const isFavorites = computed(() => route.name === 'favorites')
 const updatedAgoLabel = computed(() => {
   if (!store.lastUpdatedAt) return '—'
   const diffSec = Math.max(0, Math.round((now.value - new Date(store.lastUpdatedAt).getTime()) / 1000))
@@ -31,6 +32,10 @@ function goHome() {
 
 function goAbout() {
   router.push({ name: 'about' })
+}
+
+function goFavorites() {
+  router.push({ name: 'favorites' })
 }
 </script>
 
@@ -53,6 +58,11 @@ function goAbout() {
       </div>
 
       <div class="app-header__actions">
+        <!-- Source order is reversed on purpose: the header is RTL, so the
+             first child renders right-most. Reading left to right the buttons
+             are خانه، علاقه‌مندی‌ها، درباره، تغییر تم. -->
+        <ThemeToggle />
+
         <button
           v-if="!isAbout"
           type="button"
@@ -69,6 +79,22 @@ function goAbout() {
         </button>
 
         <button
+          v-if="!isFavorites"
+          type="button"
+          class="icon-btn"
+          title="علاقه‌مندی‌ها"
+          aria-label="علاقه‌مندی‌ها"
+          @click="goFavorites"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="m12 20-1.45-1.32C5.4 14 2 10.9 2 7.25A5.25 5.25 0 0 1 7.25 2 5.8 5.8 0 0 1 12 4.65 5.8 5.8 0 0 1 16.75 2 5.25 5.25 0 0 1 22 7.25c0 3.65-3.4 6.75-8.55 11.43L12 20Z"
+            />
+          </svg>
+        </button>
+
+        <button
           v-if="!isHome"
           type="button"
           class="icon-btn"
@@ -81,8 +107,6 @@ function goAbout() {
             <path d="M6.5 10.5V20h11v-9.5" />
           </svg>
         </button>
-
-        <ThemeToggle />
       </div>
     </div>
 
