@@ -169,10 +169,6 @@ onBeforeUnmount(() => clearTimeout(feedbackTimer));
       </div>
 
       <PriceStats v-if="hasChart" :stats="stats" :unit="unit" />
-
-      <p class="detail__note">
-        نمودار بر اساس بیشترین قیمت ثبت‌شده‌ی هر روز در سرور نمایش داده می‌شود.
-      </p>
     </template>
 
     <p v-else class="detail__empty detail__empty--page">این آیتم پیدا نشد یا هنوز در حال بارگذاری است.</p>
@@ -313,13 +309,6 @@ onBeforeUnmount(() => clearTimeout(feedbackTimer));
   margin-top: 20px;
   padding: 0;
   text-align: start;
-}
-
-.detail__note {
-  margin: 16px 0 0;
-  font-size: 0.76rem;
-  line-height: 1.9;
-  color: var(--text-muted);
 }
 
 .detail__toast {
