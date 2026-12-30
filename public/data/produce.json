@@ -1,7 +1,7 @@
 {
   "source": "https://avalkeshavarz.ir/prices",
-  "generatedAt": "2026-12-30T08:29:04.207Z",
-  "sourceUpdatedAt": "۱۴۰۵/۱۰/۰۶",
+  "generatedAt": "2026-12-30T16:28:03.571Z",
+  "sourceUpdatedAt": "۱۴۰۵/۱۰/۰۹",
   "validUntil": "۱۴۰۵/۱۰/۱۳",
   "isExpired": false,
   "currency": "تومان",
@@ -20,7 +20,7 @@
       "minPrice": 280000,
       "maxPrice": 300000,
       "averagePrice": 293000,
-      "changePercent": 50
+      "changePercent": 0
     },
     {
       "id": "سیب-زمینی",
@@ -140,7 +140,7 @@
       "minPrice": 230000,
       "maxPrice": 250000,
       "averagePrice": 240000,
-      "changePercent": 24999900
+      "changePercent": 0
     },
     {
       "id": "سیب-قرمز",
@@ -148,7 +148,7 @@
       "minPrice": 70000,
       "maxPrice": 150000,
       "averagePrice": 115000,
-      "changePercent": 0
+      "changePercent": 15.38
     },
     {
       "id": "سیب-سفید",
@@ -156,7 +156,7 @@
       "minPrice": 70000,
       "maxPrice": 150000,
       "averagePrice": 115000,
-      "changePercent": 0
+      "changePercent": 25
     },
     {
       "id": "پرتقال-تامسون",
@@ -212,14 +212,6 @@
       "minPrice": 150000,
       "maxPrice": 320000,
       "averagePrice": 246000,
-      "changePercent": 0
-    },
-    {
-      "id": "انگور-بی-دانه-سفید-ارومیه",
-      "title": "انگور بی دانه سفید ارومیه",
-      "minPrice": 100000,
-      "maxPrice": 190000,
-      "averagePrice": 151000,
       "changePercent": 0
     },
     {
@@ -327,6 +319,14 @@
       "changePercent": 0
     },
     {
+      "id": "نارنج",
+      "title": "نارنج",
+      "minPrice": 30000,
+      "maxPrice": 40000,
+      "averagePrice": 35000,
+      "changePercent": 11.11
+    },
+    {
       "id": "گلابی-بیروتی",
       "title": "گلابی بیروتی",
       "minPrice": 220000,
@@ -412,7 +412,7 @@
       "minPrice": 60000,
       "maxPrice": 70000,
       "averagePrice": 66000,
-      "changePercent": 86
+      "changePercent": 0
     },
     {
       "id": "لیمو-ترش-سنگی",
@@ -532,7 +532,7 @@
       "minPrice": 180000,
       "maxPrice": 210000,
       "averagePrice": 195000,
-      "changePercent": null
+      "changePercent": 0
     },
     {
       "id": "گوجه-گیلاسی",
@@ -540,7 +540,7 @@
       "minPrice": 600000,
       "maxPrice": 700000,
       "averagePrice": 650000,
-      "changePercent": null
+      "changePercent": 0
     }
   ]
 }
