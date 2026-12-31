@@ -1,6 +1,6 @@
 {
   "source": "https://avalkeshavarz.ir/prices",
-  "generatedAt": "2026-12-31T02:57:01.467Z",
+  "generatedAt": "2026-12-31T10:30:06.902Z",
   "sourceUpdatedAt": "۱۴۰۵/۱۰/۰۹",
   "validUntil": "۱۴۰۵/۱۰/۱۳",
   "isExpired": false,
@@ -148,7 +148,7 @@
       "minPrice": 70000,
       "maxPrice": 150000,
       "averagePrice": 115000,
-      "changePercent": 15.38
+      "changePercent": 0
     },
     {
       "id": "سیب-سفید",
@@ -156,7 +156,7 @@
       "minPrice": 70000,
       "maxPrice": 150000,
       "averagePrice": 115000,
-      "changePercent": 25
+      "changePercent": 0
     },
     {
       "id": "پرتقال-تامسون",
@@ -388,7 +388,7 @@
       "minPrice": 150000,
       "maxPrice": 180000,
       "averagePrice": 166000,
-      "changePercent": 0
+      "changePercent": 5.88
     },
     {
       "id": "آووکادو-دانه-ای",
