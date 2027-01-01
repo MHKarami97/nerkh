@@ -2,7 +2,7 @@
   "source": "sanjagh",
   "groupId": "digital",
   "currency": "تومان",
-  "generatedAt": "2026-12-25T11:44:21.219Z",
+  "generatedAt": "2027-01-01T13:08:06.858Z",
   "types": [
     {
       "id": "laptop",
@@ -10,8 +10,8 @@
       "slug": "تعمیر-لپ-تاپ",
       "order": 0,
       "status": "fresh",
-      "checkedAt": "2026-12-25T11:44:21.219Z",
-      "sourceUpdatedAt": "4 دی 1405"
+      "checkedAt": "2027-01-01T13:08:06.858Z",
+      "sourceUpdatedAt": "11 دی 1405"
     },
     {
       "id": "mobile-software",
@@ -19,15 +19,15 @@
       "slug": "نصب-و-عیب-یابی-نرم-افزارهای-موبایلی",
       "order": 1,
       "status": "fresh",
-      "checkedAt": "2026-12-25T11:44:21.219Z",
-      "sourceUpdatedAt": "4 دی 1405"
+      "checkedAt": "2027-01-01T13:08:06.858Z",
+      "sourceUpdatedAt": "11 دی 1405"
     },
     {
       "id": "projector",
       "label": "ویدیو پروژکتور",
       "slug": "نصب-و-تعمیر-ویدیو-پروژکتور",
       "order": 2,
-      "status": "fresh",
+      "status": "stale",
       "checkedAt": "2026-12-25T11:44:21.219Z",
       "sourceUpdatedAt": "4 دی 1405"
     },
@@ -36,7 +36,7 @@
       "label": "آسیاب و مخلوط‌کن",
       "slug": "تعمیر-آسیاب-و-مخلوط-کن",
       "order": 3,
-      "status": "fresh",
+      "status": "stale",
       "checkedAt": "2026-12-25T11:44:21.219Z",
       "sourceUpdatedAt": "4 دی 1405"
     }
@@ -60,11 +60,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "باز و بست دستگاه",
       "unit": "هر دستگاه",
-      "minPrice": 650000,
-      "maxPrice": 1630000,
-      "averagePrice": 1140000,
-      "changePercent": 16.92,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 600000,
+      "maxPrice": 1400000,
+      "averagePrice": 1000000,
+      "changePercent": -12.28,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "سرویس-عمومی",
@@ -73,10 +73,10 @@
       "title": "سرویس عمومی",
       "unit": "هر دستگاه",
       "minPrice": 1000000,
-      "maxPrice": 1450000,
-      "averagePrice": 1225000,
-      "changePercent": 8.89,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "maxPrice": 1500000,
+      "averagePrice": 1250000,
+      "changePercent": 2.04,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-یا-تعویض-LCD",
@@ -96,11 +96,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض کیبورد بدون باز کردن دستگاه",
       "unit": "هر قطعه",
-      "minPrice": 550000,
+      "minPrice": 500000,
       "maxPrice": 1000000,
-      "averagePrice": 775000,
-      "changePercent": 16.98,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "averagePrice": 750000,
+      "changePercent": -3.23,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-کیبورد-بدون-نیاز-به-جوش",
@@ -109,10 +109,10 @@
       "title": "تعویض کیبورد بدون نیاز به جوش",
       "unit": "هر قطعه",
       "minPrice": 1000000,
-      "maxPrice": 1250000,
-      "averagePrice": 1125000,
-      "changePercent": 32.35,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "maxPrice": 1000000,
+      "averagePrice": 1000000,
+      "changePercent": -11.11,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-کیبورد-با-جوش-پلاستیک",
@@ -120,11 +120,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض کیبورد با جوش پلاستیک",
       "unit": "هر قطعه",
-      "minPrice": 1400000,
-      "maxPrice": 2350000,
-      "averagePrice": 1875000,
-      "changePercent": 50,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1050000,
+      "maxPrice": 2250000,
+      "averagePrice": 1650000,
+      "changePercent": -12,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-کابل-آداپتور-یا-شارژر",
@@ -132,11 +132,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض کابل آداپتور یا شارژر",
       "unit": "هر قطعه",
-      "minPrice": 575000,
+      "minPrice": 500000,
       "maxPrice": 1000000,
-      "averagePrice": 787500,
-      "changePercent": 26,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "averagePrice": 750000,
+      "changePercent": -4.76,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-آداپتور",
@@ -144,11 +144,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر آداپتور",
       "unit": "هر عدد",
-      "minPrice": 1000000,
-      "maxPrice": 1250000,
-      "averagePrice": 1125000,
-      "changePercent": 50,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 700000,
+      "maxPrice": 1200000,
+      "averagePrice": 950000,
+      "changePercent": -15.56,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-یا-تعویض-مدار-شارژ",
@@ -156,11 +156,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر یا تعویض مدار شارژ",
       "unit": "هر قطعه",
-      "minPrice": 850000,
-      "maxPrice": 2000000,
-      "averagePrice": 1425000,
-      "changePercent": -18.57,
-      "updatedAt": "2026-12-18T10:44:50.842Z"
+      "minPrice": 1200000,
+      "maxPrice": 2500000,
+      "averagePrice": 1850000,
+      "changePercent": 29.82,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-سوکت-شارژر",
@@ -169,10 +169,10 @@
       "title": "تعمیر سوکت شارژر",
       "unit": "هر عدد",
       "minPrice": 1000000,
-      "maxPrice": 1100000,
-      "averagePrice": 1050000,
-      "changePercent": 5,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "maxPrice": 1000000,
+      "averagePrice": 1000000,
+      "changePercent": -4.76,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-سوکت-شارژر",
@@ -180,11 +180,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض سوکت شارژر",
       "unit": "هر قطعه",
-      "minPrice": 925000,
-      "maxPrice": 975000,
-      "averagePrice": 950000,
-      "changePercent": 11.76,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1000000,
+      "maxPrice": 1000000,
+      "averagePrice": 1000000,
+      "changePercent": 5.26,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-یا-تعویض-پورت‌های-ارتباطی-(LAN،-USB-..)",
@@ -192,11 +192,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر یا تعویض پورت‌های ارتباطی (LAN، USB ..)",
       "unit": "هر قطعه",
-      "minPrice": 900000,
-      "maxPrice": 1100000,
-      "averagePrice": 1000000,
-      "changePercent": 11.11,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1000000,
+      "maxPrice": 1200000,
+      "averagePrice": 1100000,
+      "changePercent": 10,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-یا-ریبال-چیپ",
@@ -204,11 +204,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض یا ریبال چیپ",
       "unit": "هر قطعه",
-      "minPrice": 1800000,
-      "maxPrice": 4000000,
-      "averagePrice": 2900000,
-      "changePercent": -25.16,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 2500000,
+      "maxPrice": 5000000,
+      "averagePrice": 3750000,
+      "changePercent": 29.31,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-CPU-سوکت‌دار",
@@ -216,11 +216,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض CPU سوکت‌دار",
       "unit": "هر قطعه",
-      "minPrice": 1300000,
+      "minPrice": 1000000,
       "maxPrice": 1500000,
-      "averagePrice": 1400000,
-      "changePercent": 30.23,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "averagePrice": 1250000,
+      "changePercent": -10.71,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-CPU-آنبرد",
@@ -228,11 +228,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض CPU آنبرد",
       "unit": "هر قطعه",
-      "minPrice": 1500000,
-      "maxPrice": 2950000,
-      "averagePrice": 2225000,
-      "changePercent": -47.65,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 3500000,
+      "maxPrice": 6000000,
+      "averagePrice": 4750000,
+      "changePercent": 113.48,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-CPU",
@@ -240,11 +240,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر CPU",
       "unit": "هر سرویس",
-      "minPrice": 1000000,
-      "maxPrice": 3400000,
-      "averagePrice": 2200000,
-      "changePercent": 2.33,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1500000,
+      "maxPrice": 2000000,
+      "averagePrice": 1750000,
+      "changePercent": -20.45,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-یا-ارتقای-RAM",
@@ -265,10 +265,10 @@
       "title": "ارتقای هارد",
       "unit": "هر قطعه",
       "minPrice": 800000,
-      "maxPrice": 1100000,
-      "averagePrice": 950000,
-      "changePercent": 8.57,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "maxPrice": 1300000,
+      "averagePrice": 1050000,
+      "changePercent": 10.53,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-و-تعویض-برد-اینورتر",
@@ -276,11 +276,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر و تعویض برد اینورتر",
       "unit": "هر عدد",
-      "minPrice": 500000,
-      "maxPrice": 1050000,
-      "averagePrice": 775000,
-      "changePercent": 3.33,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1230000,
+      "maxPrice": 2500000,
+      "averagePrice": 1865000,
+      "changePercent": 140.65,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "سرویس-فن-و-خمیر-سیلیکون",
@@ -288,11 +288,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "سرویس فن و خمیر سیلیکون",
       "unit": "هر سرویس",
-      "minPrice": 850000,
-      "maxPrice": 1500000,
-      "averagePrice": 1175000,
-      "changePercent": 30.56,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 925000,
+      "maxPrice": 2000000,
+      "averagePrice": 1462500,
+      "changePercent": 24.47,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-فن",
@@ -300,11 +300,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر فن",
       "unit": "هر عدد",
-      "minPrice": 550000,
-      "maxPrice": 900000,
-      "averagePrice": 725000,
-      "changePercent": 11.54,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 600000,
+      "maxPrice": 1000000,
+      "averagePrice": 800000,
+      "changePercent": 10.34,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-فن",
@@ -312,11 +312,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض فن",
       "unit": "هر قطعه",
-      "minPrice": 500000,
-      "maxPrice": 800000,
-      "averagePrice": 650000,
-      "changePercent": 4,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 600000,
+      "maxPrice": 1000000,
+      "averagePrice": 800000,
+      "changePercent": 23.08,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-یا-تعویض-تاچ-پد",
@@ -324,11 +324,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر یا تعویض تاچ پد",
       "unit": "هر قطعه",
-      "minPrice": 800000,
+      "minPrice": 1000000,
       "maxPrice": 1000000,
-      "averagePrice": 900000,
-      "changePercent": 2.86,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "averagePrice": 1000000,
+      "changePercent": 11.11,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-LCD-تاچ",
@@ -336,11 +336,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض LCD تاچ",
       "unit": "هر قطعه",
-      "minPrice": 1100000,
-      "maxPrice": 2000000,
-      "averagePrice": 1550000,
-      "changePercent": 3.33,
-      "updatedAt": "2026-12-18T10:44:50.842Z"
+      "minPrice": 1500000,
+      "maxPrice": 2500000,
+      "averagePrice": 2000000,
+      "changePercent": 29.03,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-مادربرد",
@@ -348,11 +348,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض مادربرد",
       "unit": "کل کار",
-      "minPrice": 1500000,
+      "minPrice": 2000000,
       "maxPrice": 2500000,
-      "averagePrice": 2000000,
-      "changePercent": 8.11,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "averagePrice": 2250000,
+      "changePercent": 12.5,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-قاب-A-و-B",
@@ -360,11 +360,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض قاب A و B",
       "unit": "هر قطعه",
-      "minPrice": 1200000,
-      "maxPrice": 1750000,
-      "averagePrice": 1475000,
-      "changePercent": 18,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1100000,
+      "maxPrice": 1500000,
+      "averagePrice": 1300000,
+      "changePercent": -11.86,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعویض-قاب-C-و-D",
@@ -372,11 +372,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعویض قاب C و D",
       "unit": "هر قطعه",
-      "minPrice": 1300000,
-      "maxPrice": 2250000,
-      "averagePrice": 1775000,
-      "changePercent": 31.48,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1250000,
+      "maxPrice": 1980000,
+      "averagePrice": 1615000,
+      "changePercent": -9.01,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-قاب",
@@ -384,11 +384,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر قاب",
       "unit": "هر قطعه",
-      "minPrice": 600000,
+      "minPrice": 800000,
       "maxPrice": 1500000,
-      "averagePrice": 1050000,
-      "changePercent": 7.69,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "averagePrice": 1150000,
+      "changePercent": 9.52,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-یا-تعویض-لولا",
@@ -396,11 +396,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر یا تعویض لولا",
       "unit": "هر قطعه",
-      "minPrice": 800000,
-      "maxPrice": 1750000,
-      "averagePrice": 1275000,
-      "changePercent": 29.11,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1150000,
+      "maxPrice": 2000000,
+      "averagePrice": 1575000,
+      "changePercent": 23.53,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-یا-تعویض-کارت-گرافیک",
@@ -420,11 +420,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر یا تعویض چیپ وای‌فای و شبکه",
       "unit": "هر قطعه",
-      "minPrice": 500000,
-      "maxPrice": 1000000,
-      "averagePrice": 750000,
-      "changePercent": -11.76,
-      "updatedAt": "2026-12-04T13:57:08.256Z"
+      "minPrice": 1000000,
+      "maxPrice": 1500000,
+      "averagePrice": 1250000,
+      "changePercent": 66.67,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-یا-تعویض-اسپیکر",
@@ -432,11 +432,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر یا تعویض اسپیکر",
       "unit": "هر قطعه",
-      "minPrice": 500000,
-      "maxPrice": 1190000,
-      "averagePrice": 845000,
-      "changePercent": 5.63,
-      "updatedAt": "2026-12-18T10:44:50.842Z"
+      "minPrice": 1000000,
+      "maxPrice": 1500000,
+      "averagePrice": 1250000,
+      "changePercent": 47.93,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-یا-تعویض-وب‌کم",
@@ -444,11 +444,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر یا تعویض وب‌کم",
       "unit": "هر قطعه",
-      "minPrice": 500000,
-      "maxPrice": 1000000,
-      "averagePrice": 750000,
-      "changePercent": 18.58,
-      "updatedAt": "2026-12-11T21:16:43.450Z"
+      "minPrice": 1000000,
+      "maxPrice": 2000000,
+      "averagePrice": 1500000,
+      "changePercent": 100,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "تعمیر-و-تعویض-فلت",
@@ -456,11 +456,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "تعمیر و تعویض فلت",
       "unit": "هر عدد",
-      "minPrice": 594000,
-      "maxPrice": 1500000,
-      "averagePrice": 1047000,
-      "changePercent": 2.45,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1100000,
+      "maxPrice": 2000000,
+      "averagePrice": 1550000,
+      "changePercent": 48.04,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "رفع-اشکالات-نرم‌افزاری",
@@ -480,11 +480,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "بازیابی اطلاعات از دست رفته",
       "unit": "هر عدد",
-      "minPrice": 1250000,
-      "maxPrice": 8750000,
-      "averagePrice": 5000000,
-      "changePercent": 150,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1000000,
+      "maxPrice": 4000000,
+      "averagePrice": 2500000,
+      "changePercent": -50,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "نصب-ویندوز-و-درایور",
@@ -492,11 +492,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "نصب ویندوز و درایور",
       "unit": "هر سیستم",
-      "minPrice": 1040000,
-      "maxPrice": 1380000,
-      "averagePrice": 1210000,
-      "changePercent": 19.8,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 870000,
+      "maxPrice": 1150000,
+      "averagePrice": 1010000,
+      "changePercent": -16.53,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "نصب-سیستم-عامل-مک،-لینوکس-و-اوبونتو",
@@ -504,11 +504,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "نصب سیستم عامل مک، لینوکس و اوبونتو",
       "unit": "هر سیستم",
-      "minPrice": 1100000,
-      "maxPrice": 2500000,
-      "averagePrice": 1800000,
-      "changePercent": 44,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 1400000,
+      "maxPrice": 2250000,
+      "averagePrice": 1825000,
+      "changePercent": 1.39,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "نصب-نرم-افزارهای-عمومی",
@@ -516,11 +516,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "نصب نرم افزارهای عمومی",
       "unit": "هر نرم‌افزار",
-      "minPrice": 217000,
-      "maxPrice": 288000,
-      "averagePrice": 252500,
-      "changePercent": 25,
-      "updatedAt": "2026-12-11T21:16:43.450Z"
+      "minPrice": 196000,
+      "maxPrice": 259000,
+      "averagePrice": 227500,
+      "changePercent": -9.9,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "نصب-نرم-افزارهای-تخصصی",
@@ -576,11 +576,11 @@
       "type": "تعمیر لپ‌تاپ",
       "title": "ایاب و ذهاب",
       "unit": "هر سرویس",
-      "minPrice": 304000,
-      "maxPrice": 402000,
-      "averagePrice": 353000,
-      "changePercent": 16.5,
-      "updatedAt": "2026-12-04T13:57:08.256Z"
+      "minPrice": 261000,
+      "maxPrice": 345000,
+      "averagePrice": 303000,
+      "changePercent": -14.16,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "نصب-سیستم-عامل-(فلش-و-نرم-افزار-جانبی)",
@@ -589,10 +589,10 @@
       "title": "نصب سیستم عامل (فلش و نرم افزار جانبی)",
       "unit": "کل کار",
       "minPrice": 300000,
-      "maxPrice": 800000,
-      "averagePrice": 550000,
-      "changePercent": 15.79,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "maxPrice": 900000,
+      "averagePrice": 600000,
+      "changePercent": 9.09,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "رفع-عیوب-تخصصی-نرم-افزاری-(گوگل-اکانت---شماره-سریال)",
@@ -600,11 +600,11 @@
       "type": "نرم‌افزار موبایل",
       "title": "رفع عیوب تخصصی نرم افزاری (گوگل اکانت - شماره سریال)",
       "unit": "کل کار",
-      "minPrice": 400000,
-      "maxPrice": 1500000,
-      "averagePrice": 950000,
-      "changePercent": 26.67,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "minPrice": 475000,
+      "maxPrice": 1250000,
+      "averagePrice": 862500,
+      "changePercent": -9.21,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "رجیستری-گوشی",
@@ -613,10 +613,10 @@
       "title": "رجیستری گوشی",
       "unit": "هر دستگاه",
       "minPrice": 500000,
-      "maxPrice": 1500000,
-      "averagePrice": 1000000,
-      "changePercent": 8.11,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "maxPrice": 1000000,
+      "averagePrice": 750000,
+      "changePercent": -25,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "نصب-نرم-افزارهای-تخصصی",
@@ -624,11 +624,11 @@
       "type": "نرم‌افزار موبایل",
       "title": "نصب نرم افزارهای تخصصی",
       "unit": "هر نرم‌افزار",
-      "minPrice": 174000,
-      "maxPrice": 230000,
-      "averagePrice": 202000,
-      "changePercent": 0,
-      "updatedAt": "2026-10-25T07:52:43.340Z"
+      "minPrice": 152000,
+      "maxPrice": 201000,
+      "averagePrice": 176500,
+      "changePercent": -12.62,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "نصب-نرم-افزارهای-عمومی",
@@ -648,11 +648,11 @@
       "type": "نرم‌افزار موبایل",
       "title": "نصب نرم افزار جانبی",
       "unit": "کل کار",
-      "minPrice": 150000,
-      "maxPrice": 350000,
-      "averagePrice": 250000,
-      "changePercent": 11.11,
-      "updatedAt": "2026-12-18T10:44:50.842Z"
+      "minPrice": 125000,
+      "maxPrice": 275000,
+      "averagePrice": 200000,
+      "changePercent": -20,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "حداقل-دستمزد-و-کارشناسی",
@@ -660,11 +660,11 @@
       "type": "نرم‌افزار موبایل",
       "title": "حداقل دستمزد و کارشناسی",
       "unit": "پروژه‌ای",
-      "minPrice": 250000,
+      "minPrice": 275000,
       "maxPrice": 900000,
-      "averagePrice": 575000,
-      "changePercent": -11.54,
-      "updatedAt": "2026-12-25T11:44:21.219Z"
+      "averagePrice": 587500,
+      "changePercent": 2.17,
+      "updatedAt": "2027-01-01T13:08:06.858Z"
     },
     {
       "id": "ایاب-و-ذهاب",
