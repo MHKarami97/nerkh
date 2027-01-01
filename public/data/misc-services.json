@@ -2,14 +2,14 @@
   "source": "sanjagh",
   "groupId": "misc",
   "currency": "تومان",
-  "generatedAt": "2026-12-25T14:58:23.646Z",
+  "generatedAt": "2027-01-01T15:59:37.204Z",
   "types": [
     {
       "id": "legal",
       "label": "مشاوره حقوقی",
       "slug": "مشاوره-حقوقی",
       "order": 0,
-      "status": "fresh",
+      "status": "stale",
       "checkedAt": "2026-12-25T14:58:23.646Z",
       "sourceUpdatedAt": "4 دی 1405"
     },
@@ -18,7 +18,7 @@
       "label": "زیرنویس فیلم",
       "slug": "زیرنویس-فیلم",
       "order": 1,
-      "status": "fresh",
+      "status": "stale",
       "checkedAt": "2026-12-25T14:58:23.646Z",
       "sourceUpdatedAt": "4 دی 1405"
     },
@@ -28,8 +28,8 @@
       "slug": "عکاسی-کودک",
       "order": 2,
       "status": "fresh",
-      "checkedAt": "2026-12-25T14:58:23.646Z",
-      "sourceUpdatedAt": "4 دی 1405"
+      "checkedAt": "2027-01-01T15:59:37.204Z",
+      "sourceUpdatedAt": "11 دی 1405"
     },
     {
       "id": "bicycle",
@@ -37,8 +37,8 @@
       "slug": "سرویس-و-تعمیر-دوچرخه",
       "order": 3,
       "status": "fresh",
-      "checkedAt": "2026-12-25T14:58:23.646Z",
-      "sourceUpdatedAt": "4 دی 1405"
+      "checkedAt": "2027-01-01T15:59:37.204Z",
+      "sourceUpdatedAt": "11 دی 1405"
     }
   ],
   "items": [
@@ -180,11 +180,11 @@
       "type": "عکاسی کودک",
       "title": "عکاسی نوزاد در محل مشتری",
       "unit": "ساعتی",
-      "minPrice": 2000000,
-      "maxPrice": 3500000,
-      "averagePrice": 2750000,
-      "changePercent": 10,
-      "updatedAt": "2026-11-20T16:17:20.405Z"
+      "minPrice": 1500000,
+      "maxPrice": 3250000,
+      "averagePrice": 2375000,
+      "changePercent": -13.64,
+      "updatedAt": "2027-01-01T15:59:37.204Z"
     },
     {
       "id": "عکاسی-نوزاد-در-آتلیه",
@@ -204,11 +204,11 @@
       "type": "عکاسی کودک",
       "title": "عکاسی کودک در محل مشتری",
       "unit": "ساعتی",
-      "minPrice": 2000000,
-      "maxPrice": 3000000,
-      "averagePrice": 2500000,
-      "changePercent": -4.76,
-      "updatedAt": "2026-12-25T14:58:23.646Z"
+      "minPrice": 1000000,
+      "maxPrice": 2750000,
+      "averagePrice": 1875000,
+      "changePercent": -25,
+      "updatedAt": "2027-01-01T15:59:37.204Z"
     },
     {
       "id": "عکاسی-کودک-در-آتلیه",
@@ -228,11 +228,11 @@
       "type": "عکاسی کودک",
       "title": "عکاسی بارداری",
       "unit": "ساعتی",
-      "minPrice": 1500000,
-      "maxPrice": 3000000,
-      "averagePrice": 2250000,
-      "changePercent": -6.25,
-      "updatedAt": "2026-12-25T14:58:23.646Z"
+      "minPrice": 1000000,
+      "maxPrice": 2000000,
+      "averagePrice": 1500000,
+      "changePercent": -33.33,
+      "updatedAt": "2027-01-01T15:59:37.204Z"
     },
     {
       "id": "ایاب-و-ذهاب-درون‌شهری",
@@ -240,11 +240,11 @@
       "type": "عکاسی کودک",
       "title": "ایاب و ذهاب درون‌شهری",
       "unit": "هر سرویس",
-      "minPrice": 230000,
-      "maxPrice": 500000,
-      "averagePrice": 365000,
-      "changePercent": 1.39,
-      "updatedAt": "2026-12-25T14:58:23.646Z"
+      "minPrice": 350000,
+      "maxPrice": 700000,
+      "averagePrice": 525000,
+      "changePercent": 43.84,
+      "updatedAt": "2027-01-01T15:59:37.204Z"
     },
     {
       "id": "ایاب-و-ذهاب-برون‌شهری",
